@@ -1,0 +1,35 @@
+{
+  "chapter": "第七章-万有引力与宇宙航行",
+  "sections": [
+    {
+      "sectionDir": "2-万有引力定律",
+      "sectionTitle": "万有引力定律",
+      "sectionPath": "textbooks/人教版/必修二/第七章-万有引力与宇宙航行/2-万有引力定律",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "4-宇宙航行",
+      "sectionTitle": "宇宙航行",
+      "sectionPath": "textbooks/人教版/必修二/第七章-万有引力与宇宙航行/4-宇宙航行",
+      "chunkCount": 2
+    },
+    {
+      "sectionDir": "1-行星的运动",
+      "sectionTitle": "行星的运动",
+      "sectionPath": "textbooks/人教版/必修二/第七章-万有引力与宇宙航行/1-行星的运动",
+      "chunkCount": 8
+    },
+    {
+      "sectionDir": "3-万有引力理论的成就",
+      "sectionTitle": "万有引力理论的成就",
+      "sectionPath": "textbooks/人教版/必修二/第七章-万有引力与宇宙航行/3-万有引力理论的成就",
+      "chunkCount": 9
+    },
+    {
+      "sectionDir": "5-相对论时空观与牛顿力学的局限性",
+      "sectionTitle": "相对论时空观与牛顿力学的局限性",
+      "sectionPath": "textbooks/人教版/必修二/第七章-万有引力与宇宙航行/5-相对论时空观与牛顿力学的局限性",
+      "chunkCount": 6
+    }
+  ]
+}

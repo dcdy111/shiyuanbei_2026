@@ -1,0 +1,29 @@
+{
+  "chapter": "第二章-电磁感应",
+  "sections": [
+    {
+      "sectionDir": "1-楞次定律",
+      "sectionTitle": "楞次定律",
+      "sectionPath": "textbooks/人教版/选择性必修二/第二章-电磁感应/1-楞次定律",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "2-法拉第电磁感应定律",
+      "sectionTitle": "法拉第电磁感应定律",
+      "sectionPath": "textbooks/人教版/选择性必修二/第二章-电磁感应/2-法拉第电磁感应定律",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "3-涡流、电磁阻尼和电磁驱动",
+      "sectionTitle": "涡流、电磁阻尼和电磁驱动",
+      "sectionPath": "textbooks/人教版/选择性必修二/第二章-电磁感应/3-涡流、电磁阻尼和电磁驱动",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "4-互感和自感",
+      "sectionTitle": "互感和自感",
+      "sectionPath": "textbooks/人教版/选择性必修二/第二章-电磁感应/4-互感和自感",
+      "chunkCount": 1
+    }
+  ]
+}

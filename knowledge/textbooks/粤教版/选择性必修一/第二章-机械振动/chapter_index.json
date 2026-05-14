@@ -1,0 +1,35 @@
+{
+  "chapter": "第二章-机械振动",
+  "sections": [
+    {
+      "sectionDir": "第一节-简谐运动",
+      "sectionTitle": "简谐运动",
+      "sectionPath": "textbooks/粤教版/选择性必修一/第二章-机械振动/第一节-简谐运动",
+      "chunkCount": 2
+    },
+    {
+      "sectionDir": "第二节-简谐运动的描述",
+      "sectionTitle": "简谐运动的描述",
+      "sectionPath": "textbooks/粤教版/选择性必修一/第二章-机械振动/第二节-简谐运动的描述",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "第三节-单摆",
+      "sectionTitle": "单摆",
+      "sectionPath": "textbooks/粤教版/选择性必修一/第二章-机械振动/第三节-单摆",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "第四节-用单摆测量重力加速度",
+      "sectionTitle": "用单摆测量重力加速度",
+      "sectionPath": "textbooks/粤教版/选择性必修一/第二章-机械振动/第四节-用单摆测量重力加速度",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "第五节-受迫振动-共振",
+      "sectionTitle": "受迫振动 共振",
+      "sectionPath": "textbooks/粤教版/选择性必修一/第二章-机械振动/第五节-受迫振动-共振",
+      "chunkCount": 11
+    }
+  ]
+}

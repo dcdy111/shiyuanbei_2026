@@ -1,0 +1,29 @@
+{
+  "chapter": "第二章-匀变速直线运动的研究",
+  "sections": [
+    {
+      "sectionDir": "1-实验：探究小车速度随时间变化的规律",
+      "sectionTitle": "实验：探究小车速度随时间变化的规律",
+      "sectionPath": "textbooks/人教版/必修一/第二章-匀变速直线运动的研究/1-实验：探究小车速度随时间变化的规律",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "2-匀变速直线运动的速度与时间的关系",
+      "sectionTitle": "匀变速直线运动的速度与时间的关系",
+      "sectionPath": "textbooks/人教版/必修一/第二章-匀变速直线运动的研究/2-匀变速直线运动的速度与时间的关系",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "3-匀变速直线运动的位移与时间的关系",
+      "sectionTitle": "匀变速直线运动的位移与时间的关系",
+      "sectionPath": "textbooks/人教版/必修一/第二章-匀变速直线运动的研究/3-匀变速直线运动的位移与时间的关系",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "4-自由落体运动",
+      "sectionTitle": "自由落体运动",
+      "sectionPath": "textbooks/人教版/必修一/第二章-匀变速直线运动的研究/4-自由落体运动",
+      "chunkCount": 9
+    }
+  ]
+}

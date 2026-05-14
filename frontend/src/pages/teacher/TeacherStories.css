@@ -1,0 +1,214 @@
+.t-filter-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.t-filter-tab {
+  padding: 9px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(18, 42, 64, 0.08);
+  background: rgba(255, 255, 255, 0.66);
+  color: var(--text-soft);
+  font-size: 13px;
+  font-weight: 500;
+  transition: background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.t-filter-tab:hover { background: #ffffff; }
+
+.t-filter-tab.active {
+  background: linear-gradient(180deg, var(--accent), var(--accent-strong));
+  color: white;
+  border-color: transparent;
+}
+
+.t-empty {
+  text-align: center;
+  padding: 48px;
+  color: var(--text-faint);
+  font-size: 14px;
+}
+
+.stories-tip {
+  margin-bottom: 16px;
+  padding: 12px 14px;
+  border: 1px solid rgba(49, 130, 206, 0.16);
+  border-radius: 12px;
+  background: rgba(49, 130, 206, 0.08);
+  color: #245b8f;
+  font-size: 13px;
+}
+
+.story-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 18, 29, 0.38);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+  backdrop-filter: blur(12px);
+  padding: 24px;
+}
+
+.modal-box {
+  background: linear-gradient(180deg, rgba(251, 252, 254, 0.96), rgba(243, 247, 250, 0.95));
+  border-radius: 24px;
+  padding: 28px;
+  width: 520px;
+  max-width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.76);
+  box-shadow: 0 30px 70px rgba(6, 16, 27, 0.18);
+}
+
+.modal-box-versions {
+  width: 920px;
+}
+
+.story-versions-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.story-versions-head h2 {
+  margin: 0 0 6px;
+  font-size: 22px;
+  color: var(--text-strong);
+}
+
+.story-versions-head p {
+  margin: 0;
+  color: var(--text-soft);
+  font-size: 14px;
+}
+
+.version-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-height: 70vh;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.version-card {
+  border: 1px solid rgba(18, 42, 64, 0.08);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.84);
+  padding: 16px;
+}
+
+.version-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.version-title-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.version-title-group strong {
+  font-size: 18px;
+  color: var(--text-strong);
+}
+
+.version-meta {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+  color: var(--text-soft);
+  font-size: 13px;
+}
+
+.version-targets {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.version-target-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-radius: 14px;
+  background: rgba(245, 248, 251, 0.92);
+  padding: 12px 14px;
+}
+
+.version-target-row > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.version-target-row strong {
+  color: var(--text-strong);
+  font-size: 14px;
+}
+
+.version-target-row span {
+  color: var(--text-soft);
+  font-size: 12px;
+}
+
+.version-empty {
+  padding: 20px 0;
+}
+
+.btn-secondary {
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.76);
+  border: 1px solid rgba(18, 42, 64, 0.08);
+  border-radius: 14px;
+  color: var(--text-soft);
+  font-size: 13px;
+  transition: background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.btn-secondary:hover {
+  background: #ffffff;
+  color: var(--text-strong);
+  border-color: rgba(18, 42, 64, 0.12);
+}
+
+@media (max-width: 960px) {
+  .t-card {
+    overflow-x: auto;
+  }
+
+  .t-table {
+    min-width: 760px;
+  }
+
+  .story-versions-head,
+  .version-card-top,
+  .version-target-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .modal-box-versions {
+    width: 100%;
+  }
+}

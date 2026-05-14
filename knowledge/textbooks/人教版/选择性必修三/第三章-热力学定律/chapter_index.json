@@ -1,0 +1,29 @@
+{
+  "chapter": "第三章-热力学定律",
+  "sections": [
+    {
+      "sectionDir": "1-功、热和内能的改变",
+      "sectionTitle": "功、热和内能的改变",
+      "sectionPath": "textbooks/人教版/选择性必修三/第三章-热力学定律/1-功、热和内能的改变",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "2-热力学第一定律",
+      "sectionTitle": "热力学第一定律",
+      "sectionPath": "textbooks/人教版/选择性必修三/第三章-热力学定律/2-热力学第一定律",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "3-能量守恒定律",
+      "sectionTitle": "能量守恒定律",
+      "sectionPath": "textbooks/人教版/选择性必修三/第三章-热力学定律/3-能量守恒定律",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "4-热力学第二定律",
+      "sectionTitle": "热力学第二定律",
+      "sectionPath": "textbooks/人教版/选择性必修三/第三章-热力学定律/4-热力学第二定律",
+      "chunkCount": 7
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "chapter": "第三章-机械波",
+  "sections": [
+    {
+      "sectionDir": "第一节-机械波的产生和传播",
+      "sectionTitle": "机械波的产生和传播",
+      "sectionPath": "textbooks/粤教版/选择性必修一/第三章-机械波/第一节-机械波的产生和传播",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第二节-机械波的描述",
+      "sectionTitle": "机械波的描述",
+      "sectionPath": "textbooks/粤教版/选择性必修一/第三章-机械波/第二节-机械波的描述",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第三节-机械波的传播现象",
+      "sectionTitle": "机械波的传播现象",
+      "sectionPath": "textbooks/粤教版/选择性必修一/第三章-机械波/第三节-机械波的传播现象",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第四节-多普勒效应",
+      "sectionTitle": "多普勒效应",
+      "sectionPath": "textbooks/粤教版/选择性必修一/第三章-机械波/第四节-多普勒效应",
+      "chunkCount": 6
+    }
+  ]
+}

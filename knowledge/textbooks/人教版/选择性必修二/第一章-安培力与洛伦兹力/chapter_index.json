@@ -1,0 +1,29 @@
+{
+  "chapter": "第一章-安培力与洛伦兹力",
+  "sections": [
+    {
+      "sectionDir": "1-磁场对通电导线的作用力",
+      "sectionTitle": "磁场对通电导线的作用力",
+      "sectionPath": "textbooks/人教版/选择性必修二/第一章-安培力与洛伦兹力/1-磁场对通电导线的作用力",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "2-磁场对运动电荷的作用力",
+      "sectionTitle": "磁场对运动电荷的作用力",
+      "sectionPath": "textbooks/人教版/选择性必修二/第一章-安培力与洛伦兹力/2-磁场对运动电荷的作用力",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "3-带电粒子在匀强磁场中的运动",
+      "sectionTitle": "带电粒子在匀强磁场中的运动",
+      "sectionPath": "textbooks/人教版/选择性必修二/第一章-安培力与洛伦兹力/3-带电粒子在匀强磁场中的运动",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "4-质谱仪与回旋加速器",
+      "sectionTitle": "质谱仪与回旋加速器",
+      "sectionPath": "textbooks/人教版/选择性必修二/第一章-安培力与洛伦兹力/4-质谱仪与回旋加速器",
+      "chunkCount": 5
+    }
+  ]
+}

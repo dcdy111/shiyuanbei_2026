@@ -1,0 +1,806 @@
+[
+  {
+    "chapter": "第五章-曲线运动",
+    "section": "曲线运动",
+    "sectionPath": "textbooks/沪科技版/必修二/第五章-曲线运动/第一节-曲线运动",
+    "chunkCount": 3,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/必修二/第五章-曲线运动/第一节-曲线运动/_chunks/chunk-001.md",
+        "chars": 790
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/必修二/第五章-曲线运动/第一节-曲线运动/_chunks/chunk-002.md",
+        "chars": 762
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/必修二/第五章-曲线运动/第一节-曲线运动/_chunks/chunk-003.md",
+        "chars": 758
+      }
+    ],
+    "knowledgePoints": [
+      "-曲线运动"
+    ],
+    "conceptAliases": [
+      "曲线运动",
+      "一条曲线",
+      "石块所做的曲",
+      "该段时间内物体合运动的位"
+    ]
+  },
+  {
+    "chapter": "第五章-曲线运动",
+    "section": "平抛运动",
+    "sectionPath": "textbooks/沪科技版/必修二/第五章-曲线运动/第二节-平抛运动",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/必修二/第五章-曲线运动/第二节-平抛运动/_chunks/chunk-001.md",
+        "chars": 1057
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/必修二/第五章-曲线运动/第二节-平抛运动/_chunks/chunk-002.md",
+        "chars": 776
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/必修二/第五章-曲线运动/第二节-平抛运动/_chunks/chunk-003.md",
+        "chars": 677
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/必修二/第五章-曲线运动/第二节-平抛运动/_chunks/chunk-004.md",
+        "chars": 741
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/必修二/第五章-曲线运动/第二节-平抛运动/_chunks/chunk-005.md",
+        "chars": 681
+      }
+    ],
+    "knowledgePoints": [
+      "-平抛运动",
+      "平抛运动"
+    ],
+    "conceptAliases": [
+      "平抛运动",
+      "抛体运动",
+      "物资包平抛运动的飞行时间",
+      "释放物资包的位置与目标位"
+    ]
+  },
+  {
+    "chapter": "第五章-曲线运动",
+    "section": "圆周运动",
+    "sectionPath": "textbooks/沪科技版/必修二/第五章-曲线运动/第三节-圆周运动",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/必修二/第五章-曲线运动/第三节-圆周运动/_chunks/chunk-001.md",
+        "chars": 893
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/必修二/第五章-曲线运动/第三节-圆周运动/_chunks/chunk-002.md",
+        "chars": 841
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/必修二/第五章-曲线运动/第三节-圆周运动/_chunks/chunk-003.md",
+        "chars": 835
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/必修二/第五章-曲线运动/第三节-圆周运动/_chunks/chunk-004.md",
+        "chars": 620
+      }
+    ],
+    "knowledgePoints": [
+      "-圆周运动",
+      "圆周运动"
+    ],
+    "conceptAliases": [
+      "圆周运动",
+      "物体在这一位置的瞬时速度",
+      "该位置圆周",
+      "上例中的v2"
+    ]
+  },
+  {
+    "chapter": "第五章-曲线运动",
+    "section": "向心力 向心加速度",
+    "sectionPath": "textbooks/沪科技版/必修二/第五章-曲线运动/第四节-向心力-向心加速度",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/必修二/第五章-曲线运动/第四节-向心力-向心加速度/_chunks/chunk-001.md",
+        "chars": 965
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/必修二/第五章-曲线运动/第四节-向心力-向心加速度/_chunks/chunk-002.md",
+        "chars": 687
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/必修二/第五章-曲线运动/第四节-向心力-向心加速度/_chunks/chunk-003.md",
+        "chars": 684
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/必修二/第五章-曲线运动/第四节-向心力-向心加速度/_chunks/chunk-004.md",
+        "chars": 804
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/必修二/第五章-曲线运动/第四节-向心力-向心加速度/_chunks/chunk-005.md",
+        "chars": 855
+      }
+    ],
+    "knowledgePoints": [
+      "-向心力-向心加速度",
+      "向心力",
+      "向心加速度",
+      "圆周运动"
+    ],
+    "conceptAliases": [
+      "向心力-向心加速度",
+      "向心力",
+      "向心加速度",
+      "圆周运动",
+      "游客所受的向心力"
+    ]
+  },
+  {
+    "chapter": "第五章-曲线运动",
+    "section": "圆周运动的应用",
+    "sectionPath": "textbooks/沪科技版/必修二/第五章-曲线运动/第五节-圆周运动的应用",
+    "chunkCount": 6,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/必修二/第五章-曲线运动/第五节-圆周运动的应用/_chunks/chunk-001.md",
+        "chars": 1014
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/必修二/第五章-曲线运动/第五节-圆周运动的应用/_chunks/chunk-002.md",
+        "chars": 646
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/必修二/第五章-曲线运动/第五节-圆周运动的应用/_chunks/chunk-003.md",
+        "chars": 1186
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/必修二/第五章-曲线运动/第五节-圆周运动的应用/_chunks/chunk-004.md",
+        "chars": 542
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/必修二/第五章-曲线运动/第五节-圆周运动的应用/_chunks/chunk-005.md",
+        "chars": 1016
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科技版/必修二/第五章-曲线运动/第五节-圆周运动的应用/_chunks/chunk-006.md",
+        "chars": 878
+      }
+    ],
+    "knowledgePoints": [
+      "-圆周运动的应用",
+      "向心力",
+      "向心加速度",
+      "圆周运动",
+      "平抛运动"
+    ],
+    "conceptAliases": [
+      "圆周运动的应用",
+      "向心力",
+      "向心加速度",
+      "圆周运动",
+      "平抛运动",
+      "过荷",
+      "离心现象",
+      "飞行员进行提升",
+      "其中一种"
+    ]
+  },
+  {
+    "chapter": "第六章-万有引力定律",
+    "section": "万有引力定律",
+    "sectionPath": "textbooks/沪科技版/必修二/第六章-万有引力定律/第二节-万有引力定律",
+    "chunkCount": 1,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/必修二/第六章-万有引力定律/第二节-万有引力定律/_chunks/chunk-001.md",
+        "chars": 329
+      }
+    ],
+    "knowledgePoints": [
+      "-万有引力定律",
+      "万有引力定律",
+      "圆周运动"
+    ],
+    "conceptAliases": [
+      "万有引力定律",
+      "圆周运动"
+    ]
+  },
+  {
+    "chapter": "第六章-万有引力定律",
+    "section": "行星的运动",
+    "sectionPath": "textbooks/沪科技版/必修二/第六章-万有引力定律/第一节-行星的运动",
+    "chunkCount": 7,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/必修二/第六章-万有引力定律/第一节-行星的运动/_chunks/chunk-001.md",
+        "chars": 514
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/必修二/第六章-万有引力定律/第一节-行星的运动/_chunks/chunk-002.md",
+        "chars": 794
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/必修二/第六章-万有引力定律/第一节-行星的运动/_chunks/chunk-003.md",
+        "chars": 873
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/必修二/第六章-万有引力定律/第一节-行星的运动/_chunks/chunk-004.md",
+        "chars": 476
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/必修二/第六章-万有引力定律/第一节-行星的运动/_chunks/chunk-005.md",
+        "chars": 1034
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科技版/必修二/第六章-万有引力定律/第一节-行星的运动/_chunks/chunk-006.md",
+        "chars": 602
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科技版/必修二/第六章-万有引力定律/第一节-行星的运动/_chunks/chunk-007.md",
+        "chars": 711
+      }
+    ],
+    "knowledgePoints": [
+      "-行星的运动",
+      "万有引力定律",
+      "开普勒第一定律",
+      "开普勒第二定律"
+    ],
+    "conceptAliases": [
+      "行星的运动",
+      "万有引力定律",
+      "开普勒第一定律",
+      "开普勒第二定律",
+      "这样在科学的大道上前",
+      "椭圆的长轴",
+      "这个下落才"
+    ]
+  },
+  {
+    "chapter": "第六章-万有引力定律",
+    "section": "万有引力定律的应用",
+    "sectionPath": "textbooks/沪科技版/必修二/第六章-万有引力定律/第三节-万有引力定律的应用",
+    "chunkCount": 9,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/必修二/第六章-万有引力定律/第三节-万有引力定律的应用/_chunks/chunk-001.md",
+        "chars": 381
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/必修二/第六章-万有引力定律/第三节-万有引力定律的应用/_chunks/chunk-002.md",
+        "chars": 900
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/必修二/第六章-万有引力定律/第三节-万有引力定律的应用/_chunks/chunk-003.md",
+        "chars": 936
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/必修二/第六章-万有引力定律/第三节-万有引力定律的应用/_chunks/chunk-004.md",
+        "chars": 780
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/必修二/第六章-万有引力定律/第三节-万有引力定律的应用/_chunks/chunk-005.md",
+        "chars": 1069
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科技版/必修二/第六章-万有引力定律/第三节-万有引力定律的应用/_chunks/chunk-006.md",
+        "chars": 1027
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科技版/必修二/第六章-万有引力定律/第三节-万有引力定律的应用/_chunks/chunk-007.md",
+        "chars": 326
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科技版/必修二/第六章-万有引力定律/第三节-万有引力定律的应用/_chunks/chunk-008.md",
+        "chars": 929
+      },
+      {
+        "name": "chunk-009.md",
+        "path": "textbooks/沪科技版/必修二/第六章-万有引力定律/第三节-万有引力定律的应用/_chunks/chunk-009.md",
+        "chars": 435
+      }
+    ],
+    "knowledgePoints": [
+      "-万有引力定律的应用",
+      "第一宇宙速度",
+      "第二宇宙速度",
+      "第三宇宙速度",
+      "万有引力定律",
+      "向心力"
+    ],
+    "conceptAliases": [
+      "万有引力定律的应用",
+      "第一宇宙速度",
+      "第二宇宙速度",
+      "第三宇宙速度",
+      "万有引力定律",
+      "向心力",
+      "太阳系的第八颗行星海王星",
+      "物体在地面附近绕地球做匀",
+      "圆周运动"
+    ]
+  },
+  {
+    "chapter": "第七章-机械能守恒定律",
+    "section": "功率",
+    "sectionPath": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第二节-功率",
+    "chunkCount": 1,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第二节-功率/_chunks/chunk-001.md",
+        "chars": 825
+      }
+    ],
+    "knowledgePoints": [
+      "-功率",
+      "机械能守恒定律",
+      "动能定理",
+      "重力势能"
+    ],
+    "conceptAliases": [
+      "功率",
+      "机械能守恒定律",
+      "动能定理",
+      "重力势能",
+      "机械功"
+    ]
+  },
+  {
+    "chapter": "第七章-机械能守恒定律",
+    "section": "机械能守恒定律",
+    "sectionPath": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第五节-机械能守恒定律",
+    "chunkCount": 14,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第五节-机械能守恒定律/_chunks/chunk-001.md",
+        "chars": 628
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第五节-机械能守恒定律/_chunks/chunk-002.md",
+        "chars": 778
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第五节-机械能守恒定律/_chunks/chunk-003.md",
+        "chars": 883
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第五节-机械能守恒定律/_chunks/chunk-004.md",
+        "chars": 742
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第五节-机械能守恒定律/_chunks/chunk-005.md",
+        "chars": 1195
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第五节-机械能守恒定律/_chunks/chunk-006.md",
+        "chars": 338
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第五节-机械能守恒定律/_chunks/chunk-007.md",
+        "chars": 926
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第五节-机械能守恒定律/_chunks/chunk-008.md",
+        "chars": 780
+      },
+      {
+        "name": "chunk-009.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第五节-机械能守恒定律/_chunks/chunk-009.md",
+        "chars": 1028
+      },
+      {
+        "name": "chunk-010.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第五节-机械能守恒定律/_chunks/chunk-010.md",
+        "chars": 987
+      },
+      {
+        "name": "chunk-011.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第五节-机械能守恒定律/_chunks/chunk-011.md",
+        "chars": 947
+      },
+      {
+        "name": "chunk-012.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第五节-机械能守恒定律/_chunks/chunk-012.md",
+        "chars": 684
+      },
+      {
+        "name": "chunk-013.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第五节-机械能守恒定律/_chunks/chunk-013.md",
+        "chars": 959
+      },
+      {
+        "name": "chunk-014.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第五节-机械能守恒定律/_chunks/chunk-014.md",
+        "chars": 775
+      }
+    ],
+    "knowledgePoints": [
+      "-机械能守恒定律",
+      "机械能守恒定律"
+    ],
+    "conceptAliases": [
+      "机械能守恒定律",
+      "每一段微小位移上"
+    ]
+  },
+  {
+    "chapter": "第七章-机械能守恒定律",
+    "section": "重力势能",
+    "sectionPath": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第四节-重力势能",
+    "chunkCount": 1,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第四节-重力势能/_chunks/chunk-001.md",
+        "chars": 381
+      }
+    ],
+    "knowledgePoints": [
+      "-重力势能",
+      "机械能守恒定律",
+      "重力势能"
+    ],
+    "conceptAliases": [
+      "重力势能",
+      "机械能守恒定律",
+      "运动员重力势能变化的过程"
+    ]
+  },
+  {
+    "chapter": "第七章-机械能守恒定律",
+    "section": "动能 动能定理",
+    "sectionPath": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第三节-动能-动能定理",
+    "chunkCount": 13,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第三节-动能-动能定理/_chunks/chunk-001.md",
+        "chars": 897
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第三节-动能-动能定理/_chunks/chunk-002.md",
+        "chars": 865
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第三节-动能-动能定理/_chunks/chunk-003.md",
+        "chars": 844
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第三节-动能-动能定理/_chunks/chunk-004.md",
+        "chars": 913
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第三节-动能-动能定理/_chunks/chunk-005.md",
+        "chars": 890
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第三节-动能-动能定理/_chunks/chunk-006.md",
+        "chars": 411
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第三节-动能-动能定理/_chunks/chunk-007.md",
+        "chars": 1077
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第三节-动能-动能定理/_chunks/chunk-008.md",
+        "chars": 1044
+      },
+      {
+        "name": "chunk-009.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第三节-动能-动能定理/_chunks/chunk-009.md",
+        "chars": 886
+      },
+      {
+        "name": "chunk-010.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第三节-动能-动能定理/_chunks/chunk-010.md",
+        "chars": 957
+      },
+      {
+        "name": "chunk-011.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第三节-动能-动能定理/_chunks/chunk-011.md",
+        "chars": 850
+      },
+      {
+        "name": "chunk-012.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第三节-动能-动能定理/_chunks/chunk-012.md",
+        "chars": 899
+      },
+      {
+        "name": "chunk-013.md",
+        "path": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第三节-动能-动能定理/_chunks/chunk-013.md",
+        "chars": 996
+      }
+    ],
+    "knowledgePoints": [
+      "-动能-动能定理",
+      "机械能守恒定律",
+      "动能定理",
+      "重力势能"
+    ],
+    "conceptAliases": [
+      "动能-动能定理",
+      "机械能守恒定律",
+      "动能定理",
+      "重力势能",
+      "物体相对于零势能面的高",
+      "地球表面附近的引力势能",
+      "重力做功与重力势能变化量"
+    ]
+  },
+  {
+    "chapter": "第八章-牛顿力学的局限性",
+    "section": "了解物体的曲线运动及其条件 ，认识平抛运动规律，用线速度、角速度和周期等概",
+    "sectionPath": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/1-了解物体的曲线运动及其条件-，认识平抛运动规律，用线速度、角速度和周期等概",
+    "chunkCount": 1,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/1-了解物体的曲线运动及其条件-，认识平抛运动规律，用线速度、角速度和周期等概/_chunks/chunk-001.md",
+        "chars": 381
+      }
+    ],
+    "knowledgePoints": [
+      "了解物体的曲线运动及其条件-，认识平抛运动规律，用线速度、角速度和周期等概",
+      "机械能守恒定律",
+      "平抛运动"
+    ],
+    "conceptAliases": [
+      "机械能守恒定律",
+      "平抛运动"
+    ]
+  },
+  {
+    "chapter": "第八章-牛顿力学的局限性",
+    "section": "通过实验探究平抛运动和匀速圆周运动的规律",
+    "sectionPath": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/2-通过实验探究平抛运动和匀速圆周运动的规律",
+    "chunkCount": 1,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/2-通过实验探究平抛运动和匀速圆周运动的规律/_chunks/chunk-001.md",
+        "chars": 457
+      }
+    ],
+    "knowledgePoints": [
+      "通过实验探究平抛运动和匀速圆周运动的规律",
+      "万有引力定律",
+      "圆周运动",
+      "平抛运动"
+    ],
+    "conceptAliases": [
+      "万有引力定律",
+      "圆周运动",
+      "平抛运动"
+    ]
+  },
+  {
+    "chapter": "第八章-牛顿力学的局限性",
+    "section": "运用运动合成与分解的方法分析生活中的抛体运动 ，运用牛顿第二定律分析匀速圆",
+    "sectionPath": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/3-运用运动合成与分解的方法分析生活中的抛体运动-，运用牛顿第二定律分析匀速圆",
+    "chunkCount": 1,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/3-运用运动合成与分解的方法分析生活中的抛体运动-，运用牛顿第二定律分析匀速圆/_chunks/chunk-001.md",
+        "chars": 1152
+      }
+    ],
+    "knowledgePoints": [
+      "运用运动合成与分解的方法分析生活中的抛体运动-，运用牛顿第二定律分析匀速圆"
+    ],
+    "conceptAliases": [
+      "质子具有的动能"
+    ]
+  },
+  {
+    "chapter": "第八章-牛顿力学的局限性",
+    "section": "牛顿力学的局限性",
+    "sectionPath": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第一节-牛顿力学的局限性",
+    "chunkCount": 2,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第一节-牛顿力学的局限性/_chunks/chunk-001.md",
+        "chars": 1093
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第一节-牛顿力学的局限性/_chunks/chunk-002.md",
+        "chars": 574
+      }
+    ],
+    "knowledgePoints": [
+      "-牛顿力学的局限性"
+    ],
+    "conceptAliases": [
+      "牛顿力学的局限性"
+    ]
+  },
+  {
+    "chapter": "第八章-牛顿力学的局限性",
+    "section": "相对论初步",
+    "sectionPath": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第二节-相对论初步",
+    "chunkCount": 10,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第二节-相对论初步/_chunks/chunk-001.md",
+        "chars": 617
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第二节-相对论初步/_chunks/chunk-002.md",
+        "chars": 907
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第二节-相对论初步/_chunks/chunk-003.md",
+        "chars": 725
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第二节-相对论初步/_chunks/chunk-004.md",
+        "chars": 691
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第二节-相对论初步/_chunks/chunk-005.md",
+        "chars": 816
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第二节-相对论初步/_chunks/chunk-006.md",
+        "chars": 1080
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第二节-相对论初步/_chunks/chunk-007.md",
+        "chars": 623
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第二节-相对论初步/_chunks/chunk-008.md",
+        "chars": 1102
+      },
+      {
+        "name": "chunk-009.md",
+        "path": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第二节-相对论初步/_chunks/chunk-009.md",
+        "chars": 974
+      },
+      {
+        "name": "chunk-010.md",
+        "path": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第二节-相对论初步/_chunks/chunk-010.md",
+        "chars": 959
+      }
+    ],
+    "knowledgePoints": [
+      "-相对论初步"
+    ],
+    "conceptAliases": [
+      "相对论初步",
+      "光速",
+      "同时的相对性",
+      "自然的结论"
+    ]
+  },
+  {
+    "chapter": "第八章-牛顿力学的局限性",
+    "section": "宇宙的起源与演化",
+    "sectionPath": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第三节-宇宙的起源与演化",
+    "chunkCount": 8,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第三节-宇宙的起源与演化/_chunks/chunk-001.md",
+        "chars": 587
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第三节-宇宙的起源与演化/_chunks/chunk-002.md",
+        "chars": 1021
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第三节-宇宙的起源与演化/_chunks/chunk-003.md",
+        "chars": 770
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第三节-宇宙的起源与演化/_chunks/chunk-004.md",
+        "chars": 1039
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第三节-宇宙的起源与演化/_chunks/chunk-005.md",
+        "chars": 1089
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第三节-宇宙的起源与演化/_chunks/chunk-006.md",
+        "chars": 448
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第三节-宇宙的起源与演化/_chunks/chunk-007.md",
+        "chars": 1171
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第三节-宇宙的起源与演化/_chunks/chunk-008.md",
+        "chars": 818
+      }
+    ],
+    "knowledgePoints": [
+      "-宇宙的起源与演化"
+    ],
+    "conceptAliases": [
+      "宇宙的起源与演化",
+      "人类目",
+      "所谓的奥尔伯斯佯谬",
+      "哈勃定律",
+      "一颗白矮星"
+    ]
+  }
+]

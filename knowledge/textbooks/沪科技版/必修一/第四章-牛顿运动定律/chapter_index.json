@@ -1,0 +1,53 @@
+{
+  "chapter": "第四章-牛顿运动定律",
+  "sections": [
+    {
+      "sectionDir": "1-认识和理解位移、速度、加速度等物理量",
+      "sectionTitle": "认识和理解位移、速度、加速度等物理量",
+      "sectionPath": "textbooks/沪科技版/必修一/第四章-牛顿运动定律/1-认识和理解位移、速度、加速度等物理量",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "2-经历质点模型的建构过程，初步学会测量物体的瞬时速度",
+      "sectionTitle": "经历质点模型的建构过程，初步学会测量物体的瞬时速度",
+      "sectionPath": "textbooks/沪科技版/必修一/第四章-牛顿运动定律/2-经历质点模型的建构过程，初步学会测量物体的瞬时速度",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "3-学习用文字、关系式、图像描述简单的实际运动",
+      "sectionTitle": "学习用文字、关系式、图像描述简单的实际运动",
+      "sectionPath": "textbooks/沪科技版/必修一/第四章-牛顿运动定律/3-学习用文字、关系式、图像描述简单的实际运动",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "第一节-牛顿第一定律",
+      "sectionTitle": "牛顿第一定律",
+      "sectionPath": "textbooks/沪科技版/必修一/第四章-牛顿运动定律/第一节-牛顿第一定律",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "第二节-牛顿第二定律",
+      "sectionTitle": "牛顿第二定律",
+      "sectionPath": "textbooks/沪科技版/必修一/第四章-牛顿运动定律/第二节-牛顿第二定律",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第三节-力学单位制",
+      "sectionTitle": "力学单位制",
+      "sectionPath": "textbooks/沪科技版/必修一/第四章-牛顿运动定律/第三节-力学单位制",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "第四节-牛顿第三定律",
+      "sectionTitle": "牛顿第三定律",
+      "sectionPath": "textbooks/沪科技版/必修一/第四章-牛顿运动定律/第四节-牛顿第三定律",
+      "chunkCount": 2
+    },
+    {
+      "sectionDir": "第五节-牛顿运动定律的应用",
+      "sectionTitle": "牛顿运动定律的应用",
+      "sectionPath": "textbooks/沪科技版/必修一/第四章-牛顿运动定律/第五节-牛顿运动定律的应用",
+      "chunkCount": 11
+    }
+  ]
+}

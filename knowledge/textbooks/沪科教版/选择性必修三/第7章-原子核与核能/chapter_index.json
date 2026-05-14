@@ -1,0 +1,35 @@
+{
+  "chapter": "第7章-原子核与核能",
+  "sections": [
+    {
+      "sectionDir": "7-1-原子核结构探秘",
+      "sectionTitle": "原子核结构探秘",
+      "sectionPath": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-1-原子核结构探秘",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "7-2-原子核的衰变",
+      "sectionTitle": "原子核的衰变",
+      "sectionPath": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-2-原子核的衰变",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "7-3-原子核的结合能",
+      "sectionTitle": "原子核的结合能",
+      "sectionPath": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-3-原子核的结合能",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "7-4-裂变与聚变",
+      "sectionTitle": "裂变与聚变",
+      "sectionPath": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-4-裂变与聚变",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "7-5-粒子物理与宇宙起源",
+      "sectionTitle": "粒子物理与宇宙起源",
+      "sectionPath": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-5-粒子物理与宇宙起源",
+      "chunkCount": 9
+    }
+  ]
+}

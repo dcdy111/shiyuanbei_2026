@@ -1,0 +1,1274 @@
+[
+  {
+    "chapter": "第1章-电荷的相互作用",
+    "section": "静电现象与电荷守恒",
+    "sectionPath": "textbooks/沪科教版/必修三/第1章-电荷的相互作用/1-1-静电现象与电荷守恒",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修三/第1章-电荷的相互作用/1-1-静电现象与电荷守恒/_chunks/chunk-001.md",
+        "chars": 1134
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修三/第1章-电荷的相互作用/1-1-静电现象与电荷守恒/_chunks/chunk-002.md",
+        "chars": 650
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修三/第1章-电荷的相互作用/1-1-静电现象与电荷守恒/_chunks/chunk-003.md",
+        "chars": 628
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修三/第1章-电荷的相互作用/1-1-静电现象与电荷守恒/_chunks/chunk-004.md",
+        "chars": 772
+      }
+    ],
+    "knowledgePoints": [
+      "1-静电现象与电荷守恒"
+    ],
+    "conceptAliases": [
+      "静电现象与电荷守恒",
+      "自由电子",
+      "电子的比荷",
+      "电子所带的电荷"
+    ]
+  },
+  {
+    "chapter": "第1章-电荷的相互作用",
+    "section": "电荷相互作用的规律",
+    "sectionPath": "textbooks/沪科教版/必修三/第1章-电荷的相互作用/1-2-电荷相互作用的规律",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修三/第1章-电荷的相互作用/1-2-电荷相互作用的规律/_chunks/chunk-001.md",
+        "chars": 724
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修三/第1章-电荷的相互作用/1-2-电荷相互作用的规律/_chunks/chunk-002.md",
+        "chars": 717
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修三/第1章-电荷的相互作用/1-2-电荷相互作用的规律/_chunks/chunk-003.md",
+        "chars": 1147
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修三/第1章-电荷的相互作用/1-2-电荷相互作用的规律/_chunks/chunk-004.md",
+        "chars": 868
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修三/第1章-电荷的相互作用/1-2-电荷相互作用的规律/_chunks/chunk-005.md",
+        "chars": 875
+      }
+    ],
+    "knowledgePoints": [
+      "2-电荷相互作用的规律"
+    ],
+    "conceptAliases": [
+      "电荷相互作用的规律",
+      "库仑定律"
+    ]
+  },
+  {
+    "chapter": "第1章-电荷的相互作用",
+    "section": "静电的应用和防护",
+    "sectionPath": "textbooks/沪科教版/必修三/第1章-电荷的相互作用/1-3-静电的应用和防护",
+    "chunkCount": 6,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修三/第1章-电荷的相互作用/1-3-静电的应用和防护/_chunks/chunk-001.md",
+        "chars": 824
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修三/第1章-电荷的相互作用/1-3-静电的应用和防护/_chunks/chunk-002.md",
+        "chars": 775
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修三/第1章-电荷的相互作用/1-3-静电的应用和防护/_chunks/chunk-003.md",
+        "chars": 938
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修三/第1章-电荷的相互作用/1-3-静电的应用和防护/_chunks/chunk-004.md",
+        "chars": 1099
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修三/第1章-电荷的相互作用/1-3-静电的应用和防护/_chunks/chunk-005.md",
+        "chars": 669
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/必修三/第1章-电荷的相互作用/1-3-静电的应用和防护/_chunks/chunk-006.md",
+        "chars": 1092
+      }
+    ],
+    "knowledgePoints": [
+      "3-静电的应用和防护"
+    ],
+    "conceptAliases": [
+      "静电的应用和防护",
+      "现代避雷针的雏形"
+    ]
+  },
+  {
+    "chapter": "第2章-电场的性质",
+    "section": "电场强度",
+    "sectionPath": "textbooks/沪科教版/必修三/第2章-电场的性质/2-1-电场强度",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-1-电场强度/_chunks/chunk-001.md",
+        "chars": 1106
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-1-电场强度/_chunks/chunk-002.md",
+        "chars": 757
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-1-电场强度/_chunks/chunk-003.md",
+        "chars": 1031
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-1-电场强度/_chunks/chunk-004.md",
+        "chars": 915
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-1-电场强度/_chunks/chunk-005.md",
+        "chars": 623
+      }
+    ],
+    "knowledgePoints": [
+      "1-电场强度",
+      "电场强度"
+    ],
+    "conceptAliases": [
+      "电场强度",
+      "电场力",
+      "静电场",
+      "电场在该点的电场强度",
+      "匀强",
+      "电场的叠加原理",
+      "在电场中画出的一些有方向",
+      "若干点电荷产"
+    ]
+  },
+  {
+    "chapter": "第2章-电场的性质",
+    "section": "电场力做功的特点 电势能",
+    "sectionPath": "textbooks/沪科教版/必修三/第2章-电场的性质/2-2-电场力做功的特点-电势能",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-2-电场力做功的特点-电势能/_chunks/chunk-001.md",
+        "chars": 638
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-2-电场力做功的特点-电势能/_chunks/chunk-002.md",
+        "chars": 771
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-2-电场力做功的特点-电势能/_chunks/chunk-003.md",
+        "chars": 857
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-2-电场力做功的特点-电势能/_chunks/chunk-004.md",
+        "chars": 1004
+      }
+    ],
+    "knowledgePoints": [
+      "2-电场力做功的特点-电势能",
+      "重力势能",
+      "电场强度",
+      "电势差"
+    ],
+    "conceptAliases": [
+      "电场力做功的特点-电势能",
+      "重力势能",
+      "电场强度",
+      "电势差",
+      "电场中"
+    ]
+  },
+  {
+    "chapter": "第2章-电场的性质",
+    "section": "电势 电荷在电场中的运动",
+    "sectionPath": "textbooks/沪科教版/必修三/第2章-电场的性质/2-3-电势-电荷在电场中的运动",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-3-电势-电荷在电场中的运动/_chunks/chunk-001.md",
+        "chars": 942
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-3-电势-电荷在电场中的运动/_chunks/chunk-002.md",
+        "chars": 997
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-3-电势-电荷在电场中的运动/_chunks/chunk-003.md",
+        "chars": 727
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-3-电势-电荷在电场中的运动/_chunks/chunk-004.md",
+        "chars": 483
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-3-电势-电荷在电场中的运动/_chunks/chunk-005.md",
+        "chars": 983
+      }
+    ],
+    "knowledgePoints": [
+      "3-电势-电荷在电场中的运动",
+      "重力势能",
+      "电场强度",
+      "电势差"
+    ],
+    "conceptAliases": [
+      "电势-电荷在电场中的运动",
+      "重力势能",
+      "电场强度",
+      "电势差",
+      "这一点的电",
+      "等势线",
+      "该处电势降落"
+    ]
+  },
+  {
+    "chapter": "第2章-电场的性质",
+    "section": "电容器 电容",
+    "sectionPath": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容",
+    "chunkCount": 81,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-001.md",
+        "chars": 1038
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-002.md",
+        "chars": 708
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-003.md",
+        "chars": 789
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-004.md",
+        "chars": 1082
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-005.md",
+        "chars": 514
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-006.md",
+        "chars": 907
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-007.md",
+        "chars": 990
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-008.md",
+        "chars": 947
+      },
+      {
+        "name": "chunk-009.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-009.md",
+        "chars": 908
+      },
+      {
+        "name": "chunk-010.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-010.md",
+        "chars": 746
+      },
+      {
+        "name": "chunk-011.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-011.md",
+        "chars": 599
+      },
+      {
+        "name": "chunk-012.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-012.md",
+        "chars": 841
+      },
+      {
+        "name": "chunk-013.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-013.md",
+        "chars": 804
+      },
+      {
+        "name": "chunk-014.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-014.md",
+        "chars": 872
+      },
+      {
+        "name": "chunk-015.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-015.md",
+        "chars": 1028
+      },
+      {
+        "name": "chunk-016.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-016.md",
+        "chars": 637
+      },
+      {
+        "name": "chunk-017.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-017.md",
+        "chars": 1112
+      },
+      {
+        "name": "chunk-018.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-018.md",
+        "chars": 712
+      },
+      {
+        "name": "chunk-019.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-019.md",
+        "chars": 1078
+      },
+      {
+        "name": "chunk-020.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-020.md",
+        "chars": 1343
+      },
+      {
+        "name": "chunk-021.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-021.md",
+        "chars": 890
+      },
+      {
+        "name": "chunk-022.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-022.md",
+        "chars": 1071
+      },
+      {
+        "name": "chunk-023.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-023.md",
+        "chars": 761
+      },
+      {
+        "name": "chunk-024.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-024.md",
+        "chars": 818
+      },
+      {
+        "name": "chunk-025.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-025.md",
+        "chars": 994
+      },
+      {
+        "name": "chunk-026.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-026.md",
+        "chars": 934
+      },
+      {
+        "name": "chunk-027.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-027.md",
+        "chars": 633
+      },
+      {
+        "name": "chunk-028.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-028.md",
+        "chars": 913
+      },
+      {
+        "name": "chunk-029.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-029.md",
+        "chars": 671
+      },
+      {
+        "name": "chunk-030.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-030.md",
+        "chars": 966
+      },
+      {
+        "name": "chunk-031.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-031.md",
+        "chars": 713
+      },
+      {
+        "name": "chunk-032.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-032.md",
+        "chars": 730
+      },
+      {
+        "name": "chunk-033.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-033.md",
+        "chars": 844
+      },
+      {
+        "name": "chunk-034.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-034.md",
+        "chars": 871
+      },
+      {
+        "name": "chunk-035.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-035.md",
+        "chars": 962
+      },
+      {
+        "name": "chunk-036.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-036.md",
+        "chars": 1177
+      },
+      {
+        "name": "chunk-037.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-037.md",
+        "chars": 734
+      },
+      {
+        "name": "chunk-038.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-038.md",
+        "chars": 860
+      },
+      {
+        "name": "chunk-039.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-039.md",
+        "chars": 879
+      },
+      {
+        "name": "chunk-040.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-040.md",
+        "chars": 1034
+      },
+      {
+        "name": "chunk-041.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-041.md",
+        "chars": 886
+      },
+      {
+        "name": "chunk-042.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-042.md",
+        "chars": 1193
+      },
+      {
+        "name": "chunk-043.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-043.md",
+        "chars": 1259
+      },
+      {
+        "name": "chunk-044.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-044.md",
+        "chars": 1059
+      },
+      {
+        "name": "chunk-045.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-045.md",
+        "chars": 1118
+      },
+      {
+        "name": "chunk-046.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-046.md",
+        "chars": 974
+      },
+      {
+        "name": "chunk-047.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-047.md",
+        "chars": 892
+      },
+      {
+        "name": "chunk-048.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-048.md",
+        "chars": 1111
+      },
+      {
+        "name": "chunk-049.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-049.md",
+        "chars": 983
+      },
+      {
+        "name": "chunk-050.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-050.md",
+        "chars": 895
+      },
+      {
+        "name": "chunk-051.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-051.md",
+        "chars": 541
+      },
+      {
+        "name": "chunk-052.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-052.md",
+        "chars": 724
+      },
+      {
+        "name": "chunk-053.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-053.md",
+        "chars": 885
+      },
+      {
+        "name": "chunk-054.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-054.md",
+        "chars": 585
+      },
+      {
+        "name": "chunk-055.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-055.md",
+        "chars": 1111
+      },
+      {
+        "name": "chunk-056.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-056.md",
+        "chars": 412
+      },
+      {
+        "name": "chunk-057.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-057.md",
+        "chars": 988
+      },
+      {
+        "name": "chunk-058.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-058.md",
+        "chars": 561
+      },
+      {
+        "name": "chunk-059.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-059.md",
+        "chars": 1070
+      },
+      {
+        "name": "chunk-060.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-060.md",
+        "chars": 1077
+      },
+      {
+        "name": "chunk-061.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-061.md",
+        "chars": 334
+      },
+      {
+        "name": "chunk-062.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-062.md",
+        "chars": 925
+      },
+      {
+        "name": "chunk-063.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-063.md",
+        "chars": 1102
+      },
+      {
+        "name": "chunk-064.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-064.md",
+        "chars": 1071
+      },
+      {
+        "name": "chunk-065.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-065.md",
+        "chars": 1060
+      },
+      {
+        "name": "chunk-066.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-066.md",
+        "chars": 868
+      },
+      {
+        "name": "chunk-067.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-067.md",
+        "chars": 818
+      },
+      {
+        "name": "chunk-068.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-068.md",
+        "chars": 974
+      },
+      {
+        "name": "chunk-069.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-069.md",
+        "chars": 710
+      },
+      {
+        "name": "chunk-070.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-070.md",
+        "chars": 792
+      },
+      {
+        "name": "chunk-071.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-071.md",
+        "chars": 941
+      },
+      {
+        "name": "chunk-072.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-072.md",
+        "chars": 721
+      },
+      {
+        "name": "chunk-073.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-073.md",
+        "chars": 1209
+      },
+      {
+        "name": "chunk-074.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-074.md",
+        "chars": 1000
+      },
+      {
+        "name": "chunk-075.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-075.md",
+        "chars": 881
+      },
+      {
+        "name": "chunk-076.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-076.md",
+        "chars": 1007
+      },
+      {
+        "name": "chunk-077.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-077.md",
+        "chars": 1093
+      },
+      {
+        "name": "chunk-078.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-078.md",
+        "chars": 1017
+      },
+      {
+        "name": "chunk-079.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-079.md",
+        "chars": 992
+      },
+      {
+        "name": "chunk-080.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-080.md",
+        "chars": 1176
+      },
+      {
+        "name": "chunk-081.md",
+        "path": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/_chunks/chunk-081.md",
+        "chars": 704
+      }
+    ],
+    "knowledgePoints": [
+      "4-电容器-电容",
+      "电势差"
+    ],
+    "conceptAliases": [
+      "电容器-电容",
+      "电势差",
+      "平行板电容器",
+      "充电",
+      "放电",
+      "电容器的电容",
+      "定片",
+      "击穿电压"
+    ]
+  },
+  {
+    "chapter": "第3章-电路",
+    "section": "多用电表",
+    "sectionPath": "textbooks/沪科教版/必修三/第3章-电路/3-1-多用电表",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修三/第3章-电路/3-1-多用电表/_chunks/chunk-001.md",
+        "chars": 947
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修三/第3章-电路/3-1-多用电表/_chunks/chunk-002.md",
+        "chars": 908
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修三/第3章-电路/3-1-多用电表/_chunks/chunk-003.md",
+        "chars": 746
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修三/第3章-电路/3-1-多用电表/_chunks/chunk-004.md",
+        "chars": 599
+      }
+    ],
+    "knowledgePoints": [
+      "1-多用电表"
+    ],
+    "conceptAliases": [
+      "多用电表",
+      "数字式多用电表"
+    ]
+  },
+  {
+    "chapter": "第3章-电路",
+    "section": "电流、 电压和电阻",
+    "sectionPath": "textbooks/沪科教版/必修三/第3章-电路/3-2-电流、-电压和电阻",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修三/第3章-电路/3-2-电流、-电压和电阻/_chunks/chunk-001.md",
+        "chars": 841
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修三/第3章-电路/3-2-电流、-电压和电阻/_chunks/chunk-002.md",
+        "chars": 804
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修三/第3章-电路/3-2-电流、-电压和电阻/_chunks/chunk-003.md",
+        "chars": 872
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修三/第3章-电路/3-2-电流、-电压和电阻/_chunks/chunk-004.md",
+        "chars": 1028
+      }
+    ],
+    "knowledgePoints": [
+      "2-电流、-电压和电阻",
+      "电势差"
+    ],
+    "conceptAliases": [
+      "电势差",
+      "电流",
+      "电势降落",
+      "电压",
+      "沿电流方向",
+      "电路中的电压"
+    ]
+  },
+  {
+    "chapter": "第3章-电路",
+    "section": "影响电阻的因素",
+    "sectionPath": "textbooks/沪科教版/必修三/第3章-电路/3-3-影响电阻的因素",
+    "chunkCount": 6,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修三/第3章-电路/3-3-影响电阻的因素/_chunks/chunk-001.md",
+        "chars": 637
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修三/第3章-电路/3-3-影响电阻的因素/_chunks/chunk-002.md",
+        "chars": 1112
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修三/第3章-电路/3-3-影响电阻的因素/_chunks/chunk-003.md",
+        "chars": 712
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修三/第3章-电路/3-3-影响电阻的因素/_chunks/chunk-004.md",
+        "chars": 1078
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修三/第3章-电路/3-3-影响电阻的因素/_chunks/chunk-005.md",
+        "chars": 1343
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/必修三/第3章-电路/3-3-影响电阻的因素/_chunks/chunk-006.md",
+        "chars": 890
+      }
+    ],
+    "knowledgePoints": [
+      "3-影响电阻的因素"
+    ],
+    "conceptAliases": [
+      "影响电阻的因素",
+      "超导现",
+      "超导体"
+    ]
+  },
+  {
+    "chapter": "第4章-闭合电路欧姆定律",
+    "section": "闭合电路欧姆定律",
+    "sectionPath": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-1-闭合电路欧姆定律",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-1-闭合电路欧姆定律/_chunks/chunk-001.md",
+        "chars": 1071
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-1-闭合电路欧姆定律/_chunks/chunk-002.md",
+        "chars": 761
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-1-闭合电路欧姆定律/_chunks/chunk-003.md",
+        "chars": 818
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-1-闭合电路欧姆定律/_chunks/chunk-004.md",
+        "chars": 994
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-1-闭合电路欧姆定律/_chunks/chunk-005.md",
+        "chars": 934
+      }
+    ],
+    "knowledgePoints": [
+      "1-闭合电路欧姆定律",
+      "重力势能"
+    ],
+    "conceptAliases": [
+      "闭合电路欧姆定律",
+      "重力势能",
+      "部分电路",
+      "闭合电路",
+      "全电路",
+      "使正电荷不断地由电源的负",
+      "电源内部非静电力移送单位"
+    ]
+  },
+  {
+    "chapter": "第4章-闭合电路欧姆定律",
+    "section": "闭合电路欧姆定律的应用",
+    "sectionPath": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-2-闭合电路欧姆定律的应用",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-2-闭合电路欧姆定律的应用/_chunks/chunk-001.md",
+        "chars": 633
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-2-闭合电路欧姆定律的应用/_chunks/chunk-002.md",
+        "chars": 913
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-2-闭合电路欧姆定律的应用/_chunks/chunk-003.md",
+        "chars": 671
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-2-闭合电路欧姆定律的应用/_chunks/chunk-004.md",
+        "chars": 966
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-2-闭合电路欧姆定律的应用/_chunks/chunk-005.md",
+        "chars": 713
+      }
+    ],
+    "knowledgePoints": [
+      "2-闭合电路欧姆定律的应用"
+    ],
+    "conceptAliases": [
+      "闭合电路欧姆定律的应用"
+    ]
+  },
+  {
+    "chapter": "第4章-闭合电路欧姆定律",
+    "section": "电路中的能量转化与守恒",
+    "sectionPath": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-3-电路中的能量转化与守恒",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-3-电路中的能量转化与守恒/_chunks/chunk-001.md",
+        "chars": 730
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-3-电路中的能量转化与守恒/_chunks/chunk-002.md",
+        "chars": 844
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-3-电路中的能量转化与守恒/_chunks/chunk-003.md",
+        "chars": 871
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-3-电路中的能量转化与守恒/_chunks/chunk-004.md",
+        "chars": 962
+      }
+    ],
+    "knowledgePoints": [
+      "3-电路中的能量转化与守恒"
+    ],
+    "conceptAliases": [
+      "电路中的能量转化与守恒",
+      "电功",
+      "焦耳定律",
+      "电能转化为机"
+    ]
+  },
+  {
+    "chapter": "第4章-闭合电路欧姆定律",
+    "section": "现代家庭电路",
+    "sectionPath": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-4-现代家庭电路",
+    "chunkCount": 7,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-4-现代家庭电路/_chunks/chunk-001.md",
+        "chars": 1177
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-4-现代家庭电路/_chunks/chunk-002.md",
+        "chars": 734
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-4-现代家庭电路/_chunks/chunk-003.md",
+        "chars": 860
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-4-现代家庭电路/_chunks/chunk-004.md",
+        "chars": 879
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-4-现代家庭电路/_chunks/chunk-005.md",
+        "chars": 1034
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-4-现代家庭电路/_chunks/chunk-006.md",
+        "chars": 886
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-4-现代家庭电路/_chunks/chunk-007.md",
+        "chars": 737
+      }
+    ],
+    "knowledgePoints": [
+      "4-现代家庭电路"
+    ],
+    "conceptAliases": [
+      "现代家庭电路"
+    ]
+  },
+  {
+    "chapter": "第5章-电磁场与电磁波",
+    "section": "电磁感应",
+    "sectionPath": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-3-电磁感应",
+    "chunkCount": 1,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-3-电磁感应/_chunks/chunk-001.md",
+        "chars": 454
+      }
+    ],
+    "knowledgePoints": [
+      "3-电磁感应"
+    ],
+    "conceptAliases": [
+      "电磁感应"
+    ]
+  },
+  {
+    "chapter": "第5章-电磁场与电磁波",
+    "section": "电磁波",
+    "sectionPath": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-4-电磁波",
+    "chunkCount": 1,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-4-电磁波/_chunks/chunk-001.md",
+        "chars": 1259
+      }
+    ],
+    "knowledgePoints": [
+      "4-电磁波"
+    ],
+    "conceptAliases": [
+      "电磁波",
+      "磁铁矿"
+    ]
+  },
+  {
+    "chapter": "第5章-电磁场与电磁波",
+    "section": "磁与人类文明",
+    "sectionPath": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-1-磁与人类文明",
+    "chunkCount": 2,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-1-磁与人类文明/_chunks/chunk-001.md",
+        "chars": 1059
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-1-磁与人类文明/_chunks/chunk-002.md",
+        "chars": 693
+      }
+    ],
+    "knowledgePoints": [
+      "1-磁与人类文明",
+      "变压器"
+    ],
+    "conceptAliases": [
+      "磁与人类文明",
+      "变压器",
+      "磁化",
+      "退磁",
+      "软磁性材料",
+      "硬磁性材料",
+      "存储容量"
+    ]
+  },
+  {
+    "chapter": "第5章-电磁场与电磁波",
+    "section": "磁场的描述",
+    "sectionPath": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-2-磁场的描述",
+    "chunkCount": 16,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-2-磁场的描述/_chunks/chunk-001.md",
+        "chars": 423
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-2-磁场的描述/_chunks/chunk-002.md",
+        "chars": 974
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-2-磁场的描述/_chunks/chunk-003.md",
+        "chars": 892
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-2-磁场的描述/_chunks/chunk-004.md",
+        "chars": 1111
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-2-磁场的描述/_chunks/chunk-005.md",
+        "chars": 983
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-2-磁场的描述/_chunks/chunk-006.md",
+        "chars": 895
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-2-磁场的描述/_chunks/chunk-007.md",
+        "chars": 541
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-2-磁场的描述/_chunks/chunk-008.md",
+        "chars": 724
+      },
+      {
+        "name": "chunk-009.md",
+        "path": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-2-磁场的描述/_chunks/chunk-009.md",
+        "chars": 885
+      },
+      {
+        "name": "chunk-010.md",
+        "path": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-2-磁场的描述/_chunks/chunk-010.md",
+        "chars": 585
+      },
+      {
+        "name": "chunk-011.md",
+        "path": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-2-磁场的描述/_chunks/chunk-011.md",
+        "chars": 1111
+      },
+      {
+        "name": "chunk-012.md",
+        "path": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-2-磁场的描述/_chunks/chunk-012.md",
+        "chars": 412
+      },
+      {
+        "name": "chunk-013.md",
+        "path": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-2-磁场的描述/_chunks/chunk-013.md",
+        "chars": 988
+      },
+      {
+        "name": "chunk-014.md",
+        "path": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-2-磁场的描述/_chunks/chunk-014.md",
+        "chars": 561
+      },
+      {
+        "name": "chunk-015.md",
+        "path": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-2-磁场的描述/_chunks/chunk-015.md",
+        "chars": 1070
+      },
+      {
+        "name": "chunk-016.md",
+        "path": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-2-磁场的描述/_chunks/chunk-016.md",
+        "chars": 1077
+      }
+    ],
+    "knowledgePoints": [
+      "2-磁场的描述",
+      "电场强度",
+      "变压器"
+    ],
+    "conceptAliases": [
+      "磁场的描述",
+      "电场强度",
+      "变压器",
+      "磁感应强度",
+      "磁感线的环绕方向"
+    ]
+  },
+  {
+    "chapter": "第6章-能源与可持续发展",
+    "section": "能源利用与环境污染",
+    "sectionPath": "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-2-能源利用与环境污染",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-2-能源利用与环境污染/_chunks/chunk-001.md",
+        "chars": 1071
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-2-能源利用与环境污染/_chunks/chunk-002.md",
+        "chars": 1060
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-2-能源利用与环境污染/_chunks/chunk-003.md",
+        "chars": 868
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-2-能源利用与环境污染/_chunks/chunk-004.md",
+        "chars": 818
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-2-能源利用与环境污染/_chunks/chunk-005.md",
+        "chars": 974
+      }
+    ],
+    "knowledgePoints": [
+      "2-能源利用与环境污染"
+    ],
+    "conceptAliases": [
+      "能源利用与环境污染",
+      "不可再生能源",
+      "可再生能源",
+      "痛阈",
+      "自然温室效应",
+      "在夜幕降临后"
+    ]
+  },
+  {
+    "chapter": "第6章-能源与可持续发展",
+    "section": "能源开发与环境保护",
+    "sectionPath": "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-3-能源开发与环境保护",
+    "chunkCount": 13,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-3-能源开发与环境保护/_chunks/chunk-001.md",
+        "chars": 710
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-3-能源开发与环境保护/_chunks/chunk-002.md",
+        "chars": 792
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-3-能源开发与环境保护/_chunks/chunk-003.md",
+        "chars": 941
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-3-能源开发与环境保护/_chunks/chunk-004.md",
+        "chars": 721
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-3-能源开发与环境保护/_chunks/chunk-005.md",
+        "chars": 1209
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-3-能源开发与环境保护/_chunks/chunk-006.md",
+        "chars": 1000
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-3-能源开发与环境保护/_chunks/chunk-007.md",
+        "chars": 881
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-3-能源开发与环境保护/_chunks/chunk-008.md",
+        "chars": 1007
+      },
+      {
+        "name": "chunk-009.md",
+        "path": "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-3-能源开发与环境保护/_chunks/chunk-009.md",
+        "chars": 1093
+      },
+      {
+        "name": "chunk-010.md",
+        "path": "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-3-能源开发与环境保护/_chunks/chunk-010.md",
+        "chars": 1017
+      },
+      {
+        "name": "chunk-011.md",
+        "path": "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-3-能源开发与环境保护/_chunks/chunk-011.md",
+        "chars": 992
+      },
+      {
+        "name": "chunk-012.md",
+        "path": "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-3-能源开发与环境保护/_chunks/chunk-012.md",
+        "chars": 1176
+      },
+      {
+        "name": "chunk-013.md",
+        "path": "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-3-能源开发与环境保护/_chunks/chunk-013.md",
+        "chars": 704
+      }
+    ],
+    "knowledgePoints": [
+      "3-能源开发与环境保护"
+    ],
+    "conceptAliases": [
+      "能源开发与环境保护",
+      "说太阳",
+      "将这"
+    ]
+  }
+]

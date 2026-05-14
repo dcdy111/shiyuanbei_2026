@@ -1,0 +1,39 @@
+[
+  {
+    "scienceCorrect": "3/3",
+    "topSpirits": ["爱国", "奉献"],
+    "title": "星河赤子",
+    "closing": "你像孙家栋一样，将国家需要置于生命之上。"
+  },
+  {
+    "scienceCorrect": "3/3",
+    "topSpirits": ["创新", "协同"],
+    "title": "九天执炬人",
+    "closing": "敢为人先，集智攻关。你点燃的星火，照亮了后来者的路。"
+  },
+  {
+    "scienceCorrect": "3/3",
+    "topSpirits": ["求实", "育人"],
+    "title": "格物薪传者",
+    "closing": "你用公式叩问真理，用肩膀托举后辈。"
+  },
+  {
+    "scienceCorrect": "2/3",
+    "topSpirits": ["爱国", "求实"],
+    "title": "大漠长庚",
+    "closing": "你的判断偶有偏差，但信念始终坚定。"
+  },
+  {
+    "scienceCorrect": "2/3",
+    "topSpirits": ["协同", "育人"],
+    "title": "群星铺路人",
+    "closing": "你不做孤星，而是愿意托举后来者。"
+  },
+  {
+    "scienceCorrect": "1/3或0/3",
+    "topSpirits": ["任意"],
+    "title": "星火守望者",
+    "closing": "科学从不嘲笑跌跤者，只赞美重新站起的人。"
+  }
+]
+

@@ -1,0 +1,91 @@
+{
+  "id": "story-generic-science-001",
+  "title": "科学探索与工程攻关",
+  "subtitle": "通用科学家 / 工程主题互动叙事模板",
+  "theme": "通用科学家与工程主题",
+  "subject": "物理",
+  "status": "draft",
+  "scientist": "核心攻关团队",
+  "synopsis": "围绕教材知识线建立任务场景，让学生在科学判断、工程约束与团队协作中完成一次课堂叙事学习。",
+  "objectives": [
+    "围绕所选教材知识点建立可讲解、可追问的剧情主线",
+    "在科学抉择中体现概念、规律与工程约束",
+    "在精神抉择中体现科学家精神的行动化表达"
+  ],
+  "roles": [
+    {
+      "id": "core-research-group",
+      "name": "核心研究组",
+      "intro": "负责概念建模、规律判断与关键科学论证。",
+      "tags": ["求实", "创新"]
+    },
+    {
+      "id": "engineering-task-group",
+      "name": "工程攻关组",
+      "intro": "负责把科学判断落到真实任务约束、方案执行与风险控制中。",
+      "tags": ["创新", "协同", "奉献"]
+    },
+    {
+      "id": "collaboration-support-group",
+      "name": "协同推进组",
+      "intro": "负责跨团队沟通、组织推进与青年培养。",
+      "tags": ["爱国", "协同", "育人"]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene-01",
+      "chapter": "序幕",
+      "title": "任务建立",
+      "sceneLabel": "课堂导入·任务背景",
+      "challenge": {
+        "type": "spirit"
+      }
+    },
+    {
+      "id": "scene-02",
+      "chapter": "第一幕",
+      "title": "概念建模",
+      "sceneLabel": "科学判断·关键概念",
+      "challenge": {
+        "type": "science"
+      }
+    },
+    {
+      "id": "scene-03",
+      "chapter": "第二幕",
+      "title": "方案分歧",
+      "sceneLabel": "团队讨论·推进策略",
+      "challenge": {
+        "type": "spirit"
+      }
+    },
+    {
+      "id": "scene-04",
+      "chapter": "第三幕",
+      "title": "约束求解",
+      "sceneLabel": "科学判断·参数与后果",
+      "challenge": {
+        "type": "science"
+      }
+    },
+    {
+      "id": "scene-05",
+      "chapter": "第四幕",
+      "title": "协同攻关",
+      "sceneLabel": "组织推进·权衡与决策",
+      "challenge": {
+        "type": "spirit"
+      }
+    },
+    {
+      "id": "scene-06",
+      "chapter": "第五幕",
+      "title": "结果反馈",
+      "sceneLabel": "课堂收束·复盘总结",
+      "challenge": {
+        "type": "science"
+      }
+    }
+  ]
+}

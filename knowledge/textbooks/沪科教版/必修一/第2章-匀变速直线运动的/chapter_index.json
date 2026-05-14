@@ -1,0 +1,29 @@
+{
+  "chapter": "第2章-匀变速直线运动的",
+  "sections": [
+    {
+      "sectionDir": "2-2-匀变速直线运动的规律",
+      "sectionTitle": "匀变速直线运动的规律",
+      "sectionPath": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-2-匀变速直线运动的规律",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "2-1-伽利略对落体运动的研究",
+      "sectionTitle": "伽利略对落体运动的研究",
+      "sectionPath": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-1-伽利略对落体运动的研究",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "2-3-自由落体运动的规律",
+      "sectionTitle": "自由落体运动的规律",
+      "sectionPath": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-3-自由落体运动的规律",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "2-4-匀变速直线运动规律的应用",
+      "sectionTitle": "匀变速直线运动规律的应用",
+      "sectionPath": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-4-匀变速直线运动规律的应用",
+      "chunkCount": 5
+    }
+  ]
+}

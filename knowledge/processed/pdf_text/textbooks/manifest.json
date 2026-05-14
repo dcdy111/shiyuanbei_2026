@@ -1,0 +1,292 @@
+[
+  {
+    "version": "人教版",
+    "volume": "必修一",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理必修 第一册.pdf",
+    "pageCount": 132,
+    "textPageCount": 132,
+    "chunkCount": 17
+  },
+  {
+    "version": "人教版",
+    "volume": "必修三",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理必修 第三册.pdf",
+    "pageCount": 143,
+    "textPageCount": 143,
+    "chunkCount": 18
+  },
+  {
+    "version": "人教版",
+    "volume": "必修二",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理必修 第二册.pdf",
+    "pageCount": 113,
+    "textPageCount": 113,
+    "chunkCount": 15
+  },
+  {
+    "version": "人教版",
+    "volume": "选择性必修一",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理选择性必修 第一册.pdf",
+    "pageCount": 128,
+    "textPageCount": 128,
+    "chunkCount": 16
+  },
+  {
+    "version": "人教版",
+    "volume": "选择性必修三",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理选择性必修 第三册.pdf",
+    "pageCount": 143,
+    "textPageCount": 143,
+    "chunkCount": 18
+  },
+  {
+    "version": "人教版",
+    "volume": "选择性必修二",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理选择性必修 第二册.pdf",
+    "pageCount": 122,
+    "textPageCount": 122,
+    "chunkCount": 16
+  },
+  {
+    "version": "教科版",
+    "volume": "必修一",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理必修 第一册.pdf",
+    "pageCount": 142,
+    "textPageCount": 142,
+    "chunkCount": 18
+  },
+  {
+    "version": "教科版",
+    "volume": "必修三",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理必修 第三册.pdf",
+    "pageCount": 165,
+    "textPageCount": 165,
+    "chunkCount": 21
+  },
+  {
+    "version": "教科版",
+    "volume": "必修二",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理必修 第二册.pdf",
+    "pageCount": 124,
+    "textPageCount": 124,
+    "chunkCount": 16
+  },
+  {
+    "version": "教科版",
+    "volume": "选择性必修一",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理选择性必修 第一册.pdf",
+    "pageCount": 130,
+    "textPageCount": 130,
+    "chunkCount": 17
+  },
+  {
+    "version": "教科版",
+    "volume": "选择性必修三",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理选择性必修 第三册.pdf",
+    "pageCount": 149,
+    "textPageCount": 27,
+    "chunkCount": 27,
+    "extractionMode": "word_text"
+  },
+  {
+    "version": "教科版",
+    "volume": "选择性必修二",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理选择性必修 第二册.pdf",
+    "pageCount": 141,
+    "textPageCount": 27,
+    "chunkCount": 27,
+    "extractionMode": "word_text"
+  },
+  {
+    "version": "沪科技版",
+    "volume": "必修一",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理必修 第一册.pdf",
+    "pageCount": 117,
+    "textPageCount": 117,
+    "chunkCount": 15
+  },
+  {
+    "version": "沪科技版",
+    "volume": "必修三",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理必修 第三册.pdf",
+    "pageCount": 142,
+    "textPageCount": 142,
+    "chunkCount": 18
+  },
+  {
+    "version": "沪科技版",
+    "volume": "必修二",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理必修 第二册.pdf",
+    "pageCount": 118,
+    "textPageCount": 118,
+    "chunkCount": 15
+  },
+  {
+    "version": "沪科技版",
+    "volume": "选择性必修一",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理选择性必修 第一册.pdf",
+    "pageCount": 109,
+    "textPageCount": 109,
+    "chunkCount": 14
+  },
+  {
+    "version": "沪科技版",
+    "volume": "选择性必修三",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理选择性必修 第三册.pdf",
+    "pageCount": 128,
+    "textPageCount": 128,
+    "chunkCount": 16
+  },
+  {
+    "version": "沪科技版",
+    "volume": "选择性必修二",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理选择性必修 第二册.pdf",
+    "pageCount": 130,
+    "textPageCount": 130,
+    "chunkCount": 17
+  },
+  {
+    "version": "沪科教版",
+    "volume": "必修一",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理必修 第一册.pdf",
+    "pageCount": 116,
+    "textPageCount": 116,
+    "chunkCount": 15
+  },
+  {
+    "version": "沪科教版",
+    "volume": "必修三",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理必修 第三册.pdf",
+    "pageCount": 129,
+    "textPageCount": 129,
+    "chunkCount": 17
+  },
+  {
+    "version": "沪科教版",
+    "volume": "必修二",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理必修 第二册.pdf",
+    "pageCount": 103,
+    "textPageCount": 103,
+    "chunkCount": 13
+  },
+  {
+    "version": "沪科教版",
+    "volume": "选择性必修一",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理选择性必修 第一册.pdf",
+    "pageCount": 105,
+    "textPageCount": 105,
+    "chunkCount": 14
+  },
+  {
+    "version": "沪科教版",
+    "volume": "选择性必修三",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理选择性必修 第三册.pdf",
+    "pageCount": 143,
+    "textPageCount": 143,
+    "chunkCount": 18
+  },
+  {
+    "version": "沪科教版",
+    "volume": "选择性必修二",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理选择性必修 第二册.pdf",
+    "pageCount": 136,
+    "textPageCount": 136,
+    "chunkCount": 17
+  },
+  {
+    "version": "粤教版",
+    "volume": "必修一",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理必修 第一册.pdf",
+    "pageCount": 146,
+    "textPageCount": 146,
+    "chunkCount": 19
+  },
+  {
+    "version": "粤教版",
+    "volume": "必修三",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理必修 第三册.pdf",
+    "pageCount": 159,
+    "textPageCount": 159,
+    "chunkCount": 20
+  },
+  {
+    "version": "粤教版",
+    "volume": "必修二",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理必修 第二册.pdf",
+    "pageCount": 146,
+    "textPageCount": 146,
+    "chunkCount": 19
+  },
+  {
+    "version": "粤教版",
+    "volume": "选择性必修一",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理选择性必修 第一册.pdf",
+    "pageCount": 137,
+    "textPageCount": 137,
+    "chunkCount": 18
+  },
+  {
+    "version": "粤教版",
+    "volume": "选择性必修三",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理选择性必修 第三册.pdf",
+    "pageCount": 139,
+    "textPageCount": 139,
+    "chunkCount": 18
+  },
+  {
+    "version": "粤教版",
+    "volume": "选择性必修二",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理选择性必修 第二册.pdf",
+    "pageCount": 150,
+    "textPageCount": 150,
+    "chunkCount": 19
+  },
+  {
+    "version": "鲁科版",
+    "volume": "必修一",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理必修 第一册.pdf",
+    "pageCount": 142,
+    "textPageCount": 142,
+    "chunkCount": 18
+  },
+  {
+    "version": "鲁科版",
+    "volume": "必修三",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理必修 第三册.pdf",
+    "pageCount": 171,
+    "textPageCount": 171,
+    "chunkCount": 22
+  },
+  {
+    "version": "鲁科版",
+    "volume": "必修二",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理必修 第二册.pdf",
+    "pageCount": 118,
+    "textPageCount": 118,
+    "chunkCount": 15
+  },
+  {
+    "version": "鲁科版",
+    "volume": "选择性必修一",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理选择性必修 第一册.pdf",
+    "pageCount": 142,
+    "textPageCount": 142,
+    "chunkCount": 18
+  },
+  {
+    "version": "鲁科版",
+    "volume": "选择性必修三",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理选择性必修 第三册.pdf",
+    "pageCount": 147,
+    "textPageCount": 147,
+    "chunkCount": 19
+  },
+  {
+    "version": "鲁科版",
+    "volume": "选择性必修二",
+    "pdf": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理选择性必修 第二册.pdf",
+    "pageCount": 119,
+    "textPageCount": 119,
+    "chunkCount": 15
+  }
+]

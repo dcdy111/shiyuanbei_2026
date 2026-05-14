@@ -1,0 +1,29 @@
+{
+  "chapter": "第十二章-电能-能量守恒定律",
+  "sections": [
+    {
+      "sectionDir": "1-电路中的能量转化",
+      "sectionTitle": "电路中的能量转化",
+      "sectionPath": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/1-电路中的能量转化",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "2-闭合电路的欧姆定律",
+      "sectionTitle": "闭合电路的欧姆定律",
+      "sectionPath": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/2-闭合电路的欧姆定律",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "3-实验：电池电动势和内阻的测量",
+      "sectionTitle": "实验：电池电动势和内阻的测量",
+      "sectionPath": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/3-实验：电池电动势和内阻的测量",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "4-能源与可持续发展",
+      "sectionTitle": "能源与可持续发展",
+      "sectionPath": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/4-能源与可持续发展",
+      "chunkCount": 9
+    }
+  ]
+}

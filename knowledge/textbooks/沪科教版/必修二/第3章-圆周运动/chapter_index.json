@@ -1,0 +1,29 @@
+{
+  "chapter": "第3章-圆周运动",
+  "sections": [
+    {
+      "sectionDir": "3-2-匀速圆周运动的规律",
+      "sectionTitle": "匀速圆周运动的规律",
+      "sectionPath": "textbooks/沪科教版/必修二/第3章-圆周运动/3-2-匀速圆周运动的规律",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "3-1-怎样描述圆周运动",
+      "sectionTitle": "怎样描述圆周运动",
+      "sectionPath": "textbooks/沪科教版/必修二/第3章-圆周运动/3-1-怎样描述圆周运动",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "3-3-圆周运动的案例分析",
+      "sectionTitle": "圆周运动的案例分析",
+      "sectionPath": "textbooks/沪科教版/必修二/第3章-圆周运动/3-3-圆周运动的案例分析",
+      "chunkCount": 2
+    },
+    {
+      "sectionDir": "3-4-离心现象及其应用",
+      "sectionTitle": "离心现象及其应用",
+      "sectionPath": "textbooks/沪科教版/必修二/第3章-圆周运动/3-4-离心现象及其应用",
+      "chunkCount": 6
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "chapter": "第3章-交变电流的产生与输送",
+  "sections": [
+    {
+      "sectionDir": "3-1-交变电流的产生",
+      "sectionTitle": "交变电流的产生",
+      "sectionPath": "textbooks/沪科教版/选择性必修二/第3章-交变电流的产生与输送/3-1-交变电流的产生",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "3-2-交变电流的描述",
+      "sectionTitle": "交变电流的描述",
+      "sectionPath": "textbooks/沪科教版/选择性必修二/第3章-交变电流的产生与输送/3-2-交变电流的描述",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "3-3-电能的输送",
+      "sectionTitle": "电能的输送",
+      "sectionPath": "textbooks/沪科教版/选择性必修二/第3章-交变电流的产生与输送/3-3-电能的输送",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "3-4-变压器为什么能改变电压",
+      "sectionTitle": "变压器为什么能改变电压",
+      "sectionPath": "textbooks/沪科教版/选择性必修二/第3章-交变电流的产生与输送/3-4-变压器为什么能改变电压",
+      "chunkCount": 9
+    }
+  ]
+}

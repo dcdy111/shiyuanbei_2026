@@ -1,0 +1,29 @@
+{
+  "chapter": "第4章-闭合电路欧姆定律",
+  "sections": [
+    {
+      "sectionDir": "4-1-闭合电路欧姆定律",
+      "sectionTitle": "闭合电路欧姆定律",
+      "sectionPath": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-1-闭合电路欧姆定律",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "4-2-闭合电路欧姆定律的应用",
+      "sectionTitle": "闭合电路欧姆定律的应用",
+      "sectionPath": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-2-闭合电路欧姆定律的应用",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "4-3-电路中的能量转化与守恒",
+      "sectionTitle": "电路中的能量转化与守恒",
+      "sectionPath": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-3-电路中的能量转化与守恒",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "4-4-现代家庭电路",
+      "sectionTitle": "现代家庭电路",
+      "sectionPath": "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-4-现代家庭电路",
+      "chunkCount": 7
+    }
+  ]
+}

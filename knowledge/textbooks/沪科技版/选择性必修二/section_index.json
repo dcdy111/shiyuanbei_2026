@@ -1,0 +1,929 @@
+[
+  {
+    "chapter": "第九章-传感器",
+    "section": "传感器及其敏感元件",
+    "sectionPath": "textbooks/沪科技版/选择性必修二/第九章-传感器/第一节-传感器及其敏感元件",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修二/第九章-传感器/第一节-传感器及其敏感元件/_chunks/chunk-001.md",
+        "chars": 703
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修二/第九章-传感器/第一节-传感器及其敏感元件/_chunks/chunk-002.md",
+        "chars": 607
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修二/第九章-传感器/第一节-传感器及其敏感元件/_chunks/chunk-003.md",
+        "chars": 656
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/选择性必修二/第九章-传感器/第一节-传感器及其敏感元件/_chunks/chunk-004.md",
+        "chars": 544
+      }
+    ],
+    "knowledgePoints": [
+      "-传感器及其敏感元件",
+      "自感"
+    ],
+    "conceptAliases": [
+      "传感器及其敏感元件",
+      "自感",
+      "直接感知被测量"
+    ]
+  },
+  {
+    "chapter": "第九章-传感器",
+    "section": "常见传感器的工作原理",
+    "sectionPath": "textbooks/沪科技版/选择性必修二/第九章-传感器/第二节-常见传感器的工作原理",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修二/第九章-传感器/第二节-常见传感器的工作原理/_chunks/chunk-001.md",
+        "chars": 928
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修二/第九章-传感器/第二节-常见传感器的工作原理/_chunks/chunk-002.md",
+        "chars": 681
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修二/第九章-传感器/第二节-常见传感器的工作原理/_chunks/chunk-003.md",
+        "chars": 546
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/选择性必修二/第九章-传感器/第二节-常见传感器的工作原理/_chunks/chunk-004.md",
+        "chars": 1190
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/选择性必修二/第九章-传感器/第二节-常见传感器的工作原理/_chunks/chunk-005.md",
+        "chars": 598
+      }
+    ],
+    "knowledgePoints": [
+      "-常见传感器的工作原理",
+      "电势差"
+    ],
+    "conceptAliases": [
+      "常见传感器的工作原理",
+      "电势差",
+      "霍尔效应",
+      "霍尔元件",
+      "一种应变片"
+    ]
+  },
+  {
+    "chapter": "第九章-传感器",
+    "section": "传感器的应用",
+    "sectionPath": "textbooks/沪科技版/选择性必修二/第九章-传感器/第三节-传感器的应用",
+    "chunkCount": 8,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修二/第九章-传感器/第三节-传感器的应用/_chunks/chunk-001.md",
+        "chars": 917
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修二/第九章-传感器/第三节-传感器的应用/_chunks/chunk-002.md",
+        "chars": 585
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修二/第九章-传感器/第三节-传感器的应用/_chunks/chunk-003.md",
+        "chars": 687
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/选择性必修二/第九章-传感器/第三节-传感器的应用/_chunks/chunk-004.md",
+        "chars": 1054
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/选择性必修二/第九章-传感器/第三节-传感器的应用/_chunks/chunk-005.md",
+        "chars": 261
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科技版/选择性必修二/第九章-传感器/第三节-传感器的应用/_chunks/chunk-006.md",
+        "chars": 1001
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科技版/选择性必修二/第九章-传感器/第三节-传感器的应用/_chunks/chunk-007.md",
+        "chars": 1026
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科技版/选择性必修二/第九章-传感器/第三节-传感器的应用/_chunks/chunk-008.md",
+        "chars": 740
+      }
+    ],
+    "knowledgePoints": [
+      "-传感器的应用"
+    ],
+    "conceptAliases": [
+      "传感器的应用",
+      "其中的一种",
+      "利用温控开关来自动控制电"
+    ]
+  },
+  {
+    "chapter": "第五章-磁场",
+    "section": "安培力",
+    "sectionPath": "textbooks/沪科技版/选择性必修二/第五章-磁场/第一节-安培力",
+    "chunkCount": 6,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修二/第五章-磁场/第一节-安培力/_chunks/chunk-001.md",
+        "chars": 815
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修二/第五章-磁场/第一节-安培力/_chunks/chunk-002.md",
+        "chars": 1116
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修二/第五章-磁场/第一节-安培力/_chunks/chunk-003.md",
+        "chars": 946
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/选择性必修二/第五章-磁场/第一节-安培力/_chunks/chunk-004.md",
+        "chars": 669
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/选择性必修二/第五章-磁场/第一节-安培力/_chunks/chunk-005.md",
+        "chars": 1198
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科技版/选择性必修二/第五章-磁场/第一节-安培力/_chunks/chunk-006.md",
+        "chars": 288
+      }
+    ],
+    "knowledgePoints": [
+      "-安培力"
+    ],
+    "conceptAliases": [
+      "安培力",
+      "电磁",
+      "磁电式电表",
+      "利用磁场对通电",
+      "安培力的方向"
+    ]
+  },
+  {
+    "chapter": "第五章-磁场",
+    "section": "洛伦兹力",
+    "sectionPath": "textbooks/沪科技版/选择性必修二/第五章-磁场/第二节-洛伦兹力",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修二/第五章-磁场/第二节-洛伦兹力/_chunks/chunk-001.md",
+        "chars": 1165
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修二/第五章-磁场/第二节-洛伦兹力/_chunks/chunk-002.md",
+        "chars": 707
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修二/第五章-磁场/第二节-洛伦兹力/_chunks/chunk-003.md",
+        "chars": 871
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/选择性必修二/第五章-磁场/第二节-洛伦兹力/_chunks/chunk-004.md",
+        "chars": 669
+      }
+    ],
+    "knowledgePoints": [
+      "-洛伦兹力",
+      "电场强度"
+    ],
+    "conceptAliases": [
+      "洛伦兹力",
+      "电场强度",
+      "极光",
+      "阴极射线管",
+      "太阳风",
+      "一张极光照片",
+      "作用力",
+      "负电荷所受洛伦兹力的方"
+    ]
+  },
+  {
+    "chapter": "第五章-磁场",
+    "section": "带电粒子在匀强磁场中的圆周运动",
+    "sectionPath": "textbooks/沪科技版/选择性必修二/第五章-磁场/第三节-带电粒子在匀强磁场中的圆周运动",
+    "chunkCount": 8,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修二/第五章-磁场/第三节-带电粒子在匀强磁场中的圆周运动/_chunks/chunk-001.md",
+        "chars": 1128
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修二/第五章-磁场/第三节-带电粒子在匀强磁场中的圆周运动/_chunks/chunk-002.md",
+        "chars": 1071
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修二/第五章-磁场/第三节-带电粒子在匀强磁场中的圆周运动/_chunks/chunk-003.md",
+        "chars": 728
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/选择性必修二/第五章-磁场/第三节-带电粒子在匀强磁场中的圆周运动/_chunks/chunk-004.md",
+        "chars": 810
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/选择性必修二/第五章-磁场/第三节-带电粒子在匀强磁场中的圆周运动/_chunks/chunk-005.md",
+        "chars": 904
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科技版/选择性必修二/第五章-磁场/第三节-带电粒子在匀强磁场中的圆周运动/_chunks/chunk-006.md",
+        "chars": 1181
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科技版/选择性必修二/第五章-磁场/第三节-带电粒子在匀强磁场中的圆周运动/_chunks/chunk-007.md",
+        "chars": 918
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科技版/选择性必修二/第五章-磁场/第三节-带电粒子在匀强磁场中的圆周运动/_chunks/chunk-008.md",
+        "chars": 929
+      }
+    ],
+    "knowledgePoints": [
+      "-带电粒子在匀强磁场中的圆周运动",
+      "向心力",
+      "圆周运动",
+      "电场强度",
+      "电势差"
+    ],
+    "conceptAliases": [
+      "向心力",
+      "圆周运动",
+      "电场强度",
+      "电势差",
+      "质谱仪",
+      "直线加速器",
+      "磁场作用在带电粒子上的洛"
+    ]
+  },
+  {
+    "chapter": "第六章-电磁感应定律",
+    "section": "楞次定律",
+    "sectionPath": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第一节-楞次定律",
+    "chunkCount": 7,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第一节-楞次定律/_chunks/chunk-001.md",
+        "chars": 470
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第一节-楞次定律/_chunks/chunk-002.md",
+        "chars": 1200
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第一节-楞次定律/_chunks/chunk-003.md",
+        "chars": 1183
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第一节-楞次定律/_chunks/chunk-004.md",
+        "chars": 796
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第一节-楞次定律/_chunks/chunk-005.md",
+        "chars": 743
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第一节-楞次定律/_chunks/chunk-006.md",
+        "chars": 835
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第一节-楞次定律/_chunks/chunk-007.md",
+        "chars": 723
+      }
+    ],
+    "knowledgePoints": [
+      "-楞次定律",
+      "法拉第电磁感应定律",
+      "楞次定律",
+      "交变电流",
+      "变压器"
+    ],
+    "conceptAliases": [
+      "楞次定律",
+      "法拉第电磁感应定律",
+      "交变电流",
+      "变压器"
+    ]
+  },
+  {
+    "chapter": "第六章-电磁感应定律",
+    "section": "法拉第电磁感应定律",
+    "sectionPath": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第二节-法拉第电磁感应定律",
+    "chunkCount": 14,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第二节-法拉第电磁感应定律/_chunks/chunk-001.md",
+        "chars": 826
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第二节-法拉第电磁感应定律/_chunks/chunk-002.md",
+        "chars": 1014
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第二节-法拉第电磁感应定律/_chunks/chunk-003.md",
+        "chars": 712
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第二节-法拉第电磁感应定律/_chunks/chunk-004.md",
+        "chars": 589
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第二节-法拉第电磁感应定律/_chunks/chunk-005.md",
+        "chars": 776
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第二节-法拉第电磁感应定律/_chunks/chunk-006.md",
+        "chars": 925
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第二节-法拉第电磁感应定律/_chunks/chunk-007.md",
+        "chars": 906
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第二节-法拉第电磁感应定律/_chunks/chunk-008.md",
+        "chars": 739
+      },
+      {
+        "name": "chunk-009.md",
+        "path": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第二节-法拉第电磁感应定律/_chunks/chunk-009.md",
+        "chars": 807
+      },
+      {
+        "name": "chunk-010.md",
+        "path": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第二节-法拉第电磁感应定律/_chunks/chunk-010.md",
+        "chars": 1024
+      },
+      {
+        "name": "chunk-011.md",
+        "path": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第二节-法拉第电磁感应定律/_chunks/chunk-011.md",
+        "chars": 684
+      },
+      {
+        "name": "chunk-012.md",
+        "path": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第二节-法拉第电磁感应定律/_chunks/chunk-012.md",
+        "chars": 931
+      },
+      {
+        "name": "chunk-013.md",
+        "path": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第二节-法拉第电磁感应定律/_chunks/chunk-013.md",
+        "chars": 878
+      },
+      {
+        "name": "chunk-014.md",
+        "path": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第二节-法拉第电磁感应定律/_chunks/chunk-014.md",
+        "chars": 603
+      }
+    ],
+    "knowledgePoints": [
+      "-法拉第电磁感应定律",
+      "法拉第电磁感应定律",
+      "楞次定律"
+    ],
+    "conceptAliases": [
+      "法拉第电磁感应定律",
+      "楞次定律"
+    ]
+  },
+  {
+    "chapter": "第七章-电磁感应定律的应用",
+    "section": "变压器",
+    "sectionPath": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第三节-变压器",
+    "chunkCount": 2,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第三节-变压器/_chunks/chunk-001.md",
+        "chars": 1076
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第三节-变压器/_chunks/chunk-002.md",
+        "chars": 921
+      }
+    ],
+    "knowledgePoints": [
+      "-变压器",
+      "法拉第电磁感应定律",
+      "楞次定律",
+      "自感",
+      "交变电流",
+      "变压器"
+    ],
+    "conceptAliases": [
+      "变压器",
+      "法拉第电磁感应定律",
+      "楞次定律",
+      "自感",
+      "交变电流",
+      "自感电动势",
+      "本节要研究的自感电动势"
+    ]
+  },
+  {
+    "chapter": "第七章-电磁感应定律的应用",
+    "section": "交变电流",
+    "sectionPath": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第二节-交变电流",
+    "chunkCount": 1,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第二节-交变电流/_chunks/chunk-001.md",
+        "chars": 940
+      }
+    ],
+    "knowledgePoints": [
+      "-交变电流",
+      "法拉第电磁感应定律",
+      "自感",
+      "交变电流",
+      "变压器"
+    ],
+    "conceptAliases": [
+      "交变电流",
+      "法拉第电磁感应定律",
+      "自感",
+      "变压器",
+      "涡电流",
+      "利用自感现象产生的高电压",
+      "利用涡流产生大量的热量用"
+    ]
+  },
+  {
+    "chapter": "第七章-电磁感应定律的应用",
+    "section": "自感现象和涡流现象",
+    "sectionPath": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第一节-自感现象和涡流现象",
+    "chunkCount": 14,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第一节-自感现象和涡流现象/_chunks/chunk-001.md",
+        "chars": 827
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第一节-自感现象和涡流现象/_chunks/chunk-002.md",
+        "chars": 653
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第一节-自感现象和涡流现象/_chunks/chunk-003.md",
+        "chars": 1114
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第一节-自感现象和涡流现象/_chunks/chunk-004.md",
+        "chars": 538
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第一节-自感现象和涡流现象/_chunks/chunk-005.md",
+        "chars": 683
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第一节-自感现象和涡流现象/_chunks/chunk-006.md",
+        "chars": 666
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第一节-自感现象和涡流现象/_chunks/chunk-007.md",
+        "chars": 728
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第一节-自感现象和涡流现象/_chunks/chunk-008.md",
+        "chars": 632
+      },
+      {
+        "name": "chunk-009.md",
+        "path": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第一节-自感现象和涡流现象/_chunks/chunk-009.md",
+        "chars": 587
+      },
+      {
+        "name": "chunk-010.md",
+        "path": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第一节-自感现象和涡流现象/_chunks/chunk-010.md",
+        "chars": 1003
+      },
+      {
+        "name": "chunk-011.md",
+        "path": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第一节-自感现象和涡流现象/_chunks/chunk-011.md",
+        "chars": 610
+      },
+      {
+        "name": "chunk-012.md",
+        "path": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第一节-自感现象和涡流现象/_chunks/chunk-012.md",
+        "chars": 956
+      },
+      {
+        "name": "chunk-013.md",
+        "path": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第一节-自感现象和涡流现象/_chunks/chunk-013.md",
+        "chars": 1174
+      },
+      {
+        "name": "chunk-014.md",
+        "path": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第一节-自感现象和涡流现象/_chunks/chunk-014.md",
+        "chars": 609
+      }
+    ],
+    "knowledgePoints": [
+      "-自感现象和涡流现象",
+      "简谐运动",
+      "楞次定律",
+      "自感",
+      "交变电流",
+      "变压器"
+    ],
+    "conceptAliases": [
+      "自感现象和涡流现象",
+      "简谐运动",
+      "楞次定律",
+      "自感",
+      "交变电流",
+      "变压器",
+      "中性面",
+      "研制出发电机",
+      "交变",
+      "线圈旋转的角速度"
+    ]
+  },
+  {
+    "chapter": "第七章-电磁感应定律的应用",
+    "section": "发电机和电动机",
+    "sectionPath": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第四节-发电机和电动机",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第四节-发电机和电动机/_chunks/chunk-001.md",
+        "chars": 924
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第四节-发电机和电动机/_chunks/chunk-002.md",
+        "chars": 650
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第四节-发电机和电动机/_chunks/chunk-003.md",
+        "chars": 1046
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第四节-发电机和电动机/_chunks/chunk-004.md",
+        "chars": 1027
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第四节-发电机和电动机/_chunks/chunk-005.md",
+        "chars": 788
+      }
+    ],
+    "knowledgePoints": [
+      "-发电机和电动机",
+      "法拉第电磁感应定律",
+      "自感",
+      "交变电流",
+      "变压器"
+    ],
+    "conceptAliases": [
+      "发电机和电动机",
+      "法拉第电磁感应定律",
+      "自感",
+      "交变电流",
+      "变压器",
+      "旋转",
+      "旋转磁极式发电机"
+    ]
+  },
+  {
+    "chapter": "第八章-电磁振荡与电磁波",
+    "section": "麦克斯韦电磁场理论",
+    "sectionPath": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第一节-麦克斯韦电磁场理论",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第一节-麦克斯韦电磁场理论/_chunks/chunk-001.md",
+        "chars": 1057
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第一节-麦克斯韦电磁场理论/_chunks/chunk-002.md",
+        "chars": 1064
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第一节-麦克斯韦电磁场理论/_chunks/chunk-003.md",
+        "chars": 1060
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第一节-麦克斯韦电磁场理论/_chunks/chunk-004.md",
+        "chars": 1087
+      }
+    ],
+    "knowledgePoints": [
+      "-麦克斯韦电磁场理论",
+      "电场强度",
+      "法拉第电磁感应定律",
+      "楞次定律",
+      "自感",
+      "波粒二象性"
+    ],
+    "conceptAliases": [
+      "麦克斯韦电磁场理论",
+      "电场强度",
+      "法拉第电磁感应定律",
+      "楞次定律",
+      "自感",
+      "波粒二象性",
+      "一场伟大的科学",
+      "伟大新理论强大生命力的表"
+    ]
+  },
+  {
+    "chapter": "第八章-电磁振荡与电磁波",
+    "section": "电磁波的产生与发射",
+    "sectionPath": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第二节-电磁波的产生与发射",
+    "chunkCount": 3,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第二节-电磁波的产生与发射/_chunks/chunk-001.md",
+        "chars": 519
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第二节-电磁波的产生与发射/_chunks/chunk-002.md",
+        "chars": 806
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第二节-电磁波的产生与发射/_chunks/chunk-003.md",
+        "chars": 1083
+      }
+    ],
+    "knowledgePoints": [
+      "-电磁波的产生与发射",
+      "电场强度",
+      "自感"
+    ],
+    "conceptAliases": [
+      "电磁波的产生与发射",
+      "电场强度",
+      "自感",
+      "振荡电路",
+      "电磁振荡",
+      "自由振荡",
+      "固有频率",
+      "感应耦合"
+    ]
+  },
+  {
+    "chapter": "第八章-电磁振荡与电磁波",
+    "section": "电磁波的传播和接收",
+    "sectionPath": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第三节-电磁波的传播和接收",
+    "chunkCount": 6,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第三节-电磁波的传播和接收/_chunks/chunk-001.md",
+        "chars": 627
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第三节-电磁波的传播和接收/_chunks/chunk-002.md",
+        "chars": 900
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第三节-电磁波的传播和接收/_chunks/chunk-003.md",
+        "chars": 817
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第三节-电磁波的传播和接收/_chunks/chunk-004.md",
+        "chars": 823
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第三节-电磁波的传播和接收/_chunks/chunk-005.md",
+        "chars": 1070
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第三节-电磁波的传播和接收/_chunks/chunk-006.md",
+        "chars": 203
+      }
+    ],
+    "knowledgePoints": [
+      "-电磁波的传播和接收",
+      "卫星轨道",
+      "电场强度"
+    ],
+    "conceptAliases": [
+      "电磁波的传播和接收",
+      "卫星轨道",
+      "电场强度",
+      "电谐振",
+      "调谐",
+      "通过电磁波传递信息",
+      "真空中",
+      "最初的电磁波的发送和接收"
+    ]
+  },
+  {
+    "chapter": "第八章-电磁振荡与电磁波",
+    "section": "电磁波的应用",
+    "sectionPath": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用",
+    "chunkCount": 26,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-001.md",
+        "chars": 324
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-002.md",
+        "chars": 907
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-003.md",
+        "chars": 882
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-004.md",
+        "chars": 1120
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-005.md",
+        "chars": 1027
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-006.md",
+        "chars": 329
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-007.md",
+        "chars": 934
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-008.md",
+        "chars": 419
+      },
+      {
+        "name": "chunk-009.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-009.md",
+        "chars": 810
+      },
+      {
+        "name": "chunk-010.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-010.md",
+        "chars": 1106
+      },
+      {
+        "name": "chunk-011.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-011.md",
+        "chars": 607
+      },
+      {
+        "name": "chunk-012.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-012.md",
+        "chars": 656
+      },
+      {
+        "name": "chunk-013.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-013.md",
+        "chars": 544
+      },
+      {
+        "name": "chunk-014.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-014.md",
+        "chars": 928
+      },
+      {
+        "name": "chunk-015.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-015.md",
+        "chars": 681
+      },
+      {
+        "name": "chunk-016.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-016.md",
+        "chars": 546
+      },
+      {
+        "name": "chunk-017.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-017.md",
+        "chars": 1190
+      },
+      {
+        "name": "chunk-018.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-018.md",
+        "chars": 598
+      },
+      {
+        "name": "chunk-019.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-019.md",
+        "chars": 917
+      },
+      {
+        "name": "chunk-020.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-020.md",
+        "chars": 585
+      },
+      {
+        "name": "chunk-021.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-021.md",
+        "chars": 687
+      },
+      {
+        "name": "chunk-022.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-022.md",
+        "chars": 1054
+      },
+      {
+        "name": "chunk-023.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-023.md",
+        "chars": 261
+      },
+      {
+        "name": "chunk-024.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-024.md",
+        "chars": 1001
+      },
+      {
+        "name": "chunk-025.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-025.md",
+        "chars": 1026
+      },
+      {
+        "name": "chunk-026.md",
+        "path": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/_chunks/chunk-026.md",
+        "chars": 740
+      }
+    ],
+    "knowledgePoints": [
+      "-电磁波的应用"
+    ],
+    "conceptAliases": [
+      "电磁波的应用",
+      "基于该规范的无"
+    ]
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "chapter": "第八章-牛顿力学的局限性",
+  "sections": [
+    {
+      "sectionDir": "1-了解物体的曲线运动及其条件-，认识平抛运动规律，用线速度、角速度和周期等概",
+      "sectionTitle": "了解物体的曲线运动及其条件 ，认识平抛运动规律，用线速度、角速度和周期等概",
+      "sectionPath": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/1-了解物体的曲线运动及其条件-，认识平抛运动规律，用线速度、角速度和周期等概",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "2-通过实验探究平抛运动和匀速圆周运动的规律",
+      "sectionTitle": "通过实验探究平抛运动和匀速圆周运动的规律",
+      "sectionPath": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/2-通过实验探究平抛运动和匀速圆周运动的规律",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "3-运用运动合成与分解的方法分析生活中的抛体运动-，运用牛顿第二定律分析匀速圆",
+      "sectionTitle": "运用运动合成与分解的方法分析生活中的抛体运动 ，运用牛顿第二定律分析匀速圆",
+      "sectionPath": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/3-运用运动合成与分解的方法分析生活中的抛体运动-，运用牛顿第二定律分析匀速圆",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "第一节-牛顿力学的局限性",
+      "sectionTitle": "牛顿力学的局限性",
+      "sectionPath": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第一节-牛顿力学的局限性",
+      "chunkCount": 2
+    },
+    {
+      "sectionDir": "第二节-相对论初步",
+      "sectionTitle": "相对论初步",
+      "sectionPath": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第二节-相对论初步",
+      "chunkCount": 10
+    },
+    {
+      "sectionDir": "第三节-宇宙的起源与演化",
+      "sectionTitle": "宇宙的起源与演化",
+      "sectionPath": "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第三节-宇宙的起源与演化",
+      "chunkCount": 8
+    }
+  ]
+}

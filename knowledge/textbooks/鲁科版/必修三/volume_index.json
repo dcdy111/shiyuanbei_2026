@@ -1,0 +1,41 @@
+{
+  "version": "鲁科版",
+  "volume": "必修三",
+  "chapterDirs": [
+    "textbooks/鲁科版/必修三/第1章-静电力与电场强度",
+    "textbooks/鲁科版/必修三/第2章-电势能与电势差",
+    "textbooks/鲁科版/必修三/第3章-恒定电流",
+    "textbooks/鲁科版/必修三/第4章-闭合电路欧姆定律与科学用电",
+    "textbooks/鲁科版/必修三/第5章-初识电磁场与电磁波",
+    "textbooks/鲁科版/必修三/第6章-能源与可持续发展"
+  ],
+  "sectionFiles": [
+    "textbooks/鲁科版/必修三/第1章-静电力与电场强度/第1节-静电的产生及其微观解释/section.md",
+    "textbooks/鲁科版/必修三/第1章-静电力与电场强度/第2节-库仑定律/section.md",
+    "textbooks/鲁科版/必修三/第1章-静电力与电场强度/第3节-电场与电场强度/section.md",
+    "textbooks/鲁科版/必修三/第1章-静电力与电场强度/第4节-点电荷的电场-匀强电场/section.md",
+    "textbooks/鲁科版/必修三/第1章-静电力与电场强度/第5节-静电的利用与防护/section.md",
+    "textbooks/鲁科版/必修三/第2章-电势能与电势差/第1节-静电力做功与电势能/section.md",
+    "textbooks/鲁科版/必修三/第2章-电势能与电势差/第2节-电势与等势面/section.md",
+    "textbooks/鲁科版/必修三/第2章-电势能与电势差/第3节-电势差与电场强度的关系/section.md",
+    "textbooks/鲁科版/必修三/第2章-电势能与电势差/第4节-带电粒子在电场中的运动/section.md",
+    "textbooks/鲁科版/必修三/第2章-电势能与电势差/第5节-科学探究：电容器/section.md",
+    "textbooks/鲁科版/必修三/第2章-电势能与电势差/第1节-电-流/section.md",
+    "textbooks/鲁科版/必修三/第2章-电势能与电势差/第2节-电-阻/section.md",
+    "textbooks/鲁科版/必修三/第3章-恒定电流/第3节-电功与电热/section.md",
+    "textbooks/鲁科版/必修三/第3章-恒定电流/第4节-串联电路和并联电路/section.md",
+    "textbooks/鲁科版/必修三/第3章-恒定电流/第5节-科学测量：长度的测量及测量工具的选用/section.md",
+    "textbooks/鲁科版/必修三/第3章-恒定电流/第6节-科学测量：金属丝的电阻率/section.md",
+    "textbooks/鲁科版/必修三/第4章-闭合电路欧姆定律与科学用电/第1节-闭合电路欧姆定律/section.md",
+    "textbooks/鲁科版/必修三/第4章-闭合电路欧姆定律与科学用电/第2节-科学测量：电源的电动势和内阻/section.md",
+    "textbooks/鲁科版/必修三/第4章-闭合电路欧姆定律与科学用电/第3节-科学测量：用多用电表测量电学量/section.md",
+    "textbooks/鲁科版/必修三/第4章-闭合电路欧姆定律与科学用电/第4节-科学用电/section.md",
+    "textbooks/鲁科版/必修三/第5章-初识电磁场与电磁波/第1节-磁场及其描述/section.md",
+    "textbooks/鲁科版/必修三/第5章-初识电磁场与电磁波/第2节-电磁感应现象及其应用/section.md",
+    "textbooks/鲁科版/必修三/第5章-初识电磁场与电磁波/第3节-初识电磁波及其应用/section.md",
+    "textbooks/鲁科版/必修三/第5章-初识电磁场与电磁波/第4节-初识光量子与量子世界/section.md",
+    "textbooks/鲁科版/必修三/第6章-能源与可持续发展/第1节-能量的多种形式/section.md",
+    "textbooks/鲁科版/必修三/第6章-能源与可持续发展/第2节-能量的转化与守恒/section.md",
+    "textbooks/鲁科版/必修三/第6章-能源与可持续发展/第3节-珍惜大自然/section.md"
+  ]
+}

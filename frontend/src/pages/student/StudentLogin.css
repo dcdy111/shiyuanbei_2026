@@ -1,0 +1,352 @@
+.student-login-page {
+  min-height: 100vh;
+  background: var(--student-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.student-login-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(124, 163, 217, 0.14) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 50%, rgba(216, 163, 66, 0.08) 0%, transparent 42%);
+}
+
+.student-login-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1240px;
+  padding: 32px;
+}
+
+.student-login-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(380px, 0.92fr);
+  border-radius: 32px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: linear-gradient(180deg, rgba(10, 19, 30, 0.78), rgba(9, 17, 28, 0.72));
+  backdrop-filter: blur(18px);
+  box-shadow: 0 28px 72px rgba(0, 0, 0, 0.24);
+}
+
+.student-login-intro {
+  padding: 42px 40px;
+  background:
+    radial-gradient(circle at top left, rgba(124, 163, 217, 0.16), transparent 24%),
+    linear-gradient(180deg, rgba(255,255,255,0.03), transparent);
+  border-right: 1px solid rgba(255,255,255,0.06);
+}
+
+.student-login-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: 999px;
+  margin-bottom: 18px;
+  font-size: 12px;
+  color: rgba(233, 239, 245, 0.84);
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.student-login-mark {
+  width: 76px;
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 24px;
+  margin-bottom: 18px;
+  color: var(--student-accent);
+  background: linear-gradient(180deg, rgba(255,255,255,0.12), rgba(255,255,255,0.04));
+  border: 1px solid rgba(255,255,255,0.12);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.12);
+}
+
+.login-logo {
+  text-align: left;
+  margin-bottom: 28px;
+}
+
+.login-logo span {
+  display: block;
+  font-size: 34px;
+  font-weight: 700;
+  color: var(--student-text);
+  letter-spacing: 0;
+}
+
+.login-logo small {
+  display: block;
+  font-size: 14px;
+  color: rgba(205, 218, 230, 0.68);
+  margin-top: 10px;
+  line-height: 1.8;
+  letter-spacing: 0;
+}
+
+.student-login-feature-list {
+  display: grid;
+  gap: 14px;
+  margin-bottom: 26px;
+}
+
+.student-login-feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px 18px;
+  border-radius: 18px;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.03);
+}
+
+.student-login-feature-item svg {
+  color: var(--student-accent);
+  margin-top: 2px;
+  flex: none;
+}
+
+.student-login-feature-item strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 15px;
+  color: rgba(245, 249, 253, 0.94);
+}
+
+.student-login-feature-item span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.75;
+  color: rgba(205, 218, 230, 0.64);
+}
+
+.student-login-guides {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.student-login-guide {
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.student-login-guide span {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 12px;
+  color: rgba(205, 218, 230, 0.56);
+}
+
+.student-login-guide strong {
+  font-size: 15px;
+  line-height: 1.7;
+  color: rgba(245, 249, 253, 0.92);
+}
+
+.student-login-card {
+  background: linear-gradient(180deg, rgba(14, 24, 37, 0.9), rgba(12, 21, 33, 0.82));
+  padding: 34px 34px 30px;
+}
+
+.login-mode-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  padding: 6px;
+  margin-bottom: 26px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.login-mode-switch button {
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: transparent;
+  color: rgba(205, 218, 230, 0.62);
+  font-size: 14px;
+  font-weight: 600;
+  transition: background var(--transition-fast), color var(--transition-fast), box-shadow var(--transition-fast), transform var(--transition-fast);
+}
+
+.login-mode-switch button.active {
+  color: var(--student-text);
+  background: linear-gradient(180deg, rgba(255,255,255,0.12), rgba(255,255,255,0.06));
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.08), 0 10px 24px rgba(0, 0, 0, 0.16);
+}
+
+.student-login-card-head {
+  margin-bottom: 24px;
+}
+
+.student-login-card-head h1 {
+  margin: 0 0 12px;
+  font-size: 28px;
+  color: var(--student-text);
+}
+
+.student-login-card-head p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.8;
+  color: rgba(205, 218, 230, 0.64);
+}
+
+.login-field {
+  margin-bottom: 20px;
+}
+
+.register-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.login-field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(223, 232, 240, 0.7);
+  margin-bottom: 8px;
+}
+
+.login-field input,
+.login-field select {
+  width: 100%;
+  padding: 13px 16px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 16px;
+  color: var(--student-text);
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color var(--transition-fast), background var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.login-field input:focus,
+.login-field select:focus {
+  border-color: rgba(216, 163, 66, 0.32);
+  background: rgba(255,255,255,0.08);
+}
+
+.login-field input::placeholder {
+  color: rgba(255,255,255,0.25);
+}
+
+.login-field select {
+  appearance: none;
+}
+
+.class-code-input {
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  letter-spacing: 3px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.login-error {
+  color: #fc8181;
+  font-size: 13px;
+  text-align: center;
+  margin-bottom: 16px;
+  padding: 10px 12px;
+  background: rgba(252, 129, 129, 0.1);
+  border-radius: 12px;
+  border: 1px solid rgba(252, 129, 129, 0.12);
+}
+
+.login-notice {
+  color: #f3e3a4;
+  font-size: 13px;
+  text-align: center;
+  margin-bottom: 16px;
+  padding: 10px 12px;
+  background: rgba(216, 163, 66, 0.1);
+  border-radius: 12px;
+  border: 1px solid rgba(216, 163, 66, 0.14);
+}
+
+.login-btn {
+  width: 100%;
+  padding: 14px 16px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.06));
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 16px;
+  color: var(--student-text);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+  letter-spacing: 0.2px;
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.18);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.login-btn:hover:not(:disabled) {
+  opacity: 1;
+  transform: translateY(-1px);
+  border-color: rgba(216, 163, 66, 0.22);
+  box-shadow: 0 22px 36px rgba(0, 0, 0, 0.22);
+}
+
+.login-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.login-tip {
+  text-align: center;
+  font-size: 12px;
+  color: rgba(255,255,255,0.34);
+  margin: 18px 0 0;
+  line-height: 1.7;
+}
+
+@media (max-width: 980px) {
+  .student-login-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .student-login-intro {
+    border-right: 0;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+}
+
+@media (max-width: 640px) {
+  .student-login-content {
+    padding: 18px;
+  }
+
+  .student-login-intro,
+  .student-login-card {
+    padding: 24px 20px;
+  }
+
+  .login-logo span {
+    font-size: 28px;
+  }
+
+  .student-login-guides {
+    grid-template-columns: 1fr;
+  }
+
+  .register-grid {
+    grid-template-columns: 1fr;
+  }
+}

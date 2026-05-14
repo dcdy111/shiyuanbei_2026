@@ -1,0 +1,31 @@
+{
+  "version": "人教版",
+  "volume": "必修一",
+  "chapterDirs": [
+    "textbooks/人教版/必修一/第一章-运动的描述",
+    "textbooks/人教版/必修一/第二章-匀变速直线运动的研究",
+    "textbooks/人教版/必修一/第三章-相互作用力",
+    "textbooks/人教版/必修一/第四章-运动和力的关系"
+  ],
+  "sectionFiles": [
+    "textbooks/人教版/必修一/第一章-运动的描述/1-质点-参考系/section.md",
+    "textbooks/人教版/必修一/第一章-运动的描述/2-时间-位移/section.md",
+    "textbooks/人教版/必修一/第一章-运动的描述/3-位置变化快慢的描述速度/section.md",
+    "textbooks/人教版/必修一/第一章-运动的描述/4-速度变化快慢的描述加速度/section.md",
+    "textbooks/人教版/必修一/第二章-匀变速直线运动的研究/1-实验：探究小车速度随时间变化的规律/section.md",
+    "textbooks/人教版/必修一/第二章-匀变速直线运动的研究/2-匀变速直线运动的速度与时间的关系/section.md",
+    "textbooks/人教版/必修一/第二章-匀变速直线运动的研究/3-匀变速直线运动的位移与时间的关系/section.md",
+    "textbooks/人教版/必修一/第二章-匀变速直线运动的研究/4-自由落体运动/section.md",
+    "textbooks/人教版/必修一/第三章-相互作用力/2-摩擦力/section.md",
+    "textbooks/人教版/必修一/第三章-相互作用力/1-重力与弹力/section.md",
+    "textbooks/人教版/必修一/第三章-相互作用力/3-牛顿第三定律/section.md",
+    "textbooks/人教版/必修一/第三章-相互作用力/4-力的合成和分解/section.md",
+    "textbooks/人教版/必修一/第三章-相互作用力/5-共点力的平衡/section.md",
+    "textbooks/人教版/必修一/第四章-运动和力的关系/1-牛顿第一定律/section.md",
+    "textbooks/人教版/必修一/第四章-运动和力的关系/2-实验：探究加速度与力、质量的关系/section.md",
+    "textbooks/人教版/必修一/第四章-运动和力的关系/3-牛顿第二定律/section.md",
+    "textbooks/人教版/必修一/第四章-运动和力的关系/4-力学单位制/section.md",
+    "textbooks/人教版/必修一/第四章-运动和力的关系/5-牛顿运动定律的应用/section.md",
+    "textbooks/人教版/必修一/第四章-运动和力的关系/6-超重和失重/section.md"
+  ]
+}

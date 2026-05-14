@@ -1,0 +1,31 @@
+{
+  "version": "沪科技版",
+  "volume": "必修一",
+  "chapterDirs": [
+    "textbooks/沪科技版/必修一/第一章-运动的描述",
+    "textbooks/沪科技版/必修一/第二章-匀变速直线运动",
+    "textbooks/沪科技版/必修一/第三章-相互作用与力的平衡",
+    "textbooks/沪科技版/必修一/第四章-牛顿运动定律"
+  ],
+  "sectionFiles": [
+    "textbooks/沪科技版/必修一/第一章-运动的描述/第一节-质点-物理模型/section.md",
+    "textbooks/沪科技版/必修一/第一章-运动的描述/第二节-位置的变化-位移/section.md",
+    "textbooks/沪科技版/必修一/第一章-运动的描述/第三节-位置变化的快慢-速度/section.md",
+    "textbooks/沪科技版/必修一/第一章-运动的描述/第四节-速度变化的快慢-加速度/section.md",
+    "textbooks/沪科技版/必修一/第二章-匀变速直线运动/第一节-伽利略对落体运动的研究/section.md",
+    "textbooks/沪科技版/必修一/第二章-匀变速直线运动/第三节-匀变速直线运动的规律/section.md",
+    "textbooks/沪科技版/必修一/第二章-匀变速直线运动/第二节-自由落体运动的规律/section.md",
+    "textbooks/沪科技版/必修一/第三章-相互作用与力的平衡/第一节-生活中常见的力/section.md",
+    "textbooks/沪科技版/必修一/第三章-相互作用与力的平衡/第二节-力的合成/section.md",
+    "textbooks/沪科技版/必修一/第三章-相互作用与力的平衡/第四节-共点力的平衡/section.md",
+    "textbooks/沪科技版/必修一/第三章-相互作用与力的平衡/第三节-力的分解/section.md",
+    "textbooks/沪科技版/必修一/第四章-牛顿运动定律/1-认识和理解位移、速度、加速度等物理量/section.md",
+    "textbooks/沪科技版/必修一/第四章-牛顿运动定律/2-经历质点模型的建构过程，初步学会测量物体的瞬时速度/section.md",
+    "textbooks/沪科技版/必修一/第四章-牛顿运动定律/3-学习用文字、关系式、图像描述简单的实际运动/section.md",
+    "textbooks/沪科技版/必修一/第四章-牛顿运动定律/第一节-牛顿第一定律/section.md",
+    "textbooks/沪科技版/必修一/第四章-牛顿运动定律/第二节-牛顿第二定律/section.md",
+    "textbooks/沪科技版/必修一/第四章-牛顿运动定律/第三节-力学单位制/section.md",
+    "textbooks/沪科技版/必修一/第四章-牛顿运动定律/第四节-牛顿第三定律/section.md",
+    "textbooks/沪科技版/必修一/第四章-牛顿运动定律/第五节-牛顿运动定律的应用/section.md"
+  ]
+}

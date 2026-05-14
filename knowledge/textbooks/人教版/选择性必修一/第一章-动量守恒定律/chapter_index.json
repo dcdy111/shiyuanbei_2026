@@ -1,0 +1,77 @@
+{
+  "chapter": "第一章-动量守恒定律",
+  "sections": [
+    {
+      "sectionDir": "1-动量",
+      "sectionTitle": "动量",
+      "sectionPath": "textbooks/人教版/选择性必修一/第一章-动量守恒定律/1-动量",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "3-动量守恒定律",
+      "sectionTitle": "动量守恒定律",
+      "sectionPath": "textbooks/人教版/选择性必修一/第一章-动量守恒定律/3-动量守恒定律",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "2-动量定理",
+      "sectionTitle": "动量定理",
+      "sectionPath": "textbooks/人教版/选择性必修一/第一章-动量守恒定律/2-动量定理",
+      "chunkCount": 8
+    },
+    {
+      "sectionDir": "4-实验：验证动量守恒定律",
+      "sectionTitle": "实验：验证动量守恒定律",
+      "sectionPath": "textbooks/人教版/选择性必修一/第一章-动量守恒定律/4-实验：验证动量守恒定律",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "5-弹性碰撞和非弹性碰撞",
+      "sectionTitle": "弹性碰撞和非弹性碰撞",
+      "sectionPath": "textbooks/人教版/选择性必修一/第一章-动量守恒定律/5-弹性碰撞和非弹性碰撞",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "6-反冲现象-火箭",
+      "sectionTitle": "反冲现象 火箭",
+      "sectionPath": "textbooks/人教版/选择性必修一/第一章-动量守恒定律/6-反冲现象-火箭",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "1-简谐运动",
+      "sectionTitle": "简谐运动",
+      "sectionPath": "textbooks/人教版/选择性必修一/第一章-动量守恒定律/1-简谐运动",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "2-简谐运动的描述",
+      "sectionTitle": "简谐运动的描述",
+      "sectionPath": "textbooks/人教版/选择性必修一/第一章-动量守恒定律/2-简谐运动的描述",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "3-简谐运动的回复力和能量",
+      "sectionTitle": "简谐运动的回复力和能量",
+      "sectionPath": "textbooks/人教版/选择性必修一/第一章-动量守恒定律/3-简谐运动的回复力和能量",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "4-单摆",
+      "sectionTitle": "单摆",
+      "sectionPath": "textbooks/人教版/选择性必修一/第一章-动量守恒定律/4-单摆",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "5-实验：用单摆测量重力加速度",
+      "sectionTitle": "实验：用单摆测量重力加速度",
+      "sectionPath": "textbooks/人教版/选择性必修一/第一章-动量守恒定律/5-实验：用单摆测量重力加速度",
+      "chunkCount": 2
+    },
+    {
+      "sectionDir": "6-受迫振动-共振",
+      "sectionTitle": "受迫振动 共振",
+      "sectionPath": "textbooks/人教版/选择性必修一/第一章-动量守恒定律/6-受迫振动-共振",
+      "chunkCount": 5
+    }
+  ]
+}

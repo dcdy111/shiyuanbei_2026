@@ -1,0 +1,29 @@
+{
+  "version": "粤教版",
+  "volumes": [
+    {
+      "volume": "必修一",
+      "sectionDocs": 23
+    },
+    {
+      "volume": "必修三",
+      "sectionDocs": 26
+    },
+    {
+      "volume": "必修二",
+      "sectionDocs": 21
+    },
+    {
+      "volume": "选择性必修一",
+      "sectionDocs": 22
+    },
+    {
+      "volume": "选择性必修三",
+      "sectionDocs": 22
+    },
+    {
+      "volume": "选择性必修二",
+      "sectionDocs": 21
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "chapter": "第九章-静电场及其应用",
+  "sections": [
+    {
+      "sectionDir": "1-电荷",
+      "sectionTitle": "电荷",
+      "sectionPath": "textbooks/人教版/必修三/第九章-静电场及其应用/1-电荷",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "2-库仑定律",
+      "sectionTitle": "库仑定律",
+      "sectionPath": "textbooks/人教版/必修三/第九章-静电场及其应用/2-库仑定律",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "3-电场-电场强度",
+      "sectionTitle": "电场 电场强度",
+      "sectionPath": "textbooks/人教版/必修三/第九章-静电场及其应用/3-电场-电场强度",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "4-静电的防止与利用",
+      "sectionTitle": "静电的防止与利用",
+      "sectionPath": "textbooks/人教版/必修三/第九章-静电场及其应用/4-静电的防止与利用",
+      "chunkCount": 7
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "chapter": "第2章-抛体运动",
+  "sections": [
+    {
+      "sectionDir": "第1节-运动的合成与分解",
+      "sectionTitle": "运动的合成与分解",
+      "sectionPath": "textbooks/鲁科版/必修二/第2章-抛体运动/第1节-运动的合成与分解",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "第2节-平抛运动",
+      "sectionTitle": "平抛运动",
+      "sectionPath": "textbooks/鲁科版/必修二/第2章-抛体运动/第2节-平抛运动",
+      "chunkCount": 9
+    },
+    {
+      "sectionDir": "第3节-科学探究：平抛运动的特点",
+      "sectionTitle": "科学探究：平抛运动的特点",
+      "sectionPath": "textbooks/鲁科版/必修二/第2章-抛体运动/第3节-科学探究：平抛运动的特点",
+      "chunkCount": 2
+    },
+    {
+      "sectionDir": "第4节-生活中的抛体运动",
+      "sectionTitle": "生活中的抛体运动",
+      "sectionPath": "textbooks/鲁科版/必修二/第2章-抛体运动/第4节-生活中的抛体运动",
+      "chunkCount": 3
+    }
+  ]
+}

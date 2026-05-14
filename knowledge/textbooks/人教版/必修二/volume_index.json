@@ -1,0 +1,30 @@
+{
+  "version": "人教版",
+  "volume": "必修二",
+  "chapterDirs": [
+    "textbooks/人教版/必修二/第五章-抛体运动",
+    "textbooks/人教版/必修二/第六章-圆周运动",
+    "textbooks/人教版/必修二/第七章-万有引力与宇宙航行",
+    "textbooks/人教版/必修二/第八章-机械能守恒定律"
+  ],
+  "sectionFiles": [
+    "textbooks/人教版/必修二/第五章-抛体运动/1-曲线运动/section.md",
+    "textbooks/人教版/必修二/第五章-抛体运动/2-运动的合成与分解/section.md",
+    "textbooks/人教版/必修二/第五章-抛体运动/3-实验：探究平抛运动的特点/section.md",
+    "textbooks/人教版/必修二/第五章-抛体运动/4-抛体运动的规律/section.md",
+    "textbooks/人教版/必修二/第六章-圆周运动/1-圆周运动/section.md",
+    "textbooks/人教版/必修二/第六章-圆周运动/2-向心力/section.md",
+    "textbooks/人教版/必修二/第六章-圆周运动/3-向心加速度/section.md",
+    "textbooks/人教版/必修二/第六章-圆周运动/4-生活中的圆周运动/section.md",
+    "textbooks/人教版/必修二/第七章-万有引力与宇宙航行/2-万有引力定律/section.md",
+    "textbooks/人教版/必修二/第七章-万有引力与宇宙航行/4-宇宙航行/section.md",
+    "textbooks/人教版/必修二/第七章-万有引力与宇宙航行/1-行星的运动/section.md",
+    "textbooks/人教版/必修二/第七章-万有引力与宇宙航行/3-万有引力理论的成就/section.md",
+    "textbooks/人教版/必修二/第七章-万有引力与宇宙航行/5-相对论时空观与牛顿力学的局限性/section.md",
+    "textbooks/人教版/必修二/第八章-机械能守恒定律/4-机械能守恒定律/section.md",
+    "textbooks/人教版/必修二/第八章-机械能守恒定律/1-功与功率/section.md",
+    "textbooks/人教版/必修二/第八章-机械能守恒定律/2-重力势能/section.md",
+    "textbooks/人教版/必修二/第八章-机械能守恒定律/3-动能和动能定理/section.md",
+    "textbooks/人教版/必修二/第八章-机械能守恒定律/5-实验：验证机械能守恒定律/section.md"
+  ]
+}

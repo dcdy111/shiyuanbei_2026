@@ -1,0 +1,23 @@
+{
+  "chapter": "第1章-磁场力与现代科技",
+  "sections": [
+    {
+      "sectionDir": "1-1-安培力",
+      "sectionTitle": "安培力",
+      "sectionPath": "textbooks/沪科教版/选择性必修二/第1章-磁场力与现代科技/1-1-安培力",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "1-2-洛伦兹力",
+      "sectionTitle": "洛伦兹力",
+      "sectionPath": "textbooks/沪科教版/选择性必修二/第1章-磁场力与现代科技/1-2-洛伦兹力",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "1-3-洛伦兹力与现代科技",
+      "sectionTitle": "洛伦兹力与现代科技",
+      "sectionPath": "textbooks/沪科教版/选择性必修二/第1章-磁场力与现代科技/1-3-洛伦兹力与现代科技",
+      "chunkCount": 8
+    }
+  ]
+}

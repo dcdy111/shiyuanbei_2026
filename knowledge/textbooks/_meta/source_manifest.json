@@ -1,0 +1,224 @@
+[
+  {
+    "version": "人教版",
+    "sourceDir": "人教版-人民教育出版社",
+    "publisher": "人民教育出版社",
+    "sourceVolumes": [
+      {
+        "volume": "必修一",
+        "sourceFileName": "普通高中教科书·物理必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理必修 第一册.pdf"
+      },
+      {
+        "volume": "必修二",
+        "sourceFileName": "普通高中教科书·物理必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理必修 第二册.pdf"
+      },
+      {
+        "volume": "必修三",
+        "sourceFileName": "普通高中教科书·物理必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理必修 第三册.pdf"
+      },
+      {
+        "volume": "选择性必修一",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理选择性必修 第一册.pdf"
+      },
+      {
+        "volume": "选择性必修二",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理选择性必修 第二册.pdf"
+      },
+      {
+        "volume": "选择性必修三",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理选择性必修 第三册.pdf"
+      }
+    ]
+  },
+  {
+    "version": "教科版",
+    "sourceDir": "教科版-教育科学出版社",
+    "publisher": "教育科学出版社",
+    "sourceVolumes": [
+      {
+        "volume": "必修一",
+        "sourceFileName": "普通高中教科书·物理必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理必修 第一册.pdf"
+      },
+      {
+        "volume": "必修二",
+        "sourceFileName": "普通高中教科书·物理必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理必修 第二册.pdf"
+      },
+      {
+        "volume": "必修三",
+        "sourceFileName": "普通高中教科书·物理必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理必修 第三册.pdf"
+      },
+      {
+        "volume": "选择性必修一",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理选择性必修 第一册.pdf"
+      },
+      {
+        "volume": "选择性必修二",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理选择性必修 第二册.pdf"
+      },
+      {
+        "volume": "选择性必修三",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理选择性必修 第三册.pdf"
+      }
+    ]
+  },
+  {
+    "version": "沪科技版",
+    "sourceDir": "沪科技版-上海科学技术出版社",
+    "publisher": "上海科学技术出版社",
+    "sourceVolumes": [
+      {
+        "volume": "必修一",
+        "sourceFileName": "普通高中教科书·物理必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理必修 第一册.pdf"
+      },
+      {
+        "volume": "必修二",
+        "sourceFileName": "普通高中教科书·物理必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理必修 第二册.pdf"
+      },
+      {
+        "volume": "必修三",
+        "sourceFileName": "普通高中教科书·物理必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理必修 第三册.pdf"
+      },
+      {
+        "volume": "选择性必修一",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理选择性必修 第一册.pdf"
+      },
+      {
+        "volume": "选择性必修二",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理选择性必修 第二册.pdf"
+      },
+      {
+        "volume": "选择性必修三",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理选择性必修 第三册.pdf"
+      }
+    ]
+  },
+  {
+    "version": "沪科教版",
+    "sourceDir": "沪科教版-上海科技教育出版社",
+    "publisher": "上海科技教育出版社",
+    "sourceVolumes": [
+      {
+        "volume": "必修一",
+        "sourceFileName": "普通高中教科书·物理必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理必修 第一册.pdf"
+      },
+      {
+        "volume": "必修二",
+        "sourceFileName": "普通高中教科书·物理必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理必修 第二册.pdf"
+      },
+      {
+        "volume": "必修三",
+        "sourceFileName": "普通高中教科书·物理必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理必修 第三册.pdf"
+      },
+      {
+        "volume": "选择性必修一",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理选择性必修 第一册.pdf"
+      },
+      {
+        "volume": "选择性必修二",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理选择性必修 第二册.pdf"
+      },
+      {
+        "volume": "选择性必修三",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理选择性必修 第三册.pdf"
+      }
+    ]
+  },
+  {
+    "version": "粤教版",
+    "sourceDir": "粤教版-广东教育出版社",
+    "publisher": "广东教育出版社",
+    "sourceVolumes": [
+      {
+        "volume": "必修一",
+        "sourceFileName": "普通高中教科书·物理必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理必修 第一册.pdf"
+      },
+      {
+        "volume": "必修二",
+        "sourceFileName": "普通高中教科书·物理必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理必修 第二册.pdf"
+      },
+      {
+        "volume": "必修三",
+        "sourceFileName": "普通高中教科书·物理必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理必修 第三册.pdf"
+      },
+      {
+        "volume": "选择性必修一",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理选择性必修 第一册.pdf"
+      },
+      {
+        "volume": "选择性必修二",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理选择性必修 第二册.pdf"
+      },
+      {
+        "volume": "选择性必修三",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理选择性必修 第三册.pdf"
+      }
+    ]
+  },
+  {
+    "version": "鲁科版",
+    "sourceDir": "鲁科版-山东科学技术出版社",
+    "publisher": "山东科学技术出版社",
+    "sourceVolumes": [
+      {
+        "volume": "必修一",
+        "sourceFileName": "普通高中教科书·物理必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理必修 第一册.pdf"
+      },
+      {
+        "volume": "必修二",
+        "sourceFileName": "普通高中教科书·物理必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理必修 第二册.pdf"
+      },
+      {
+        "volume": "必修三",
+        "sourceFileName": "普通高中教科书·物理必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理必修 第三册.pdf"
+      },
+      {
+        "volume": "选择性必修一",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理选择性必修 第一册.pdf"
+      },
+      {
+        "volume": "选择性必修二",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理选择性必修 第二册.pdf"
+      },
+      {
+        "volume": "选择性必修三",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理选择性必修 第三册.pdf"
+      }
+    ]
+  }
+]

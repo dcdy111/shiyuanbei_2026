@@ -1,0 +1,34 @@
+{
+  "version": "粤教版",
+  "volume": "选择性必修一",
+  "chapterDirs": [
+    "textbooks/粤教版/选择性必修一/第一章-动量和动量守恒定律",
+    "textbooks/粤教版/选择性必修一/第二章-机械振动",
+    "textbooks/粤教版/选择性必修一/第三章-机械波",
+    "textbooks/粤教版/选择性必修一/第四章-光及其应用"
+  ],
+  "sectionFiles": [
+    "textbooks/粤教版/选择性必修一/第一章-动量和动量守恒定律/第一节-冲量-动量/section.md",
+    "textbooks/粤教版/选择性必修一/第一章-动量和动量守恒定律/第二节-动量定理/section.md",
+    "textbooks/粤教版/选择性必修一/第一章-动量和动量守恒定律/第三节-动量守恒定律/section.md",
+    "textbooks/粤教版/选择性必修一/第一章-动量和动量守恒定律/第四节-动量守恒定律的应用/section.md",
+    "textbooks/粤教版/选择性必修一/第一章-动量和动量守恒定律/第五节-弹性碰撞与非弹性碰撞/section.md",
+    "textbooks/粤教版/选择性必修一/第一章-动量和动量守恒定律/第六节-自然界中的守恒定律/section.md",
+    "textbooks/粤教版/选择性必修一/第二章-机械振动/第一节-简谐运动/section.md",
+    "textbooks/粤教版/选择性必修一/第二章-机械振动/第二节-简谐运动的描述/section.md",
+    "textbooks/粤教版/选择性必修一/第二章-机械振动/第三节-单摆/section.md",
+    "textbooks/粤教版/选择性必修一/第二章-机械振动/第四节-用单摆测量重力加速度/section.md",
+    "textbooks/粤教版/选择性必修一/第二章-机械振动/第五节-受迫振动-共振/section.md",
+    "textbooks/粤教版/选择性必修一/第三章-机械波/第一节-机械波的产生和传播/section.md",
+    "textbooks/粤教版/选择性必修一/第三章-机械波/第二节-机械波的描述/section.md",
+    "textbooks/粤教版/选择性必修一/第三章-机械波/第三节-机械波的传播现象/section.md",
+    "textbooks/粤教版/选择性必修一/第三章-机械波/第四节-多普勒效应/section.md",
+    "textbooks/粤教版/选择性必修一/第四章-光及其应用/第一节-光的折射定律/section.md",
+    "textbooks/粤教版/选择性必修一/第四章-光及其应用/第二节-测定介质的折射率/section.md",
+    "textbooks/粤教版/选择性必修一/第四章-光及其应用/第三节-光的全反射与光纤技术/section.md",
+    "textbooks/粤教版/选择性必修一/第四章-光及其应用/第四节-光的干涉/section.md",
+    "textbooks/粤教版/选择性必修一/第四章-光及其应用/第五节-用双缝干涉实验测定光的波长/section.md",
+    "textbooks/粤教版/选择性必修一/第四章-光及其应用/第六节-光的衍射和偏振/section.md",
+    "textbooks/粤教版/选择性必修一/第四章-光及其应用/第七节-激光/section.md"
+  ]
+}

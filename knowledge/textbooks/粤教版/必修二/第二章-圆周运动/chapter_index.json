@@ -1,0 +1,29 @@
+{
+  "chapter": "第二章-圆周运动",
+  "sections": [
+    {
+      "sectionDir": "第一节-匀速圆周运动",
+      "sectionTitle": "匀速圆周运动",
+      "sectionPath": "textbooks/粤教版/必修二/第二章-圆周运动/第一节-匀速圆周运动",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "第二节-向心力与向心加速度",
+      "sectionTitle": "向心力与向心加速度",
+      "sectionPath": "textbooks/粤教版/必修二/第二章-圆周运动/第二节-向心力与向心加速度",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第三节-生活中的圆周运动",
+      "sectionTitle": "生活中的圆周运动",
+      "sectionPath": "textbooks/粤教版/必修二/第二章-圆周运动/第三节-生活中的圆周运动",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第四节-离心现象及其应用",
+      "sectionTitle": "离心现象及其应用",
+      "sectionPath": "textbooks/粤教版/必修二/第二章-圆周运动/第四节-离心现象及其应用",
+      "chunkCount": 8
+    }
+  ]
+}

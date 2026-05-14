@@ -1,0 +1,29 @@
+{
+  "chapter": "第1章-运动的描述",
+  "sections": [
+    {
+      "sectionDir": "第1节-空间和时间",
+      "sectionTitle": "空间和时间",
+      "sectionPath": "textbooks/鲁科版/必修一/第1章-运动的描述/第1节-空间和时间",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第2节-质点和位移",
+      "sectionTitle": "质点和位移",
+      "sectionPath": "textbooks/鲁科版/必修一/第1章-运动的描述/第2节-质点和位移",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第3节-速-度",
+      "sectionTitle": "速 度",
+      "sectionPath": "textbooks/鲁科版/必修一/第1章-运动的描述/第3节-速-度",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第4节-加速度",
+      "sectionTitle": "加速度",
+      "sectionPath": "textbooks/鲁科版/必修一/第1章-运动的描述/第4节-加速度",
+      "chunkCount": 5
+    }
+  ]
+}

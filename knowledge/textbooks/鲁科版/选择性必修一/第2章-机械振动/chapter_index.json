@@ -1,0 +1,35 @@
+{
+  "chapter": "第2章-机械振动",
+  "sections": [
+    {
+      "sectionDir": "第1节-简谐运动",
+      "sectionTitle": "简谐运动",
+      "sectionPath": "textbooks/鲁科版/选择性必修一/第2章-机械振动/第1节-简谐运动",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第2节-振动的描述",
+      "sectionTitle": "振动的描述",
+      "sectionPath": "textbooks/鲁科版/选择性必修一/第2章-机械振动/第2节-振动的描述",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第3节-单-摆",
+      "sectionTitle": "单 摆",
+      "sectionPath": "textbooks/鲁科版/选择性必修一/第2章-机械振动/第3节-单-摆",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "第4节-科学测量：用单摆测量重力加速度",
+      "sectionTitle": "科学测量：用单摆测量重力加速度",
+      "sectionPath": "textbooks/鲁科版/选择性必修一/第2章-机械振动/第4节-科学测量：用单摆测量重力加速度",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第5节-生活中的振动",
+      "sectionTitle": "生活中的振动",
+      "sectionPath": "textbooks/鲁科版/选择性必修一/第2章-机械振动/第5节-生活中的振动",
+      "chunkCount": 7
+    }
+  ]
+}

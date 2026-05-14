@@ -1,0 +1,29 @@
+{
+  "chapter": "第三章-万有引力定律",
+  "sections": [
+    {
+      "sectionDir": "第一节-认识天体运动",
+      "sectionTitle": "认识天体运动",
+      "sectionPath": "textbooks/粤教版/必修二/第三章-万有引力定律/第一节-认识天体运动",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第二节-认识万有引力定律",
+      "sectionTitle": "认识万有引力定律",
+      "sectionPath": "textbooks/粤教版/必修二/第三章-万有引力定律/第二节-认识万有引力定律",
+      "chunkCount": 8
+    },
+    {
+      "sectionDir": "第三节-万有引力定律的应用",
+      "sectionTitle": "万有引力定律的应用",
+      "sectionPath": "textbooks/粤教版/必修二/第三章-万有引力定律/第三节-万有引力定律的应用",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第四节-宇宙速度与航天",
+      "sectionTitle": "宇宙速度与航天",
+      "sectionPath": "textbooks/粤教版/必修二/第三章-万有引力定律/第四节-宇宙速度与航天",
+      "chunkCount": 15
+    }
+  ]
+}

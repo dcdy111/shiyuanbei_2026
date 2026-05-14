@@ -1,0 +1,23 @@
+{
+  "chapter": "第5章-原子世界探秘",
+  "sections": [
+    {
+      "sectionDir": "5-1-电子的发现",
+      "sectionTitle": "电子的发现",
+      "sectionPath": "textbooks/沪科教版/选择性必修三/第5章-原子世界探秘/5-1-电子的发现",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "5-2-原子模型的提出",
+      "sectionTitle": "原子模型的提出",
+      "sectionPath": "textbooks/沪科教版/选择性必修三/第5章-原子世界探秘/5-2-原子模型的提出",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "5-3-量子论视野下的原子模型",
+      "sectionTitle": "量子论视野下的原子模型",
+      "sectionPath": "textbooks/沪科教版/选择性必修三/第5章-原子世界探秘/5-3-量子论视野下的原子模型",
+      "chunkCount": 7
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "chapter": "第4章-电磁振荡与电磁波",
+  "sections": [
+    {
+      "sectionDir": "4-1-麦克斯韦的电磁场理论",
+      "sectionTitle": "麦克斯韦的电磁场理论",
+      "sectionPath": "textbooks/沪科教版/选择性必修二/第4章-电磁振荡与电磁波/4-1-麦克斯韦的电磁场理论",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "4-2-电磁振荡和电磁波",
+      "sectionTitle": "电磁振荡和电磁波",
+      "sectionPath": "textbooks/沪科教版/选择性必修二/第4章-电磁振荡与电磁波/4-2-电磁振荡和电磁波",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "4-3-无线电通信",
+      "sectionTitle": "无线电通信",
+      "sectionPath": "textbooks/沪科教版/选择性必修二/第4章-电磁振荡与电磁波/4-3-无线电通信",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "4-4-电磁波家族",
+      "sectionTitle": "电磁波家族",
+      "sectionPath": "textbooks/沪科教版/选择性必修二/第4章-电磁振荡与电磁波/4-4-电磁波家族",
+      "chunkCount": 6
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "chapter": "第三章-相互作用与力的平衡",
+  "sections": [
+    {
+      "sectionDir": "第一节-生活中常见的力",
+      "sectionTitle": "生活中常见的力",
+      "sectionPath": "textbooks/沪科技版/必修一/第三章-相互作用与力的平衡/第一节-生活中常见的力",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "第二节-力的合成",
+      "sectionTitle": "力的合成",
+      "sectionPath": "textbooks/沪科技版/必修一/第三章-相互作用与力的平衡/第二节-力的合成",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "第四节-共点力的平衡",
+      "sectionTitle": "共点力的平衡",
+      "sectionPath": "textbooks/沪科技版/必修一/第三章-相互作用与力的平衡/第四节-共点力的平衡",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第三节-力的分解",
+      "sectionTitle": "力的分解",
+      "sectionPath": "textbooks/沪科技版/必修一/第三章-相互作用与力的平衡/第三节-力的分解",
+      "chunkCount": 4
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "chapter": "第2章-气体定律与人类生活",
+  "sections": [
+    {
+      "sectionDir": "2-1-气体的状态",
+      "sectionTitle": "气体的状态",
+      "sectionPath": "textbooks/沪科教版/选择性必修三/第2章-气体定律与人类生活/2-1-气体的状态",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "2-2-玻意耳定律",
+      "sectionTitle": "玻意耳定律",
+      "sectionPath": "textbooks/沪科教版/选择性必修三/第2章-气体定律与人类生活/2-2-玻意耳定律",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "2-3-查理定律和盖-吕萨克定律",
+      "sectionTitle": "查理定律和盖-吕萨克定律",
+      "sectionPath": "textbooks/沪科教版/选择性必修三/第2章-气体定律与人类生活/2-3-查理定律和盖-吕萨克定律",
+      "chunkCount": 6
+    }
+  ]
+}

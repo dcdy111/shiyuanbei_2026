@@ -1,0 +1,244 @@
+.teacher-layout {
+  display: flex;
+  min-height: 100vh;
+  background: var(--teacher-bg);
+}
+
+.teacher-main {
+  flex: 1;
+  margin-left: var(--nav-width);
+  padding: 34px 34px 48px;
+  min-height: 100vh;
+}
+
+/* 通用教师端卡片 */
+.t-card {
+  background: var(--surface);
+  backdrop-filter: var(--blur-panel);
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: var(--shadow-1);
+  border: 1px solid rgba(255, 255, 255, 0.68);
+}
+
+.t-page-header {
+  margin-bottom: 28px;
+}
+
+.t-page-title {
+  font-size: clamp(28px, 3vw, 36px);
+  font-weight: 700;
+  color: var(--text-strong);
+  margin: 0 0 8px;
+}
+
+.t-page-sub {
+  font-size: 14px;
+  color: var(--text-soft);
+  margin: 0;
+}
+
+.t-state-card {
+  min-height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 32px;
+  border-radius: 24px;
+  border: 1px solid rgba(31, 111, 178, 0.12);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(240, 248, 255, 0.92));
+  box-shadow: var(--shadow-1);
+}
+
+.t-state-card-error {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.98), rgba(255, 244, 244, 0.96));
+  border-color: rgba(183, 70, 70, 0.14);
+}
+
+.t-state-spinner {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  border: 3px solid rgba(31, 111, 178, 0.14);
+  border-top-color: var(--accent);
+  animation: t-state-spin 0.9s linear infinite;
+  flex: 0 0 auto;
+}
+
+.t-state-copy {
+  max-width: 420px;
+}
+
+.t-state-copy strong {
+  display: block;
+  font-size: 20px;
+  color: var(--text-strong);
+  margin-bottom: 8px;
+}
+
+.t-state-copy p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--text-soft);
+}
+
+.t-inline-notice {
+  margin: 0 0 18px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(31, 111, 178, 0.07);
+  border: 1px solid rgba(31, 111, 178, 0.12);
+  color: var(--text-soft);
+  font-size: 13px;
+}
+
+/* 统计卡片网格 */
+.t-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.t-stat-card {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(247, 250, 252, 0.86));
+  border-radius: 24px;
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.74);
+  box-shadow: var(--shadow-1);
+  position: relative;
+  overflow: hidden;
+}
+
+.t-stat-card .t-stat-label {
+  font-size: 12px;
+  color: var(--text-soft);
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.t-stat-card .t-stat-value {
+  font-size: 34px;
+  font-weight: 700;
+  color: var(--text-strong);
+}
+
+.t-stat-card .t-stat-sub {
+  font-size: 11px;
+  color: var(--text-faint);
+  margin-top: 6px;
+}
+
+/* 按钮 */
+.t-btn {
+  padding: 10px 16px;
+  border-radius: 14px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: center;
+}
+
+.t-btn-primary {
+  background: linear-gradient(180deg, var(--accent), var(--accent-strong));
+  color: white;
+  box-shadow: 0 14px 28px rgba(31, 111, 178, 0.18);
+}
+
+.t-btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 16px 32px rgba(31, 111, 178, 0.24);
+}
+
+.t-btn-secondary {
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--text-soft);
+  border: 1px solid var(--line-soft);
+}
+
+.t-btn-secondary:hover {
+  background: #ffffff;
+  color: var(--text-strong);
+  border-color: var(--line-strong);
+}
+
+.t-btn-danger {
+  background: rgba(183, 70, 70, 0.08);
+  color: #b74646;
+  border: 1px solid rgba(183, 70, 70, 0.12);
+}
+
+.t-btn-danger:hover { background: rgba(183, 70, 70, 0.12); }
+
+/* 表格 */
+.t-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.t-table th {
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-faint);
+  padding: 14px 14px;
+  border-bottom: 1px solid rgba(18, 42, 64, 0.08);
+}
+
+.t-table td {
+  padding: 16px 14px;
+  font-size: 13px;
+  color: var(--text-strong);
+  border-bottom: 1px solid rgba(18, 42, 64, 0.05);
+}
+
+.t-table tr:hover td { background: rgba(31, 111, 178, 0.03); }
+
+/* 标签 */
+.t-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.t-badge-success { background: rgba(66, 153, 110, 0.12); color: #2f7f57; }
+.t-badge-warning { background: rgba(216, 163, 66, 0.14); color: #8b651a; }
+.t-badge-danger { background: rgba(183, 70, 70, 0.12); color: #b74646; }
+.t-badge-info { background: rgba(31, 111, 178, 0.11); color: var(--accent-strong); }
+
+@media (max-width: 1080px) {
+  .teacher-main {
+    padding: 24px 20px 40px;
+  }
+
+  .t-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .t-state-card {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 960px) {
+  .teacher-layout {
+    flex-direction: column;
+  }
+
+  .teacher-main {
+    margin-left: 0;
+  }
+}
+
+@keyframes t-state-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

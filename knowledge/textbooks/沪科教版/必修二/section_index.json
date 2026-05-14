@@ -1,0 +1,1043 @@
+[
+  {
+    "chapter": "第1章-功和机械能",
+    "section": "动能变化跟做功的关系",
+    "sectionPath": "textbooks/沪科教版/必修二/第1章-功和机械能/1-1-动能变化跟做功的关系",
+    "chunkCount": 18,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修二/第1章-功和机械能/1-1-动能变化跟做功的关系/_chunks/chunk-001.md",
+        "chars": 293
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修二/第1章-功和机械能/1-1-动能变化跟做功的关系/_chunks/chunk-002.md",
+        "chars": 1010
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修二/第1章-功和机械能/1-1-动能变化跟做功的关系/_chunks/chunk-003.md",
+        "chars": 1142
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修二/第1章-功和机械能/1-1-动能变化跟做功的关系/_chunks/chunk-004.md",
+        "chars": 547
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修二/第1章-功和机械能/1-1-动能变化跟做功的关系/_chunks/chunk-005.md",
+        "chars": 1008
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/必修二/第1章-功和机械能/1-1-动能变化跟做功的关系/_chunks/chunk-006.md",
+        "chars": 917
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科教版/必修二/第1章-功和机械能/1-1-动能变化跟做功的关系/_chunks/chunk-007.md",
+        "chars": 670
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科教版/必修二/第1章-功和机械能/1-1-动能变化跟做功的关系/_chunks/chunk-008.md",
+        "chars": 1111
+      },
+      {
+        "name": "chunk-009.md",
+        "path": "textbooks/沪科教版/必修二/第1章-功和机械能/1-1-动能变化跟做功的关系/_chunks/chunk-009.md",
+        "chars": 1485
+      },
+      {
+        "name": "chunk-010.md",
+        "path": "textbooks/沪科教版/必修二/第1章-功和机械能/1-1-动能变化跟做功的关系/_chunks/chunk-010.md",
+        "chars": 1564
+      },
+      {
+        "name": "chunk-011.md",
+        "path": "textbooks/沪科教版/必修二/第1章-功和机械能/1-1-动能变化跟做功的关系/_chunks/chunk-011.md",
+        "chars": 813
+      },
+      {
+        "name": "chunk-012.md",
+        "path": "textbooks/沪科教版/必修二/第1章-功和机械能/1-1-动能变化跟做功的关系/_chunks/chunk-012.md",
+        "chars": 1124
+      },
+      {
+        "name": "chunk-013.md",
+        "path": "textbooks/沪科教版/必修二/第1章-功和机械能/1-1-动能变化跟做功的关系/_chunks/chunk-013.md",
+        "chars": 826
+      },
+      {
+        "name": "chunk-014.md",
+        "path": "textbooks/沪科教版/必修二/第1章-功和机械能/1-1-动能变化跟做功的关系/_chunks/chunk-014.md",
+        "chars": 1019
+      },
+      {
+        "name": "chunk-015.md",
+        "path": "textbooks/沪科教版/必修二/第1章-功和机械能/1-1-动能变化跟做功的关系/_chunks/chunk-015.md",
+        "chars": 688
+      },
+      {
+        "name": "chunk-016.md",
+        "path": "textbooks/沪科教版/必修二/第1章-功和机械能/1-1-动能变化跟做功的关系/_chunks/chunk-016.md",
+        "chars": 1128
+      },
+      {
+        "name": "chunk-017.md",
+        "path": "textbooks/沪科教版/必修二/第1章-功和机械能/1-1-动能变化跟做功的关系/_chunks/chunk-017.md",
+        "chars": 1197
+      },
+      {
+        "name": "chunk-018.md",
+        "path": "textbooks/沪科教版/必修二/第1章-功和机械能/1-1-动能变化跟做功的关系/_chunks/chunk-018.md",
+        "chars": 1128
+      }
+    ],
+    "knowledgePoints": [
+      "1-动能变化跟做功的关系",
+      "机械能守恒定律",
+      "动能定理",
+      "重力势能"
+    ],
+    "conceptAliases": [
+      "动能变化跟做功的关系",
+      "机械能守恒定律",
+      "动能定理",
+      "重力势能",
+      "物体的动能"
+    ]
+  },
+  {
+    "chapter": "第1章-功和机械能",
+    "section": "机械能守恒定律",
+    "sectionPath": "textbooks/沪科教版/必修二/第1章-功和机械能/1-5-机械能守恒定律",
+    "chunkCount": 1,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修二/第1章-功和机械能/1-5-机械能守恒定律/_chunks/chunk-001.md",
+        "chars": 2653
+      }
+    ],
+    "knowledgePoints": [
+      "5-机械能守恒定律",
+      "机械能守恒定律",
+      "重力势能"
+    ],
+    "conceptAliases": [
+      "机械能守恒定律",
+      "重力势能"
+    ]
+  },
+  {
+    "chapter": "第1章-功和机械能",
+    "section": "功与功率",
+    "sectionPath": "textbooks/沪科教版/必修二/第1章-功和机械能/1-2-功与功率",
+    "chunkCount": 1,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修二/第1章-功和机械能/1-2-功与功率/_chunks/chunk-001.md",
+        "chars": 772
+      }
+    ],
+    "knowledgePoints": [
+      "2-功与功率",
+      "机械能守恒定律",
+      "重力势能",
+      "功与功率"
+    ],
+    "conceptAliases": [
+      "功与功率",
+      "机械能守恒定律",
+      "重力势能"
+    ]
+  },
+  {
+    "chapter": "第1章-功和机械能",
+    "section": "动能定理的应用",
+    "sectionPath": "textbooks/沪科教版/必修二/第1章-功和机械能/1-3-动能定理的应用",
+    "chunkCount": 1,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修二/第1章-功和机械能/1-3-动能定理的应用/_chunks/chunk-001.md",
+        "chars": 514
+      }
+    ],
+    "knowledgePoints": [
+      "3-动能定理的应用",
+      "机械能守恒定律",
+      "动能定理",
+      "重力势能"
+    ],
+    "conceptAliases": [
+      "动能定理的应用",
+      "机械能守恒定律",
+      "动能定理",
+      "重力势能"
+    ]
+  },
+  {
+    "chapter": "第1章-功和机械能",
+    "section": "势能的变化与机械功",
+    "sectionPath": "textbooks/沪科教版/必修二/第1章-功和机械能/1-4-势能的变化与机械功",
+    "chunkCount": 2,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修二/第1章-功和机械能/1-4-势能的变化与机械功/_chunks/chunk-001.md",
+        "chars": 1022
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修二/第1章-功和机械能/1-4-势能的变化与机械功/_chunks/chunk-002.md",
+        "chars": 978
+      }
+    ],
+    "knowledgePoints": [
+      "4-势能的变化与机械功",
+      "机械能守恒定律",
+      "动能定理",
+      "重力势能"
+    ],
+    "conceptAliases": [
+      "势能的变化与机械功",
+      "机械能守恒定律",
+      "动能定理",
+      "重力势能",
+      "把地上的箱子搬到"
+    ]
+  },
+  {
+    "chapter": "第2章-抛体运动",
+    "section": "平抛运动的规律",
+    "sectionPath": "textbooks/沪科教版/必修二/第2章-抛体运动/2-2-平抛运动的规律",
+    "chunkCount": 1,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-2-平抛运动的规律/_chunks/chunk-001.md",
+        "chars": 280
+      }
+    ],
+    "knowledgePoints": [
+      "2-平抛运动的规律",
+      "平抛运动"
+    ],
+    "conceptAliases": [
+      "平抛运动的规律",
+      "平抛运动"
+    ]
+  },
+  {
+    "chapter": "第2章-抛体运动",
+    "section": "飞机投弹与平抛运动",
+    "sectionPath": "textbooks/沪科教版/必修二/第2章-抛体运动/2-1-飞机投弹与平抛运动",
+    "chunkCount": 8,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-1-飞机投弹与平抛运动/_chunks/chunk-001.md",
+        "chars": 648
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-1-飞机投弹与平抛运动/_chunks/chunk-002.md",
+        "chars": 743
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-1-飞机投弹与平抛运动/_chunks/chunk-003.md",
+        "chars": 660
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-1-飞机投弹与平抛运动/_chunks/chunk-004.md",
+        "chars": 709
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-1-飞机投弹与平抛运动/_chunks/chunk-005.md",
+        "chars": 845
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-1-飞机投弹与平抛运动/_chunks/chunk-006.md",
+        "chars": 1188
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-1-飞机投弹与平抛运动/_chunks/chunk-007.md",
+        "chars": 591
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-1-飞机投弹与平抛运动/_chunks/chunk-008.md",
+        "chars": 787
+      }
+    ],
+    "knowledgePoints": [
+      "1-飞机投弹与平抛运动",
+      "圆周运动",
+      "平抛运动"
+    ],
+    "conceptAliases": [
+      "飞机投弹与平抛运动",
+      "圆周运动",
+      "平抛运动",
+      "曲线运动"
+    ]
+  },
+  {
+    "chapter": "第2章-抛体运动",
+    "section": "斜抛运动",
+    "sectionPath": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动",
+    "chunkCount": 56,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-001.md",
+        "chars": 608
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-002.md",
+        "chars": 963
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-003.md",
+        "chars": 767
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-004.md",
+        "chars": 705
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-005.md",
+        "chars": 1101
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-006.md",
+        "chars": 1111
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-007.md",
+        "chars": 978
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-008.md",
+        "chars": 335
+      },
+      {
+        "name": "chunk-009.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-009.md",
+        "chars": 943
+      },
+      {
+        "name": "chunk-010.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-010.md",
+        "chars": 927
+      },
+      {
+        "name": "chunk-011.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-011.md",
+        "chars": 766
+      },
+      {
+        "name": "chunk-012.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-012.md",
+        "chars": 1073
+      },
+      {
+        "name": "chunk-013.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-013.md",
+        "chars": 934
+      },
+      {
+        "name": "chunk-014.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-014.md",
+        "chars": 984
+      },
+      {
+        "name": "chunk-015.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-015.md",
+        "chars": 951
+      },
+      {
+        "name": "chunk-016.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-016.md",
+        "chars": 804
+      },
+      {
+        "name": "chunk-017.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-017.md",
+        "chars": 493
+      },
+      {
+        "name": "chunk-018.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-018.md",
+        "chars": 838
+      },
+      {
+        "name": "chunk-019.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-019.md",
+        "chars": 544
+      },
+      {
+        "name": "chunk-020.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-020.md",
+        "chars": 1007
+      },
+      {
+        "name": "chunk-021.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-021.md",
+        "chars": 848
+      },
+      {
+        "name": "chunk-022.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-022.md",
+        "chars": 504
+      },
+      {
+        "name": "chunk-023.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-023.md",
+        "chars": 867
+      },
+      {
+        "name": "chunk-024.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-024.md",
+        "chars": 918
+      },
+      {
+        "name": "chunk-025.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-025.md",
+        "chars": 992
+      },
+      {
+        "name": "chunk-026.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-026.md",
+        "chars": 807
+      },
+      {
+        "name": "chunk-027.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-027.md",
+        "chars": 979
+      },
+      {
+        "name": "chunk-028.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-028.md",
+        "chars": 1046
+      },
+      {
+        "name": "chunk-029.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-029.md",
+        "chars": 700
+      },
+      {
+        "name": "chunk-030.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-030.md",
+        "chars": 1198
+      },
+      {
+        "name": "chunk-031.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-031.md",
+        "chars": 775
+      },
+      {
+        "name": "chunk-032.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-032.md",
+        "chars": 788
+      },
+      {
+        "name": "chunk-033.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-033.md",
+        "chars": 858
+      },
+      {
+        "name": "chunk-034.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-034.md",
+        "chars": 813
+      },
+      {
+        "name": "chunk-035.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-035.md",
+        "chars": 1206
+      },
+      {
+        "name": "chunk-036.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-036.md",
+        "chars": 716
+      },
+      {
+        "name": "chunk-037.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-037.md",
+        "chars": 843
+      },
+      {
+        "name": "chunk-038.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-038.md",
+        "chars": 1182
+      },
+      {
+        "name": "chunk-039.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-039.md",
+        "chars": 441
+      },
+      {
+        "name": "chunk-040.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-040.md",
+        "chars": 816
+      },
+      {
+        "name": "chunk-041.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-041.md",
+        "chars": 879
+      },
+      {
+        "name": "chunk-042.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-042.md",
+        "chars": 574
+      },
+      {
+        "name": "chunk-043.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-043.md",
+        "chars": 914
+      },
+      {
+        "name": "chunk-044.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-044.md",
+        "chars": 959
+      },
+      {
+        "name": "chunk-045.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-045.md",
+        "chars": 932
+      },
+      {
+        "name": "chunk-046.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-046.md",
+        "chars": 954
+      },
+      {
+        "name": "chunk-047.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-047.md",
+        "chars": 1172
+      },
+      {
+        "name": "chunk-048.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-048.md",
+        "chars": 779
+      },
+      {
+        "name": "chunk-049.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-049.md",
+        "chars": 1160
+      },
+      {
+        "name": "chunk-050.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-050.md",
+        "chars": 1014
+      },
+      {
+        "name": "chunk-051.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-051.md",
+        "chars": 919
+      },
+      {
+        "name": "chunk-052.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-052.md",
+        "chars": 957
+      },
+      {
+        "name": "chunk-053.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-053.md",
+        "chars": 1049
+      },
+      {
+        "name": "chunk-054.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-054.md",
+        "chars": 287
+      },
+      {
+        "name": "chunk-055.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-055.md",
+        "chars": 1116
+      },
+      {
+        "name": "chunk-056.md",
+        "path": "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/_chunks/chunk-056.md",
+        "chars": 1100
+      }
+    ],
+    "knowledgePoints": [
+      "3-斜抛运动",
+      "平抛运动",
+      "斜抛运动"
+    ],
+    "conceptAliases": [
+      "斜抛运动",
+      "平抛运动"
+    ]
+  },
+  {
+    "chapter": "第3章-圆周运动",
+    "section": "匀速圆周运动的规律",
+    "sectionPath": "textbooks/沪科教版/必修二/第3章-圆周运动/3-2-匀速圆周运动的规律",
+    "chunkCount": 1,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修二/第3章-圆周运动/3-2-匀速圆周运动的规律/_chunks/chunk-001.md",
+        "chars": 307
+      }
+    ],
+    "knowledgePoints": [
+      "2-匀速圆周运动的规律",
+      "圆周运动"
+    ],
+    "conceptAliases": [
+      "匀速圆周运动的规律",
+      "圆周运动"
+    ]
+  },
+  {
+    "chapter": "第3章-圆周运动",
+    "section": "怎样描述圆周运动",
+    "sectionPath": "textbooks/沪科教版/必修二/第3章-圆周运动/3-1-怎样描述圆周运动",
+    "chunkCount": 7,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修二/第3章-圆周运动/3-1-怎样描述圆周运动/_chunks/chunk-001.md",
+        "chars": 1065
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修二/第3章-圆周运动/3-1-怎样描述圆周运动/_chunks/chunk-002.md",
+        "chars": 1052
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修二/第3章-圆周运动/3-1-怎样描述圆周运动/_chunks/chunk-003.md",
+        "chars": 943
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修二/第3章-圆周运动/3-1-怎样描述圆周运动/_chunks/chunk-004.md",
+        "chars": 927
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修二/第3章-圆周运动/3-1-怎样描述圆周运动/_chunks/chunk-005.md",
+        "chars": 766
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/必修二/第3章-圆周运动/3-1-怎样描述圆周运动/_chunks/chunk-006.md",
+        "chars": 1073
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科教版/必修二/第3章-圆周运动/3-1-怎样描述圆周运动/_chunks/chunk-007.md",
+        "chars": 760
+      }
+    ],
+    "knowledgePoints": [
+      "1-怎样描述圆周运动",
+      "向心加速度",
+      "圆周运动"
+    ],
+    "conceptAliases": [
+      "怎样描述圆周运动",
+      "向心加速度",
+      "圆周运动",
+      "圆周运动的线速度的大小",
+      "角速度",
+      "圆周运动的周期"
+    ]
+  },
+  {
+    "chapter": "第3章-圆周运动",
+    "section": "圆周运动的案例分析",
+    "sectionPath": "textbooks/沪科教版/必修二/第3章-圆周运动/3-3-圆周运动的案例分析",
+    "chunkCount": 2,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修二/第3章-圆周运动/3-3-圆周运动的案例分析/_chunks/chunk-001.md",
+        "chars": 1158
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修二/第3章-圆周运动/3-3-圆周运动的案例分析/_chunks/chunk-002.md",
+        "chars": 951
+      }
+    ],
+    "knowledgePoints": [
+      "3-圆周运动的案例分析",
+      "向心力",
+      "圆周运动"
+    ],
+    "conceptAliases": [
+      "向心力",
+      "圆周运动"
+    ]
+  },
+  {
+    "chapter": "第3章-圆周运动",
+    "section": "离心现象及其应用",
+    "sectionPath": "textbooks/沪科教版/必修二/第3章-圆周运动/3-4-离心现象及其应用",
+    "chunkCount": 6,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修二/第3章-圆周运动/3-4-离心现象及其应用/_chunks/chunk-001.md",
+        "chars": 804
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修二/第3章-圆周运动/3-4-离心现象及其应用/_chunks/chunk-002.md",
+        "chars": 493
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修二/第3章-圆周运动/3-4-离心现象及其应用/_chunks/chunk-003.md",
+        "chars": 838
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修二/第3章-圆周运动/3-4-离心现象及其应用/_chunks/chunk-004.md",
+        "chars": 544
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修二/第3章-圆周运动/3-4-离心现象及其应用/_chunks/chunk-005.md",
+        "chars": 1007
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/必修二/第3章-圆周运动/3-4-离心现象及其应用/_chunks/chunk-006.md",
+        "chars": 509
+      }
+    ],
+    "knowledgePoints": [
+      "4-离心现象及其应用",
+      "向心力",
+      "圆周运动"
+    ],
+    "conceptAliases": [
+      "离心现象及其应用",
+      "向心力",
+      "圆周运动",
+      "一种离心现象"
+    ]
+  },
+  {
+    "chapter": "第4章-万有引力与航天",
+    "section": "从托勒密到开普勒",
+    "sectionPath": "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-1-从托勒密到开普勒",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-1-从托勒密到开普勒/_chunks/chunk-001.md",
+        "chars": 843
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-1-从托勒密到开普勒/_chunks/chunk-002.md",
+        "chars": 867
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-1-从托勒密到开普勒/_chunks/chunk-003.md",
+        "chars": 918
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-1-从托勒密到开普勒/_chunks/chunk-004.md",
+        "chars": 992
+      }
+    ],
+    "knowledgePoints": [
+      "1-从托勒密到开普勒",
+      "万有引力定律",
+      "圆周运动"
+    ],
+    "conceptAliases": [
+      "万有引力定律",
+      "圆周运动"
+    ]
+  },
+  {
+    "chapter": "第4章-万有引力与航天",
+    "section": "万有引力定律是怎样发现的",
+    "sectionPath": "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-2-万有引力定律是怎样发现的",
+    "chunkCount": 6,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-2-万有引力定律是怎样发现的/_chunks/chunk-001.md",
+        "chars": 807
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-2-万有引力定律是怎样发现的/_chunks/chunk-002.md",
+        "chars": 979
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-2-万有引力定律是怎样发现的/_chunks/chunk-003.md",
+        "chars": 1046
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-2-万有引力定律是怎样发现的/_chunks/chunk-004.md",
+        "chars": 700
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-2-万有引力定律是怎样发现的/_chunks/chunk-005.md",
+        "chars": 1198
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-2-万有引力定律是怎样发现的/_chunks/chunk-006.md",
+        "chars": 775
+      }
+    ],
+    "knowledgePoints": [
+      "2-万有引力定律是怎样发现的",
+      "万有引力定律",
+      "向心力",
+      "圆周运动"
+    ],
+    "conceptAliases": [
+      "万有引力定律",
+      "向心力",
+      "圆周运动",
+      "引力常量"
+    ]
+  },
+  {
+    "chapter": "第4章-万有引力与航天",
+    "section": "飞出地球去",
+    "sectionPath": "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-3-飞出地球去",
+    "chunkCount": 7,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-3-飞出地球去/_chunks/chunk-001.md",
+        "chars": 788
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-3-飞出地球去/_chunks/chunk-002.md",
+        "chars": 858
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-3-飞出地球去/_chunks/chunk-003.md",
+        "chars": 813
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-3-飞出地球去/_chunks/chunk-004.md",
+        "chars": 1206
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-3-飞出地球去/_chunks/chunk-005.md",
+        "chars": 716
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-3-飞出地球去/_chunks/chunk-006.md",
+        "chars": 843
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-3-飞出地球去/_chunks/chunk-007.md",
+        "chars": 1182
+      }
+    ],
+    "knowledgePoints": [
+      "3-飞出地球去",
+      "第一宇宙速度",
+      "第二宇宙速度",
+      "第三宇宙速度",
+      "万有引力定律",
+      "向心力"
+    ],
+    "conceptAliases": [
+      "飞出地球去",
+      "第一宇宙速度",
+      "第二宇宙速度",
+      "第三宇宙速度",
+      "万有引力定律",
+      "向心力",
+      "多级火箭技术",
+      "圆周运动"
+    ]
+  },
+  {
+    "chapter": "第5章-经典力学的局限性与",
+    "section": "经典力学的巨大成就和局限性",
+    "sectionPath": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-1-经典力学的巨大成就和局限性",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-1-经典力学的巨大成就和局限性/_chunks/chunk-001.md",
+        "chars": 441
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-1-经典力学的巨大成就和局限性/_chunks/chunk-002.md",
+        "chars": 816
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-1-经典力学的巨大成就和局限性/_chunks/chunk-003.md",
+        "chars": 879
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-1-经典力学的巨大成就和局限性/_chunks/chunk-004.md",
+        "chars": 574
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-1-经典力学的巨大成就和局限性/_chunks/chunk-005.md",
+        "chars": 914
+      }
+    ],
+    "knowledgePoints": [
+      "1-经典力学的巨大成就和局限性",
+      "万有引力定律",
+      "机械能守恒定律",
+      "动量守恒定律"
+    ],
+    "conceptAliases": [
+      "经典力学的巨大成就和局限性",
+      "万有引力定律",
+      "机械能守恒定律",
+      "动量守恒定律",
+      "伽利略和牛顿的研究方法"
+    ]
+  },
+  {
+    "chapter": "第5章-经典力学的局限性与",
+    "section": "狭义相对论的基本原理",
+    "sectionPath": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-2-狭义相对论的基本原理",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-2-狭义相对论的基本原理/_chunks/chunk-001.md",
+        "chars": 959
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-2-狭义相对论的基本原理/_chunks/chunk-002.md",
+        "chars": 932
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-2-狭义相对论的基本原理/_chunks/chunk-003.md",
+        "chars": 954
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-2-狭义相对论的基本原理/_chunks/chunk-004.md",
+        "chars": 1172
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-2-狭义相对论的基本原理/_chunks/chunk-005.md",
+        "chars": 779
+      }
+    ],
+    "knowledgePoints": [
+      "2-狭义相对论的基本原理",
+      "平抛运动"
+    ],
+    "conceptAliases": [
+      "狭义相对论的基本原理",
+      "平抛运动",
+      "绝对时空观",
+      "同时事件",
+      "爱因斯坦相对性原理",
+      "狭义相对论",
+      "经典力学的时空观"
+    ]
+  },
+  {
+    "chapter": "第5章-经典力学的局限性与",
+    "section": "相对论的时空观与宇宙演化",
+    "sectionPath": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-3-相对论的时空观与宇宙演化",
+    "chunkCount": 8,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-3-相对论的时空观与宇宙演化/_chunks/chunk-001.md",
+        "chars": 1160
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-3-相对论的时空观与宇宙演化/_chunks/chunk-002.md",
+        "chars": 1014
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-3-相对论的时空观与宇宙演化/_chunks/chunk-003.md",
+        "chars": 919
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-3-相对论的时空观与宇宙演化/_chunks/chunk-004.md",
+        "chars": 957
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-3-相对论的时空观与宇宙演化/_chunks/chunk-005.md",
+        "chars": 1049
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-3-相对论的时空观与宇宙演化/_chunks/chunk-006.md",
+        "chars": 287
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-3-相对论的时空观与宇宙演化/_chunks/chunk-007.md",
+        "chars": 1116
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-3-相对论的时空观与宇宙演化/_chunks/chunk-008.md",
+        "chars": 1100
+      }
+    ],
+    "knowledgePoints": [
+      "3-相对论的时空观与宇宙演化"
+    ],
+    "conceptAliases": [
+      "相对论的时空观与宇宙演化",
+      "长度收缩",
+      "钟慢效应",
+      "广义相对性原理",
+      "时间延缓"
+    ]
+  }
+]

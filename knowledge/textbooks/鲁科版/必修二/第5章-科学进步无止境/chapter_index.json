@@ -1,0 +1,23 @@
+{
+  "chapter": "第5章-科学进步无止境",
+  "sections": [
+    {
+      "sectionDir": "第1节-初识相对论",
+      "sectionTitle": "初识相对论",
+      "sectionPath": "textbooks/鲁科版/必修二/第5章-科学进步无止境/第1节-初识相对论",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第2节-相对论中的神奇时空",
+      "sectionTitle": "相对论中的神奇时空",
+      "sectionPath": "textbooks/鲁科版/必修二/第5章-科学进步无止境/第2节-相对论中的神奇时空",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "第3节-探索宇宙的奥秘",
+      "sectionTitle": "探索宇宙的奥秘",
+      "sectionPath": "textbooks/鲁科版/必修二/第5章-科学进步无止境/第3节-探索宇宙的奥秘",
+      "chunkCount": 6
+    }
+  ]
+}

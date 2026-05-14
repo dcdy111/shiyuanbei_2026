@@ -1,0 +1,29 @@
+{
+  "chapter": "第5章-初识电磁场与电磁波",
+  "sections": [
+    {
+      "sectionDir": "第1节-磁场及其描述",
+      "sectionTitle": "磁场及其描述",
+      "sectionPath": "textbooks/鲁科版/必修三/第5章-初识电磁场与电磁波/第1节-磁场及其描述",
+      "chunkCount": 8
+    },
+    {
+      "sectionDir": "第2节-电磁感应现象及其应用",
+      "sectionTitle": "电磁感应现象及其应用",
+      "sectionPath": "textbooks/鲁科版/必修三/第5章-初识电磁场与电磁波/第2节-电磁感应现象及其应用",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "第3节-初识电磁波及其应用",
+      "sectionTitle": "初识电磁波及其应用",
+      "sectionPath": "textbooks/鲁科版/必修三/第5章-初识电磁场与电磁波/第3节-初识电磁波及其应用",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第4节-初识光量子与量子世界",
+      "sectionTitle": "初识光量子与量子世界",
+      "sectionPath": "textbooks/鲁科版/必修三/第5章-初识电磁场与电磁波/第4节-初识光量子与量子世界",
+      "chunkCount": 6
+    }
+  ]
+}

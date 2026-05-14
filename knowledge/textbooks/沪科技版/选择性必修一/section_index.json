@@ -1,0 +1,907 @@
+[
+  {
+    "chapter": "第一章-动量",
+    "section": "动量守恒定律",
+    "sectionPath": "textbooks/沪科技版/选择性必修一/第一章-动量/第三节-动量守恒定律",
+    "chunkCount": 1,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修一/第一章-动量/第三节-动量守恒定律/_chunks/chunk-001.md",
+        "chars": 388
+      }
+    ],
+    "knowledgePoints": [
+      "-动量守恒定律",
+      "机械能守恒定律",
+      "动量守恒定律",
+      "冲量"
+    ],
+    "conceptAliases": [
+      "动量守恒定律",
+      "机械能守恒定律",
+      "冲量",
+      "发现复杂自然现象"
+    ]
+  },
+  {
+    "chapter": "第一章-动量",
+    "section": "相互作用中的守恒量 动量",
+    "sectionPath": "textbooks/沪科技版/选择性必修一/第一章-动量/第一节-相互作用中的守恒量-动量",
+    "chunkCount": 3,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修一/第一章-动量/第一节-相互作用中的守恒量-动量/_chunks/chunk-001.md",
+        "chars": 736
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修一/第一章-动量/第一节-相互作用中的守恒量-动量/_chunks/chunk-002.md",
+        "chars": 1048
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修一/第一章-动量/第一节-相互作用中的守恒量-动量/_chunks/chunk-003.md",
+        "chars": 1120
+      }
+    ],
+    "knowledgePoints": [
+      "-相互作用中的守恒量-动量",
+      "圆周运动"
+    ],
+    "conceptAliases": [
+      "相互作用中的守恒量-动量",
+      "圆周运动"
+    ]
+  },
+  {
+    "chapter": "第一章-动量",
+    "section": "物体动量变化的原因 动量定理",
+    "sectionPath": "textbooks/沪科技版/选择性必修一/第一章-动量/第二节-物体动量变化的原因-动量定理",
+    "chunkCount": 14,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修一/第一章-动量/第二节-物体动量变化的原因-动量定理/_chunks/chunk-001.md",
+        "chars": 756
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修一/第一章-动量/第二节-物体动量变化的原因-动量定理/_chunks/chunk-002.md",
+        "chars": 729
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修一/第一章-动量/第二节-物体动量变化的原因-动量定理/_chunks/chunk-003.md",
+        "chars": 892
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/选择性必修一/第一章-动量/第二节-物体动量变化的原因-动量定理/_chunks/chunk-004.md",
+        "chars": 848
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/选择性必修一/第一章-动量/第二节-物体动量变化的原因-动量定理/_chunks/chunk-005.md",
+        "chars": 1036
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科技版/选择性必修一/第一章-动量/第二节-物体动量变化的原因-动量定理/_chunks/chunk-006.md",
+        "chars": 953
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科技版/选择性必修一/第一章-动量/第二节-物体动量变化的原因-动量定理/_chunks/chunk-007.md",
+        "chars": 672
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科技版/选择性必修一/第一章-动量/第二节-物体动量变化的原因-动量定理/_chunks/chunk-008.md",
+        "chars": 604
+      },
+      {
+        "name": "chunk-009.md",
+        "path": "textbooks/沪科技版/选择性必修一/第一章-动量/第二节-物体动量变化的原因-动量定理/_chunks/chunk-009.md",
+        "chars": 748
+      },
+      {
+        "name": "chunk-010.md",
+        "path": "textbooks/沪科技版/选择性必修一/第一章-动量/第二节-物体动量变化的原因-动量定理/_chunks/chunk-010.md",
+        "chars": 603
+      },
+      {
+        "name": "chunk-011.md",
+        "path": "textbooks/沪科技版/选择性必修一/第一章-动量/第二节-物体动量变化的原因-动量定理/_chunks/chunk-011.md",
+        "chars": 694
+      },
+      {
+        "name": "chunk-012.md",
+        "path": "textbooks/沪科技版/选择性必修一/第一章-动量/第二节-物体动量变化的原因-动量定理/_chunks/chunk-012.md",
+        "chars": 1024
+      },
+      {
+        "name": "chunk-013.md",
+        "path": "textbooks/沪科技版/选择性必修一/第一章-动量/第二节-物体动量变化的原因-动量定理/_chunks/chunk-013.md",
+        "chars": 1089
+      },
+      {
+        "name": "chunk-014.md",
+        "path": "textbooks/沪科技版/选择性必修一/第一章-动量/第二节-物体动量变化的原因-动量定理/_chunks/chunk-014.md",
+        "chars": 681
+      }
+    ],
+    "knowledgePoints": [
+      "-物体动量变化的原因-动量定理",
+      "圆周运动",
+      "机械能守恒定律",
+      "动能定理",
+      "冲量"
+    ],
+    "conceptAliases": [
+      "物体动量变化的原因-动量定理",
+      "圆周运动",
+      "机械能守恒定律",
+      "动能定理",
+      "冲量"
+    ]
+  },
+  {
+    "chapter": "第三章-机械波",
+    "section": "多普勒效应",
+    "sectionPath": "textbooks/沪科技版/选择性必修一/第三章-机械波/第五节-多普勒效应",
+    "chunkCount": 1,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第五节-多普勒效应/_chunks/chunk-001.md",
+        "chars": 420
+      }
+    ],
+    "knowledgePoints": [
+      "-多普勒效应"
+    ],
+    "conceptAliases": [
+      "多普勒效应"
+    ]
+  },
+  {
+    "chapter": "第三章-机械波",
+    "section": "机械波的形成和传播",
+    "sectionPath": "textbooks/沪科技版/选择性必修一/第三章-机械波/第一节-机械波的形成和传播",
+    "chunkCount": 3,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第一节-机械波的形成和传播/_chunks/chunk-001.md",
+        "chars": 1149
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第一节-机械波的形成和传播/_chunks/chunk-002.md",
+        "chars": 763
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第一节-机械波的形成和传播/_chunks/chunk-003.md",
+        "chars": 524
+      }
+    ],
+    "knowledgePoints": [
+      "-机械波的形成和传播",
+      "简谐运动"
+    ],
+    "conceptAliases": [
+      "机械波的形成和传播",
+      "简谐运动",
+      "纵波"
+    ]
+  },
+  {
+    "chapter": "第三章-机械波",
+    "section": "机械波的描述",
+    "sectionPath": "textbooks/沪科技版/选择性必修一/第三章-机械波/第二节-机械波的描述",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第二节-机械波的描述/_chunks/chunk-001.md",
+        "chars": 675
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第二节-机械波的描述/_chunks/chunk-002.md",
+        "chars": 768
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第二节-机械波的描述/_chunks/chunk-003.md",
+        "chars": 1115
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第二节-机械波的描述/_chunks/chunk-004.md",
+        "chars": 138
+      }
+    ],
+    "knowledgePoints": [
+      "-机械波的描述"
+    ],
+    "conceptAliases": [
+      "机械波的描述",
+      "该波的振"
+    ]
+  },
+  {
+    "chapter": "第三章-机械波",
+    "section": "机械波的反射和折射",
+    "sectionPath": "textbooks/沪科技版/选择性必修一/第三章-机械波/第三节-机械波的反射和折射",
+    "chunkCount": 2,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第三节-机械波的反射和折射/_chunks/chunk-001.md",
+        "chars": 1035
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第三节-机械波的反射和折射/_chunks/chunk-002.md",
+        "chars": 638
+      }
+    ],
+    "knowledgePoints": [
+      "-机械波的反射和折射"
+    ],
+    "conceptAliases": [
+      "机械波的反射和折射",
+      "波的折射"
+    ]
+  },
+  {
+    "chapter": "第三章-机械波",
+    "section": "机械波的干涉和衍射",
+    "sectionPath": "textbooks/沪科技版/选择性必修一/第三章-机械波/第四节-机械波的干涉和衍射",
+    "chunkCount": 9,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第四节-机械波的干涉和衍射/_chunks/chunk-001.md",
+        "chars": 1067
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第四节-机械波的干涉和衍射/_chunks/chunk-002.md",
+        "chars": 925
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第四节-机械波的干涉和衍射/_chunks/chunk-003.md",
+        "chars": 967
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第四节-机械波的干涉和衍射/_chunks/chunk-004.md",
+        "chars": 733
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第四节-机械波的干涉和衍射/_chunks/chunk-005.md",
+        "chars": 807
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第四节-机械波的干涉和衍射/_chunks/chunk-006.md",
+        "chars": 959
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第四节-机械波的干涉和衍射/_chunks/chunk-007.md",
+        "chars": 629
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第四节-机械波的干涉和衍射/_chunks/chunk-008.md",
+        "chars": 845
+      },
+      {
+        "name": "chunk-009.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第四节-机械波的干涉和衍射/_chunks/chunk-009.md",
+        "chars": 596
+      }
+    ],
+    "knowledgePoints": [
+      "-机械波的干涉和衍射"
+    ],
+    "conceptAliases": [
+      "机械波的干涉和衍射",
+      "振动加强的区域",
+      "一个圆",
+      "单位时间内经过观察者的波"
+    ]
+  },
+  {
+    "chapter": "第三章-机械波",
+    "section": "光的折射",
+    "sectionPath": "textbooks/沪科技版/选择性必修一/第三章-机械波/第一节-光的折射",
+    "chunkCount": 8,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第一节-光的折射/_chunks/chunk-001.md",
+        "chars": 890
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第一节-光的折射/_chunks/chunk-002.md",
+        "chars": 725
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第一节-光的折射/_chunks/chunk-003.md",
+        "chars": 815
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第一节-光的折射/_chunks/chunk-004.md",
+        "chars": 591
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第一节-光的折射/_chunks/chunk-005.md",
+        "chars": 851
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第一节-光的折射/_chunks/chunk-006.md",
+        "chars": 1150
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第一节-光的折射/_chunks/chunk-007.md",
+        "chars": 1110
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第一节-光的折射/_chunks/chunk-008.md",
+        "chars": 670
+      }
+    ],
+    "knowledgePoints": [
+      "-光的折射",
+      "波粒二象性"
+    ],
+    "conceptAliases": [
+      "光的折射",
+      "波粒二象性",
+      "光的折射现象"
+    ]
+  },
+  {
+    "chapter": "第三章-机械波",
+    "section": "光的干涉",
+    "sectionPath": "textbooks/沪科技版/选择性必修一/第三章-机械波/第三节-光的干涉",
+    "chunkCount": 11,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第三节-光的干涉/_chunks/chunk-001.md",
+        "chars": 752
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第三节-光的干涉/_chunks/chunk-002.md",
+        "chars": 609
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第三节-光的干涉/_chunks/chunk-003.md",
+        "chars": 709
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第三节-光的干涉/_chunks/chunk-004.md",
+        "chars": 1195
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第三节-光的干涉/_chunks/chunk-005.md",
+        "chars": 753
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第三节-光的干涉/_chunks/chunk-006.md",
+        "chars": 672
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第三节-光的干涉/_chunks/chunk-007.md",
+        "chars": 643
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第三节-光的干涉/_chunks/chunk-008.md",
+        "chars": 979
+      },
+      {
+        "name": "chunk-009.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第三节-光的干涉/_chunks/chunk-009.md",
+        "chars": 692
+      },
+      {
+        "name": "chunk-010.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第三节-光的干涉/_chunks/chunk-010.md",
+        "chars": 532
+      },
+      {
+        "name": "chunk-011.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第三节-光的干涉/_chunks/chunk-011.md",
+        "chars": 730
+      }
+    ],
+    "knowledgePoints": [
+      "-光的干涉"
+    ],
+    "conceptAliases": [
+      "光的干涉"
+    ]
+  },
+  {
+    "chapter": "第三章-机械波",
+    "section": "全反射",
+    "sectionPath": "textbooks/沪科技版/选择性必修一/第三章-机械波/第二节-全反射",
+    "chunkCount": 1,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第二节-全反射/_chunks/chunk-001.md",
+        "chars": 925
+      }
+    ],
+    "knowledgePoints": [
+      "-全反射"
+    ],
+    "conceptAliases": [
+      "全反射"
+    ]
+  },
+  {
+    "chapter": "第三章-机械波",
+    "section": "激光",
+    "sectionPath": "textbooks/沪科技版/选择性必修一/第三章-机械波/第五节-激光",
+    "chunkCount": 1,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第五节-激光/_chunks/chunk-001.md",
+        "chars": 621
+      }
+    ],
+    "knowledgePoints": [
+      "-激光"
+    ],
+    "conceptAliases": [
+      "激光"
+    ]
+  },
+  {
+    "chapter": "第三章-机械波",
+    "section": "光的衍射和偏振",
+    "sectionPath": "textbooks/沪科技版/选择性必修一/第三章-机械波/第四节-光的衍射和偏振",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第四节-光的衍射和偏振/_chunks/chunk-001.md",
+        "chars": 852
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第四节-光的衍射和偏振/_chunks/chunk-002.md",
+        "chars": 852
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第四节-光的衍射和偏振/_chunks/chunk-003.md",
+        "chars": 1061
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/选择性必修一/第三章-机械波/第四节-光的衍射和偏振/_chunks/chunk-004.md",
+        "chars": 972
+      }
+    ],
+    "knowledgePoints": [
+      "-光的衍射和偏振",
+      "简谐运动",
+      "回复力",
+      "动量守恒定律",
+      "冲量"
+    ],
+    "conceptAliases": [
+      "光的衍射和偏振",
+      "简谐运动",
+      "回复力",
+      "动量守恒定律",
+      "冲量"
+    ]
+  },
+  {
+    "chapter": "第二章-机械振动",
+    "section": "单摆",
+    "sectionPath": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第三节-单摆",
+    "chunkCount": 1,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第三节-单摆/_chunks/chunk-001.md",
+        "chars": 359
+      }
+    ],
+    "knowledgePoints": [
+      "-单摆",
+      "机械能守恒定律",
+      "简谐运动"
+    ],
+    "conceptAliases": [
+      "单摆",
+      "机械能守恒定律",
+      "简谐运动"
+    ]
+  },
+  {
+    "chapter": "第二章-机械振动",
+    "section": "机械振动 简谐运动",
+    "sectionPath": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第一节-机械振动-简谐运动",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第一节-机械振动-简谐运动/_chunks/chunk-001.md",
+        "chars": 881
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第一节-机械振动-简谐运动/_chunks/chunk-002.md",
+        "chars": 597
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第一节-机械振动-简谐运动/_chunks/chunk-003.md",
+        "chars": 1118
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第一节-机械振动-简谐运动/_chunks/chunk-004.md",
+        "chars": 875
+      }
+    ],
+    "knowledgePoints": [
+      "-机械振动-简谐运动",
+      "圆周运动",
+      "简谐运动"
+    ],
+    "conceptAliases": [
+      "机械振动-简谐运动",
+      "圆周运动",
+      "简谐运动"
+    ]
+  },
+  {
+    "chapter": "第二章-机械振动",
+    "section": "简谐运动的回复力和能量",
+    "sectionPath": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第二节-简谐运动的回复力和能量",
+    "chunkCount": 8,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第二节-简谐运动的回复力和能量/_chunks/chunk-001.md",
+        "chars": 710
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第二节-简谐运动的回复力和能量/_chunks/chunk-002.md",
+        "chars": 1131
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第二节-简谐运动的回复力和能量/_chunks/chunk-003.md",
+        "chars": 1084
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第二节-简谐运动的回复力和能量/_chunks/chunk-004.md",
+        "chars": 542
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第二节-简谐运动的回复力和能量/_chunks/chunk-005.md",
+        "chars": 754
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第二节-简谐运动的回复力和能量/_chunks/chunk-006.md",
+        "chars": 765
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第二节-简谐运动的回复力和能量/_chunks/chunk-007.md",
+        "chars": 1030
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第二节-简谐运动的回复力和能量/_chunks/chunk-008.md",
+        "chars": 397
+      }
+    ],
+    "knowledgePoints": [
+      "-简谐运动的回复力和能量",
+      "向心力",
+      "圆周运动",
+      "简谐运动",
+      "回复力"
+    ],
+    "conceptAliases": [
+      "简谐运动的回复力和能量",
+      "向心力",
+      "圆周运动",
+      "简谐运动",
+      "回复力",
+      "压缩形变最大的位"
+    ]
+  },
+  {
+    "chapter": "第二章-机械振动",
+    "section": "受迫振动 共振",
+    "sectionPath": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振",
+    "chunkCount": 47,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-001.md",
+        "chars": 721
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-002.md",
+        "chars": 969
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-003.md",
+        "chars": 726
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-004.md",
+        "chars": 1131
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-005.md",
+        "chars": 879
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-006.md",
+        "chars": 972
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-007.md",
+        "chars": 597
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-008.md",
+        "chars": 763
+      },
+      {
+        "name": "chunk-009.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-009.md",
+        "chars": 524
+      },
+      {
+        "name": "chunk-010.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-010.md",
+        "chars": 675
+      },
+      {
+        "name": "chunk-011.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-011.md",
+        "chars": 768
+      },
+      {
+        "name": "chunk-012.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-012.md",
+        "chars": 1115
+      },
+      {
+        "name": "chunk-013.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-013.md",
+        "chars": 1175
+      },
+      {
+        "name": "chunk-014.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-014.md",
+        "chars": 987
+      },
+      {
+        "name": "chunk-015.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-015.md",
+        "chars": 718
+      },
+      {
+        "name": "chunk-016.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-016.md",
+        "chars": 925
+      },
+      {
+        "name": "chunk-017.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-017.md",
+        "chars": 967
+      },
+      {
+        "name": "chunk-018.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-018.md",
+        "chars": 733
+      },
+      {
+        "name": "chunk-019.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-019.md",
+        "chars": 807
+      },
+      {
+        "name": "chunk-020.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-020.md",
+        "chars": 959
+      },
+      {
+        "name": "chunk-021.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-021.md",
+        "chars": 629
+      },
+      {
+        "name": "chunk-022.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-022.md",
+        "chars": 845
+      },
+      {
+        "name": "chunk-023.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-023.md",
+        "chars": 1030
+      },
+      {
+        "name": "chunk-024.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-024.md",
+        "chars": 1183
+      },
+      {
+        "name": "chunk-025.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-025.md",
+        "chars": 815
+      },
+      {
+        "name": "chunk-026.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-026.md",
+        "chars": 591
+      },
+      {
+        "name": "chunk-027.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-027.md",
+        "chars": 851
+      },
+      {
+        "name": "chunk-028.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-028.md",
+        "chars": 1150
+      },
+      {
+        "name": "chunk-029.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-029.md",
+        "chars": 1110
+      },
+      {
+        "name": "chunk-030.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-030.md",
+        "chars": 670
+      },
+      {
+        "name": "chunk-031.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-031.md",
+        "chars": 752
+      },
+      {
+        "name": "chunk-032.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-032.md",
+        "chars": 609
+      },
+      {
+        "name": "chunk-033.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-033.md",
+        "chars": 709
+      },
+      {
+        "name": "chunk-034.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-034.md",
+        "chars": 1195
+      },
+      {
+        "name": "chunk-035.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-035.md",
+        "chars": 753
+      },
+      {
+        "name": "chunk-036.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-036.md",
+        "chars": 672
+      },
+      {
+        "name": "chunk-037.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-037.md",
+        "chars": 643
+      },
+      {
+        "name": "chunk-038.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-038.md",
+        "chars": 979
+      },
+      {
+        "name": "chunk-039.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-039.md",
+        "chars": 692
+      },
+      {
+        "name": "chunk-040.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-040.md",
+        "chars": 532
+      },
+      {
+        "name": "chunk-041.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-041.md",
+        "chars": 730
+      },
+      {
+        "name": "chunk-042.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-042.md",
+        "chars": 925
+      },
+      {
+        "name": "chunk-043.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-043.md",
+        "chars": 914
+      },
+      {
+        "name": "chunk-044.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-044.md",
+        "chars": 559
+      },
+      {
+        "name": "chunk-045.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-045.md",
+        "chars": 852
+      },
+      {
+        "name": "chunk-046.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-046.md",
+        "chars": 1061
+      },
+      {
+        "name": "chunk-047.md",
+        "path": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/_chunks/chunk-047.md",
+        "chars": 972
+      }
+    ],
+    "knowledgePoints": [
+      "-受迫振动-共振",
+      "简谐运动",
+      "回复力"
+    ],
+    "conceptAliases": [
+      "受迫振动-共振",
+      "简谐运动",
+      "回复力",
+      "一个生活中利用电磁波共振"
+    ]
+  }
+]

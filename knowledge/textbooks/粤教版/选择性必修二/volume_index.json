@@ -1,0 +1,34 @@
+{
+  "version": "粤教版",
+  "volume": "选择性必修二",
+  "chapterDirs": [
+    "textbooks/粤教版/选择性必修二/第一章-磁场",
+    "textbooks/粤教版/选择性必修二/第二章-电磁感应",
+    "textbooks/粤教版/选择性必修二/第三章-交变电流",
+    "textbooks/粤教版/选择性必修二/第四章-电磁振荡与电磁波",
+    "textbooks/粤教版/选择性必修二/第五章-传感器"
+  ],
+  "sectionFiles": [
+    "textbooks/粤教版/选择性必修二/第一章-磁场/第一节-安培力/section.md",
+    "textbooks/粤教版/选择性必修二/第一章-磁场/第二节-安培力的应用/section.md",
+    "textbooks/粤教版/选择性必修二/第一章-磁场/第三节-洛伦兹力/section.md",
+    "textbooks/粤教版/选择性必修二/第一章-磁场/第四节-洛伦兹力与现代技术/section.md",
+    "textbooks/粤教版/选择性必修二/第二章-电磁感应/第一节-感应电流的方向/section.md",
+    "textbooks/粤教版/选择性必修二/第二章-电磁感应/第二节-法拉第电磁感应定律/section.md",
+    "textbooks/粤教版/选择性必修二/第二章-电磁感应/第三节-电磁感应规律的应用/section.md",
+    "textbooks/粤教版/选择性必修二/第二章-电磁感应/第四节-互感和自感/section.md",
+    "textbooks/粤教版/选择性必修二/第二章-电磁感应/第五节-涡流现象及其应用/section.md",
+    "textbooks/粤教版/选择性必修二/第三章-交变电流/第一节-认识交变电流/section.md",
+    "textbooks/粤教版/选择性必修二/第三章-交变电流/第二节-描述交变电流的物理量/section.md",
+    "textbooks/粤教版/选择性必修二/第三章-交变电流/第三节-变压器/section.md",
+    "textbooks/粤教版/选择性必修二/第三章-交变电流/第四节-远距离输电/section.md",
+    "textbooks/粤教版/选择性必修二/第四章-电磁振荡与电磁波/第一节-电磁振荡/section.md",
+    "textbooks/粤教版/选择性必修二/第四章-电磁振荡与电磁波/第二节-麦克斯韦电磁场理论/section.md",
+    "textbooks/粤教版/选择性必修二/第四章-电磁振荡与电磁波/第三节-电磁波的发射、传播和接收/section.md",
+    "textbooks/粤教版/选择性必修二/第四章-电磁振荡与电磁波/第四节-电磁波谱/section.md",
+    "textbooks/粤教版/选择性必修二/第五章-传感器/第一节-传感器及其工作原理/section.md",
+    "textbooks/粤教版/选择性必修二/第五章-传感器/第二节-传感器的应用/section.md",
+    "textbooks/粤教版/选择性必修二/第五章-传感器/第三节-用传感器制作自动控制装置/section.md",
+    "textbooks/粤教版/选择性必修二/第五章-传感器/第四节-利用智能手机中的磁传感器/section.md"
+  ]
+}

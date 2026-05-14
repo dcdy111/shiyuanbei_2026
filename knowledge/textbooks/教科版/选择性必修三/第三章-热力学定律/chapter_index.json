@@ -1,0 +1,26 @@
+{
+  "chapter": "第三章-热力学定律",
+  "sections": [
+    {
+      "order": 1,
+      "sectionDir": "1-热力学第一定律",
+      "sectionTitle": "热力学第一定律",
+      "sectionPath": "教科版/选择性必修三/第三章-热力学定律/1-热力学第一定律",
+      "chunkCount": 2
+    },
+    {
+      "order": 2,
+      "sectionDir": "2-能量守恒定律",
+      "sectionTitle": "能量守恒定律",
+      "sectionPath": "教科版/选择性必修三/第三章-热力学定律/2-能量守恒定律",
+      "chunkCount": 5
+    },
+    {
+      "order": 3,
+      "sectionDir": "3-热力学第二定律",
+      "sectionTitle": "热力学第二定律",
+      "sectionPath": "教科版/选择性必修三/第三章-热力学定律/3-热力学第二定律",
+      "chunkCount": 6
+    }
+  ]
+}

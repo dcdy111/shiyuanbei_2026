@@ -1,0 +1,29 @@
+{
+  "chapter": "第五章-抛体运动",
+  "sections": [
+    {
+      "sectionDir": "1-曲线运动",
+      "sectionTitle": "曲线运动",
+      "sectionPath": "textbooks/人教版/必修二/第五章-抛体运动/1-曲线运动",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "2-运动的合成与分解",
+      "sectionTitle": "运动的合成与分解",
+      "sectionPath": "textbooks/人教版/必修二/第五章-抛体运动/2-运动的合成与分解",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "3-实验：探究平抛运动的特点",
+      "sectionTitle": "实验：探究平抛运动的特点",
+      "sectionPath": "textbooks/人教版/必修二/第五章-抛体运动/3-实验：探究平抛运动的特点",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "4-抛体运动的规律",
+      "sectionTitle": "抛体运动的规律",
+      "sectionPath": "textbooks/人教版/必修二/第五章-抛体运动/4-抛体运动的规律",
+      "chunkCount": 77
+    }
+  ]
+}

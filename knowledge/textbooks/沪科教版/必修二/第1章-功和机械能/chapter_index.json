@@ -1,0 +1,35 @@
+{
+  "chapter": "第1章-功和机械能",
+  "sections": [
+    {
+      "sectionDir": "1-1-动能变化跟做功的关系",
+      "sectionTitle": "动能变化跟做功的关系",
+      "sectionPath": "textbooks/沪科教版/必修二/第1章-功和机械能/1-1-动能变化跟做功的关系",
+      "chunkCount": 18
+    },
+    {
+      "sectionDir": "1-5-机械能守恒定律",
+      "sectionTitle": "机械能守恒定律",
+      "sectionPath": "textbooks/沪科教版/必修二/第1章-功和机械能/1-5-机械能守恒定律",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "1-2-功与功率",
+      "sectionTitle": "功与功率",
+      "sectionPath": "textbooks/沪科教版/必修二/第1章-功和机械能/1-2-功与功率",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "1-3-动能定理的应用",
+      "sectionTitle": "动能定理的应用",
+      "sectionPath": "textbooks/沪科教版/必修二/第1章-功和机械能/1-3-动能定理的应用",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "1-4-势能的变化与机械功",
+      "sectionTitle": "势能的变化与机械功",
+      "sectionPath": "textbooks/沪科教版/必修二/第1章-功和机械能/1-4-势能的变化与机械功",
+      "chunkCount": 2
+    }
+  ]
+}

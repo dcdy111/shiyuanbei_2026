@@ -1,0 +1,29 @@
+{
+  "chapter": "第三章-交变电流",
+  "sections": [
+    {
+      "sectionDir": "第一节-认识交变电流",
+      "sectionTitle": "认识交变电流",
+      "sectionPath": "textbooks/粤教版/选择性必修二/第三章-交变电流/第一节-认识交变电流",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第二节-描述交变电流的物理量",
+      "sectionTitle": "描述交变电流的物理量",
+      "sectionPath": "textbooks/粤教版/选择性必修二/第三章-交变电流/第二节-描述交变电流的物理量",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第三节-变压器",
+      "sectionTitle": "变压器",
+      "sectionPath": "textbooks/粤教版/选择性必修二/第三章-交变电流/第三节-变压器",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第四节-远距离输电",
+      "sectionTitle": "远距离输电",
+      "sectionPath": "textbooks/粤教版/选择性必修二/第三章-交变电流/第四节-远距离输电",
+      "chunkCount": 14
+    }
+  ]
+}

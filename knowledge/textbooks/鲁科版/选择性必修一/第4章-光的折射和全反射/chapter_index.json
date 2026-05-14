@@ -1,0 +1,29 @@
+{
+  "chapter": "第4章-光的折射和全反射",
+  "sections": [
+    {
+      "sectionDir": "第1节-光的折射",
+      "sectionTitle": "光的折射",
+      "sectionPath": "textbooks/鲁科版/选择性必修一/第4章-光的折射和全反射/第1节-光的折射",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "第2节-科学测量：玻璃的折射率",
+      "sectionTitle": "科学测量：玻璃的折射率",
+      "sectionPath": "textbooks/鲁科版/选择性必修一/第4章-光的折射和全反射/第2节-科学测量：玻璃的折射率",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "第3节-光的全反射",
+      "sectionTitle": "光的全反射",
+      "sectionPath": "textbooks/鲁科版/选择性必修一/第4章-光的折射和全反射/第3节-光的全反射",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第4节-光导纤维及其应用",
+      "sectionTitle": "光导纤维及其应用",
+      "sectionPath": "textbooks/鲁科版/选择性必修一/第4章-光的折射和全反射/第4节-光导纤维及其应用",
+      "chunkCount": 5
+    }
+  ]
+}

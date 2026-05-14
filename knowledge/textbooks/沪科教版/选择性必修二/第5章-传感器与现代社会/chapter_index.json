@@ -1,0 +1,29 @@
+{
+  "chapter": "第5章-传感器与现代社会",
+  "sections": [
+    {
+      "sectionDir": "5-1-传感器的原理",
+      "sectionTitle": "传感器的原理",
+      "sectionPath": "textbooks/沪科教版/选择性必修二/第5章-传感器与现代社会/5-1-传感器的原理",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "5-2-热敏电阻的温度特性",
+      "sectionTitle": "热敏电阻的温度特性",
+      "sectionPath": "textbooks/沪科教版/选择性必修二/第5章-传感器与现代社会/5-2-热敏电阻的温度特性",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "5-3-用传感器制作自动控制装置",
+      "sectionTitle": "用传感器制作自动控制装置",
+      "sectionPath": "textbooks/沪科教版/选择性必修二/第5章-传感器与现代社会/5-3-用传感器制作自动控制装置",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "5-4-信息时代离不开传感器",
+      "sectionTitle": "信息时代离不开传感器",
+      "sectionPath": "textbooks/沪科教版/选择性必修二/第5章-传感器与现代社会/5-4-信息时代离不开传感器",
+      "chunkCount": 7
+    }
+  ]
+}

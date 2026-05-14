@@ -1,0 +1,234 @@
+.result-page {
+  min-height: 100vh;
+  background: #0a1628;
+  position: relative;
+  overflow: hidden;
+}
+
+.result-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 50% 30%, rgba(49, 130, 206, 0.15) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 70%, rgba(251, 191, 36, 0.08) 0%, transparent 50%);
+}
+
+.result-container {
+  position: relative;
+  z-index: 1;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 60px 24px;
+  text-align: center;
+}
+
+.result-header {
+  margin-bottom: 48px;
+}
+
+.result-medal {
+  font-size: 64px;
+  margin-bottom: 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.result-title {
+  font-size: 44px;
+  font-weight: 800;
+  background: linear-gradient(135deg, #fbbf24, #f59e0b, #fbbf24);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0 0 12px;
+  letter-spacing: 8px;
+}
+
+.result-subtitle {
+  font-size: 15px;
+  color: rgba(255,255,255,0.55);
+  margin: 0 0 14px;
+  letter-spacing: 2px;
+}
+
+.result-epilogue {
+  margin: 0 auto 14px;
+  max-width: 680px;
+  font-size: 15px;
+  line-height: 1.85;
+  color: rgba(241, 245, 249, 0.82);
+}
+
+.result-rule {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: rgba(255,255,255,0.48);
+}
+
+.result-body {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 48px;
+  flex-wrap: wrap;
+}
+
+.result-chart-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.result-chart-wrap {
+  position: relative;
+}
+
+.result-chart-label {
+  font-size: 12px;
+  color: rgba(255,255,255,0.35);
+  letter-spacing: 3px;
+}
+
+.result-details {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 200px;
+}
+
+.result-detail-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+}
+
+.result-detail-label {
+  font-size: 12px;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.result-detail-value {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 4px;
+  margin-bottom: 6px;
+}
+
+.result-correct {
+  font-size: 36px;
+  font-weight: 800;
+  color: #4ade80;
+}
+
+.result-divider {
+  font-size: 28px;
+  color: rgba(255,255,255,0.3);
+}
+
+.result-total {
+  font-size: 28px;
+  font-weight: 700;
+  color: rgba(255,255,255,0.5);
+}
+
+.result-detail-sub {
+  font-size: 11px;
+  color: rgba(255,255,255,0.3);
+}
+
+.result-spirits {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.result-spirit-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.spirit-name {
+  font-size: 12px;
+  color: rgba(255,255,255,0.6);
+  min-width: 32px;
+  text-align: left;
+}
+
+.spirit-bar-bg {
+  flex: 1;
+  height: 6px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.spirit-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #fbbf24, #f59e0b);
+  border-radius: 3px;
+  transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.spirit-val {
+  font-size: 12px;
+  font-weight: 700;
+  color: #fbbf24;
+  min-width: 20px;
+  text-align: right;
+}
+
+.result-actions {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.result-btn-primary {
+  padding: 12px 36px;
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  border: none;
+  border-radius: 30px;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  letter-spacing: 1px;
+}
+
+.result-btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 24px rgba(245, 158, 11, 0.4);
+}
+
+.result-btn-secondary {
+  padding: 12px 36px;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 30px;
+  color: rgba(255,255,255,0.6);
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.result-btn-secondary:hover {
+  border-color: rgba(255,255,255,0.4);
+  color: white;
+}

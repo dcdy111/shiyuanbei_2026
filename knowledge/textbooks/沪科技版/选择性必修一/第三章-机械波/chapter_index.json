@@ -1,0 +1,65 @@
+{
+  "chapter": "第三章-机械波",
+  "sections": [
+    {
+      "sectionDir": "第五节-多普勒效应",
+      "sectionTitle": "多普勒效应",
+      "sectionPath": "textbooks/沪科技版/选择性必修一/第三章-机械波/第五节-多普勒效应",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "第一节-机械波的形成和传播",
+      "sectionTitle": "机械波的形成和传播",
+      "sectionPath": "textbooks/沪科技版/选择性必修一/第三章-机械波/第一节-机械波的形成和传播",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "第二节-机械波的描述",
+      "sectionTitle": "机械波的描述",
+      "sectionPath": "textbooks/沪科技版/选择性必修一/第三章-机械波/第二节-机械波的描述",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第三节-机械波的反射和折射",
+      "sectionTitle": "机械波的反射和折射",
+      "sectionPath": "textbooks/沪科技版/选择性必修一/第三章-机械波/第三节-机械波的反射和折射",
+      "chunkCount": 2
+    },
+    {
+      "sectionDir": "第四节-机械波的干涉和衍射",
+      "sectionTitle": "机械波的干涉和衍射",
+      "sectionPath": "textbooks/沪科技版/选择性必修一/第三章-机械波/第四节-机械波的干涉和衍射",
+      "chunkCount": 9
+    },
+    {
+      "sectionDir": "第一节-光的折射",
+      "sectionTitle": "光的折射",
+      "sectionPath": "textbooks/沪科技版/选择性必修一/第三章-机械波/第一节-光的折射",
+      "chunkCount": 8
+    },
+    {
+      "sectionDir": "第三节-光的干涉",
+      "sectionTitle": "光的干涉",
+      "sectionPath": "textbooks/沪科技版/选择性必修一/第三章-机械波/第三节-光的干涉",
+      "chunkCount": 11
+    },
+    {
+      "sectionDir": "第二节-全反射",
+      "sectionTitle": "全反射",
+      "sectionPath": "textbooks/沪科技版/选择性必修一/第三章-机械波/第二节-全反射",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "第五节-激光",
+      "sectionTitle": "激光",
+      "sectionPath": "textbooks/沪科技版/选择性必修一/第三章-机械波/第五节-激光",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "第四节-光的衍射和偏振",
+      "sectionTitle": "光的衍射和偏振",
+      "sectionPath": "textbooks/沪科技版/选择性必修一/第三章-机械波/第四节-光的衍射和偏振",
+      "chunkCount": 4
+    }
+  ]
+}

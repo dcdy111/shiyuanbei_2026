@@ -1,0 +1,47 @@
+.student-layout {
+  display: flex;
+  min-height: 100vh;
+  background: var(--student-bg);
+}
+
+.student-main {
+  flex: 1;
+  margin-left: var(--nav-width);
+  min-height: 100vh;
+  padding: 34px 34px 48px;
+  position: relative;
+}
+
+.student-main::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.026) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.026) 1px, transparent 1px);
+  background-size: 52px 52px;
+  mask-image: linear-gradient(180deg, rgba(0,0,0,0.46), transparent 78%);
+  pointer-events: none;
+}
+
+.student-main > * {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 1080px) {
+  .student-main {
+    padding: 24px 20px 40px;
+  }
+}
+
+@media (max-width: 960px) {
+  .student-layout {
+    flex-direction: column;
+  }
+
+  .student-main {
+    margin-left: 0;
+    padding-top: 18px;
+  }
+}

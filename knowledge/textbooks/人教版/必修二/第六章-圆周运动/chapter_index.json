@@ -1,0 +1,29 @@
+{
+  "chapter": "第六章-圆周运动",
+  "sections": [
+    {
+      "sectionDir": "1-圆周运动",
+      "sectionTitle": "圆周运动",
+      "sectionPath": "textbooks/人教版/必修二/第六章-圆周运动/1-圆周运动",
+      "chunkCount": 22
+    },
+    {
+      "sectionDir": "2-向心力",
+      "sectionTitle": "向心力",
+      "sectionPath": "textbooks/人教版/必修二/第六章-圆周运动/2-向心力",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "3-向心加速度",
+      "sectionTitle": "向心加速度",
+      "sectionPath": "textbooks/人教版/必修二/第六章-圆周运动/3-向心加速度",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "4-生活中的圆周运动",
+      "sectionTitle": "生活中的圆周运动",
+      "sectionPath": "textbooks/人教版/必修二/第六章-圆周运动/4-生活中的圆周运动",
+      "chunkCount": 7
+    }
+  ]
+}

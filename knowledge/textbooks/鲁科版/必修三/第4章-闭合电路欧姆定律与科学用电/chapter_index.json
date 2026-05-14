@@ -1,0 +1,29 @@
+{
+  "chapter": "第4章-闭合电路欧姆定律与科学用电",
+  "sections": [
+    {
+      "sectionDir": "第1节-闭合电路欧姆定律",
+      "sectionTitle": "闭合电路欧姆定律",
+      "sectionPath": "textbooks/鲁科版/必修三/第4章-闭合电路欧姆定律与科学用电/第1节-闭合电路欧姆定律",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "第2节-科学测量：电源的电动势和内阻",
+      "sectionTitle": "科学测量：电源的电动势和内阻",
+      "sectionPath": "textbooks/鲁科版/必修三/第4章-闭合电路欧姆定律与科学用电/第2节-科学测量：电源的电动势和内阻",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第3节-科学测量：用多用电表测量电学量",
+      "sectionTitle": "科学测量：用多用电表测量电学量",
+      "sectionPath": "textbooks/鲁科版/必修三/第4章-闭合电路欧姆定律与科学用电/第3节-科学测量：用多用电表测量电学量",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "第4节-科学用电",
+      "sectionTitle": "科学用电",
+      "sectionPath": "textbooks/鲁科版/必修三/第4章-闭合电路欧姆定律与科学用电/第4节-科学用电",
+      "chunkCount": 14
+    }
+  ]
+}

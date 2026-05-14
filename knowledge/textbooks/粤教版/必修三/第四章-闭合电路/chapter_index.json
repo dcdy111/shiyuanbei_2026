@@ -1,0 +1,35 @@
+{
+  "chapter": "第四章-闭合电路",
+  "sections": [
+    {
+      "sectionDir": "第一节-常见的电路元器件",
+      "sectionTitle": "常见的电路元器件",
+      "sectionPath": "textbooks/粤教版/必修三/第四章-闭合电路/第一节-常见的电路元器件",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第二节-闭合电路的欧姆定律",
+      "sectionTitle": "闭合电路的欧姆定律",
+      "sectionPath": "textbooks/粤教版/必修三/第四章-闭合电路/第二节-闭合电路的欧姆定律",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "第三节-测量电源的电动势和内阻",
+      "sectionTitle": "测量电源的电动势和内阻",
+      "sectionPath": "textbooks/粤教版/必修三/第四章-闭合电路/第三节-测量电源的电动势和内阻",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "第四节-练习使用多用电表",
+      "sectionTitle": "练习使用多用电表",
+      "sectionPath": "textbooks/粤教版/必修三/第四章-闭合电路/第四节-练习使用多用电表",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第五节-家庭电路与安全用电",
+      "sectionTitle": "家庭电路与安全用电",
+      "sectionPath": "textbooks/粤教版/必修三/第四章-闭合电路/第五节-家庭电路与安全用电",
+      "chunkCount": 10
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "chapter": "第1章-功和机械能",
+  "sections": [
+    {
+      "sectionDir": "第1节-机械功",
+      "sectionTitle": "机械功",
+      "sectionPath": "textbooks/鲁科版/必修二/第1章-功和机械能/第1节-机械功",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第2节-功-率",
+      "sectionTitle": "功 率",
+      "sectionPath": "textbooks/鲁科版/必修二/第1章-功和机械能/第2节-功-率",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第3节-动能和动能定理",
+      "sectionTitle": "动能和动能定理",
+      "sectionPath": "textbooks/鲁科版/必修二/第1章-功和机械能/第3节-动能和动能定理",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第4节-势能及其改变",
+      "sectionTitle": "势能及其改变",
+      "sectionPath": "textbooks/鲁科版/必修二/第1章-功和机械能/第4节-势能及其改变",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第5节-科学验证：机械能守恒定律",
+      "sectionTitle": "科学验证：机械能守恒定律",
+      "sectionPath": "textbooks/鲁科版/必修二/第1章-功和机械能/第5节-科学验证：机械能守恒定律",
+      "chunkCount": 10
+    }
+  ]
+}

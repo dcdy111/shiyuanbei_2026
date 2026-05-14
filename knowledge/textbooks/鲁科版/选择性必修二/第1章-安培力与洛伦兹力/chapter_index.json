@@ -1,0 +1,23 @@
+{
+  "chapter": "第1章-安培力与洛伦兹力",
+  "sections": [
+    {
+      "sectionDir": "第1节-安培力及其应用",
+      "sectionTitle": "安培力及其应用",
+      "sectionPath": "textbooks/鲁科版/选择性必修二/第1章-安培力与洛伦兹力/第1节-安培力及其应用",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "第2节-洛伦兹力",
+      "sectionTitle": "洛伦兹力",
+      "sectionPath": "textbooks/鲁科版/选择性必修二/第1章-安培力与洛伦兹力/第2节-洛伦兹力",
+      "chunkCount": 10
+    },
+    {
+      "sectionDir": "第3节-洛伦兹力的应用",
+      "sectionTitle": "洛伦兹力的应用",
+      "sectionPath": "textbooks/鲁科版/选择性必修二/第1章-安培力与洛伦兹力/第3节-洛伦兹力的应用",
+      "chunkCount": 10
+    }
+  ]
+}

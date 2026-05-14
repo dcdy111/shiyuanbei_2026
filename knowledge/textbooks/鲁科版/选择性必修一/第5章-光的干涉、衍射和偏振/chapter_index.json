@@ -1,0 +1,35 @@
+{
+  "chapter": "第5章-光的干涉、衍射和偏振",
+  "sections": [
+    {
+      "sectionDir": "第1节-光的干涉",
+      "sectionTitle": "光的干涉",
+      "sectionPath": "textbooks/鲁科版/选择性必修一/第5章-光的干涉、衍射和偏振/第1节-光的干涉",
+      "chunkCount": 8
+    },
+    {
+      "sectionDir": "第2节-科学测量：用双缝干涉测光的波长",
+      "sectionTitle": "科学测量：用双缝干涉测光的波长",
+      "sectionPath": "textbooks/鲁科版/选择性必修一/第5章-光的干涉、衍射和偏振/第2节-科学测量：用双缝干涉测光的波长",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "第3节-光的衍射",
+      "sectionTitle": "光的衍射",
+      "sectionPath": "textbooks/鲁科版/选择性必修一/第5章-光的干涉、衍射和偏振/第3节-光的衍射",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第4节-光的偏振",
+      "sectionTitle": "光的偏振",
+      "sectionPath": "textbooks/鲁科版/选择性必修一/第5章-光的干涉、衍射和偏振/第4节-光的偏振",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第5节-激光与全息照相",
+      "sectionTitle": "激光与全息照相",
+      "sectionPath": "textbooks/鲁科版/选择性必修一/第5章-光的干涉、衍射和偏振/第5节-激光与全息照相",
+      "chunkCount": 9
+    }
+  ]
+}

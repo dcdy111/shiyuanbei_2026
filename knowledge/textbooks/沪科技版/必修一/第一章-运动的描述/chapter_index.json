@@ -1,0 +1,29 @@
+{
+  "chapter": "第一章-运动的描述",
+  "sections": [
+    {
+      "sectionDir": "第一节-质点-物理模型",
+      "sectionTitle": "质点 物理模型",
+      "sectionPath": "textbooks/沪科技版/必修一/第一章-运动的描述/第一节-质点-物理模型",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "第二节-位置的变化-位移",
+      "sectionTitle": "位置的变化 位移",
+      "sectionPath": "textbooks/沪科技版/必修一/第一章-运动的描述/第二节-位置的变化-位移",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第三节-位置变化的快慢-速度",
+      "sectionTitle": "位置变化的快慢 速度",
+      "sectionPath": "textbooks/沪科技版/必修一/第一章-运动的描述/第三节-位置变化的快慢-速度",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第四节-速度变化的快慢-加速度",
+      "sectionTitle": "速度变化的快慢 加速度",
+      "sectionPath": "textbooks/沪科技版/必修一/第一章-运动的描述/第四节-速度变化的快慢-加速度",
+      "chunkCount": 8
+    }
+  ]
+}

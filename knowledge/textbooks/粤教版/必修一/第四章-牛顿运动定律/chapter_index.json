@@ -1,0 +1,47 @@
+{
+  "chapter": "第四章-牛顿运动定律",
+  "sections": [
+    {
+      "sectionDir": "第一节-牛顿第一定律",
+      "sectionTitle": "牛顿第一定律",
+      "sectionPath": "textbooks/粤教版/必修一/第四章-牛顿运动定律/第一节-牛顿第一定律",
+      "chunkCount": 9
+    },
+    {
+      "sectionDir": "第二节-加速度与力、质量之间的关系",
+      "sectionTitle": "加速度与力、质量之间的关系",
+      "sectionPath": "textbooks/粤教版/必修一/第四章-牛顿运动定律/第二节-加速度与力、质量之间的关系",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第三节-牛顿第二定律",
+      "sectionTitle": "牛顿第二定律",
+      "sectionPath": "textbooks/粤教版/必修一/第四章-牛顿运动定律/第三节-牛顿第二定律",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第四节-牛顿第三定律",
+      "sectionTitle": "牛顿第三定律",
+      "sectionPath": "textbooks/粤教版/必修一/第四章-牛顿运动定律/第四节-牛顿第三定律",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第五节-牛顿运动定律的应用",
+      "sectionTitle": "牛顿运动定律的应用",
+      "sectionPath": "textbooks/粤教版/必修一/第四章-牛顿运动定律/第五节-牛顿运动定律的应用",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第六节-失重和超重",
+      "sectionTitle": "失重和超重",
+      "sectionPath": "textbooks/粤教版/必修一/第四章-牛顿运动定律/第六节-失重和超重",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第七节-力学单位",
+      "sectionTitle": "力学单位",
+      "sectionPath": "textbooks/粤教版/必修一/第四章-牛顿运动定律/第七节-力学单位",
+      "chunkCount": 9
+    }
+  ]
+}

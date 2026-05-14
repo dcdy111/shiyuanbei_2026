@@ -1,0 +1,40 @@
+{
+  "chapter": "第四章-电磁振荡与电磁波",
+  "sections": [
+    {
+      "order": 1,
+      "sectionDir": "1-电磁振荡",
+      "sectionTitle": "电磁振荡",
+      "sectionPath": "教科版/选择性必修二/第四章-电磁振荡与电磁波/1-电磁振荡",
+      "chunkCount": 2
+    },
+    {
+      "order": 2,
+      "sectionDir": "2-电磁波",
+      "sectionTitle": "电磁波",
+      "sectionPath": "教科版/选择性必修二/第四章-电磁振荡与电磁波/2-电磁波",
+      "chunkCount": 3
+    },
+    {
+      "order": 3,
+      "sectionDir": "3-电磁波谱",
+      "sectionTitle": "电磁波谱",
+      "sectionPath": "教科版/选择性必修二/第四章-电磁振荡与电磁波/3-电磁波谱",
+      "chunkCount": 3
+    },
+    {
+      "order": 4,
+      "sectionDir": "4-无线电波的发射、传播与接收",
+      "sectionTitle": "无线电波的发射、传播与接收",
+      "sectionPath": "教科版/选择性必修二/第四章-电磁振荡与电磁波/4-无线电波的发射、传播与接收",
+      "chunkCount": 4
+    },
+    {
+      "order": 5,
+      "sectionDir": "5-无线电波与移动互联网",
+      "sectionTitle": "无线电波与移动互联网",
+      "sectionPath": "教科版/选择性必修二/第四章-电磁振荡与电磁波/5-无线电波与移动互联网",
+      "chunkCount": 4
+    }
+  ]
+}

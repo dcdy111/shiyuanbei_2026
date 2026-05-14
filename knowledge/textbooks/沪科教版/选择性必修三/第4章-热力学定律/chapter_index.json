@@ -1,0 +1,23 @@
+{
+  "chapter": "第4章-热力学定律",
+  "sections": [
+    {
+      "sectionDir": "4-1-热力学第一定律",
+      "sectionTitle": "热力学第一定律",
+      "sectionPath": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-1-热力学第一定律",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "4-2-能量守恒定律",
+      "sectionTitle": "能量守恒定律",
+      "sectionPath": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-2-能量守恒定律",
+      "chunkCount": 8
+    },
+    {
+      "sectionDir": "4-3-热力学第二定律",
+      "sectionTitle": "热力学第二定律",
+      "sectionPath": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-3-热力学第二定律",
+      "chunkCount": 7
+    }
+  ]
+}

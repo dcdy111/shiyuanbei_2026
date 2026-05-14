@@ -1,0 +1,35 @@
+{
+  "chapter": "第十三章-电磁感应与电磁波初步",
+  "sections": [
+    {
+      "sectionDir": "1-磁场-磁感线",
+      "sectionTitle": "磁场 磁感线",
+      "sectionPath": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/1-磁场-磁感线",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "2-磁感应强度-磁通量",
+      "sectionTitle": "磁感应强度 磁通量",
+      "sectionPath": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/2-磁感应强度-磁通量",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "3-电磁感应现象及应用",
+      "sectionTitle": "电磁感应现象及应用",
+      "sectionPath": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/3-电磁感应现象及应用",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "4-电磁波的发现及应用",
+      "sectionTitle": "电磁波的发现及应用",
+      "sectionPath": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/4-电磁波的发现及应用",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "5-能量量子化",
+      "sectionTitle": "能量量子化",
+      "sectionPath": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/5-能量量子化",
+      "chunkCount": 11
+    }
+  ]
+}

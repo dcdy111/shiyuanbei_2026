@@ -1,0 +1,196 @@
+.route-loading-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 14% 18%, rgba(112, 154, 197, 0.2), transparent 24%),
+    radial-gradient(circle at 84% 14%, rgba(216, 163, 66, 0.12), transparent 16%),
+    linear-gradient(180deg, #f9fbfd 0%, #f1f5f8 52%, #edf1f5 100%);
+}
+
+.route-loading-backdrop {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(16, 34, 53, 0.032) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(16, 34, 53, 0.032) 1px, transparent 1px);
+  background-size: 40px 40px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.66), transparent 88%);
+  opacity: 0.64;
+}
+
+.route-loading-panel {
+  position: relative;
+  z-index: 1;
+  width: min(460px, calc(100vw - 32px));
+  padding: 32px 28px 28px;
+  display: grid;
+  justify-items: center;
+  gap: 18px;
+  border-radius: 28px;
+  border: 1px solid rgba(18, 42, 64, 0.08);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(248, 251, 253, 0.84));
+  backdrop-filter: blur(20px);
+  box-shadow:
+    0 24px 60px rgba(16, 34, 53, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.92);
+}
+
+.route-loading-badge {
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(31, 111, 178, 0.12);
+  background: rgba(31, 111, 178, 0.06);
+  color: #1a5e95;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+}
+
+.route-loading-mark {
+  position: relative;
+  width: 96px;
+  height: 96px;
+  display: grid;
+  place-items: center;
+}
+
+.route-loading-orbit,
+.route-loading-core {
+  position: absolute;
+  border-radius: 999px;
+}
+
+.route-loading-orbit {
+  border: 1px solid transparent;
+}
+
+.route-loading-orbit-outer {
+  inset: 0;
+  border-top-color: rgba(25, 90, 145, 0.72);
+  border-right-color: rgba(25, 90, 145, 0.28);
+  border-bottom-color: rgba(25, 90, 145, 0.08);
+  animation: route-loading-spin 1.8s linear infinite;
+}
+
+.route-loading-orbit-inner {
+  inset: 14px;
+  border-left-color: rgba(216, 163, 66, 0.74);
+  border-bottom-color: rgba(216, 163, 66, 0.24);
+  border-top-color: rgba(216, 163, 66, 0.08);
+  animation: route-loading-spin-reverse 1.35s linear infinite;
+}
+
+.route-loading-core {
+  width: 28px;
+  height: 28px;
+  background:
+    radial-gradient(circle at 35% 35%, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.36) 38%, transparent 40%),
+    linear-gradient(135deg, #1d6cb0, #d8a342);
+  box-shadow:
+    0 0 0 10px rgba(31, 111, 178, 0.08),
+    0 14px 28px rgba(18, 82, 128, 0.22);
+  animation: route-loading-pulse 1.8s ease-in-out infinite;
+}
+
+.route-loading-copy {
+  display: grid;
+  gap: 8px;
+  text-align: center;
+}
+
+.route-loading-copy strong {
+  font-size: clamp(22px, 3vw, 28px);
+  color: var(--text-strong);
+}
+
+.route-loading-copy p {
+  margin: 0;
+  color: var(--text-soft);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.route-loading-progress {
+  width: 100%;
+  height: 6px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgba(18, 42, 64, 0.08);
+}
+
+.route-loading-progress span {
+  display: block;
+  width: 42%;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, rgba(31, 111, 178, 0.2), rgba(31, 111, 178, 0.84), rgba(216, 163, 66, 0.82));
+  animation: route-loading-progress 1.4s ease-in-out infinite;
+}
+
+@keyframes route-loading-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes route-loading-spin-reverse {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+@keyframes route-loading-pulse {
+  0%,
+  100% {
+    transform: scale(0.96);
+    box-shadow:
+      0 0 0 10px rgba(31, 111, 178, 0.08),
+      0 14px 28px rgba(18, 82, 128, 0.18);
+  }
+
+  50% {
+    transform: scale(1.08);
+    box-shadow:
+      0 0 0 16px rgba(31, 111, 178, 0.12),
+      0 18px 34px rgba(18, 82, 128, 0.24);
+  }
+}
+
+@keyframes route-loading-progress {
+  0% {
+    transform: translateX(-120%);
+  }
+
+  100% {
+    transform: translateX(240%);
+  }
+}
+
+@media (max-width: 640px) {
+  .route-loading-panel {
+    padding: 28px 20px 22px;
+    gap: 16px;
+    border-radius: 24px;
+  }
+
+  .route-loading-mark {
+    width: 84px;
+    height: 84px;
+  }
+
+  .route-loading-copy p {
+    font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .route-loading-orbit-outer,
+  .route-loading-orbit-inner,
+  .route-loading-core,
+  .route-loading-progress span {
+    animation: none;
+  }
+}

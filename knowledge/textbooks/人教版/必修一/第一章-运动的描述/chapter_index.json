@@ -1,0 +1,29 @@
+{
+  "chapter": "第一章-运动的描述",
+  "sections": [
+    {
+      "sectionDir": "1-质点-参考系",
+      "sectionTitle": "质点 参考系",
+      "sectionPath": "textbooks/人教版/必修一/第一章-运动的描述/1-质点-参考系",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "2-时间-位移",
+      "sectionTitle": "时间 位移",
+      "sectionPath": "textbooks/人教版/必修一/第一章-运动的描述/2-时间-位移",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "3-位置变化快慢的描述速度",
+      "sectionTitle": "位置变化快慢的描述速度",
+      "sectionPath": "textbooks/人教版/必修一/第一章-运动的描述/3-位置变化快慢的描述速度",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "4-速度变化快慢的描述加速度",
+      "sectionTitle": "速度变化快慢的描述加速度",
+      "sectionPath": "textbooks/人教版/必修一/第一章-运动的描述/4-速度变化快慢的描述加速度",
+      "chunkCount": 8
+    }
+  ]
+}

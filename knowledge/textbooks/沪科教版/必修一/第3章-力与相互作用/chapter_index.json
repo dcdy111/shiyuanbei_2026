@@ -1,0 +1,47 @@
+{
+  "chapter": "第3章-力与相互作用",
+  "sections": [
+    {
+      "sectionDir": "3-1-重力",
+      "sectionTitle": "重力",
+      "sectionPath": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-1-重力",
+      "chunkCount": 2
+    },
+    {
+      "sectionDir": "3-2-弹力",
+      "sectionTitle": "弹力",
+      "sectionPath": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-2-弹力",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "3-3-摩擦力",
+      "sectionTitle": "摩擦力",
+      "sectionPath": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-3-摩擦力",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "3-4-分析物体的受力情况",
+      "sectionTitle": "分析物体的受力情况",
+      "sectionPath": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-4-分析物体的受力情况",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "3-5-怎样求合力",
+      "sectionTitle": "怎样求合力",
+      "sectionPath": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-5-怎样求合力",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "3-6-怎样分解力",
+      "sectionTitle": "怎样分解力",
+      "sectionPath": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-6-怎样分解力",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "3-7-共点力的平衡及其应用",
+      "sectionTitle": "共点力的平衡及其应用",
+      "sectionPath": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-7-共点力的平衡及其应用",
+      "chunkCount": 8
+    }
+  ]
+}

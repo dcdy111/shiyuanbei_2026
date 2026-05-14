@@ -1,0 +1,23 @@
+{
+  "chapter": "第4章-万有引力定律及航天",
+  "sections": [
+    {
+      "sectionDir": "第1节-天地力的综合：万有引力定律",
+      "sectionTitle": "天地力的综合：万有引力定律",
+      "sectionPath": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第1节-天地力的综合：万有引力定律",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "第2节-万有引力定律的应用",
+      "sectionTitle": "万有引力定律的应用",
+      "sectionPath": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第2节-万有引力定律的应用",
+      "chunkCount": 8
+    },
+    {
+      "sectionDir": "第3节-人类对太空的不懈探索",
+      "sectionTitle": "人类对太空的不懈探索",
+      "sectionPath": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第3节-人类对太空的不懈探索",
+      "chunkCount": 8
+    }
+  ]
+}

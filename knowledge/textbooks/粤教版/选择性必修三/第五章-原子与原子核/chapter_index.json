@@ -1,0 +1,35 @@
+{
+  "chapter": "第五章-原子与原子核",
+  "sections": [
+    {
+      "sectionDir": "第一节-原子的结构",
+      "sectionTitle": "原子的结构",
+      "sectionPath": "textbooks/粤教版/选择性必修三/第五章-原子与原子核/第一节-原子的结构",
+      "chunkCount": 9
+    },
+    {
+      "sectionDir": "第二节-放射性元素的衰变",
+      "sectionTitle": "放射性元素的衰变",
+      "sectionPath": "textbooks/粤教版/选择性必修三/第五章-原子与原子核/第二节-放射性元素的衰变",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "第三节-核力与核反应方程",
+      "sectionTitle": "核力与核反应方程",
+      "sectionPath": "textbooks/粤教版/选择性必修三/第五章-原子与原子核/第三节-核力与核反应方程",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "第四节-放射性同位素",
+      "sectionTitle": "放射性同位素",
+      "sectionPath": "textbooks/粤教版/选择性必修三/第五章-原子与原子核/第四节-放射性同位素",
+      "chunkCount": 8
+    },
+    {
+      "sectionDir": "第五节-裂变和聚变",
+      "sectionTitle": "裂变和聚变",
+      "sectionPath": "textbooks/粤教版/选择性必修三/第五章-原子与原子核/第五节-裂变和聚变",
+      "chunkCount": 14
+    }
+  ]
+}

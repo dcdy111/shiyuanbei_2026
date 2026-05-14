@@ -1,0 +1,35 @@
+{
+  "chapter": "第一章-静电场的描述",
+  "sections": [
+    {
+      "sectionDir": "第一节-静电现象",
+      "sectionTitle": "静电现象",
+      "sectionPath": "textbooks/粤教版/必修三/第一章-静电场的描述/第一节-静电现象",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第二节-库仑定律",
+      "sectionTitle": "库仑定律",
+      "sectionPath": "textbooks/粤教版/必修三/第一章-静电场的描述/第二节-库仑定律",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "第三节-电场-电场强度",
+      "sectionTitle": "电场 电场强度",
+      "sectionPath": "textbooks/粤教版/必修三/第一章-静电场的描述/第三节-电场-电场强度",
+      "chunkCount": 8
+    },
+    {
+      "sectionDir": "第四节-电势能与电势",
+      "sectionTitle": "电势能与电势",
+      "sectionPath": "textbooks/粤教版/必修三/第一章-静电场的描述/第四节-电势能与电势",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "第五节-电势差及其与电场强度的关系",
+      "sectionTitle": "电势差及其与电场强度的关系",
+      "sectionPath": "textbooks/粤教版/必修三/第一章-静电场的描述/第五节-电势差及其与电场强度的关系",
+      "chunkCount": 8
+    }
+  ]
+}

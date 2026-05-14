@@ -1,0 +1,29 @@
+{
+  "chapter": "第3章-机械波",
+  "sections": [
+    {
+      "sectionDir": "第1节-波的形成和描述",
+      "sectionTitle": "波的形成和描述",
+      "sectionPath": "textbooks/鲁科版/选择性必修一/第3章-机械波/第1节-波的形成和描述",
+      "chunkCount": 10
+    },
+    {
+      "sectionDir": "第2节-波的反射和折射",
+      "sectionTitle": "波的反射和折射",
+      "sectionPath": "textbooks/鲁科版/选择性必修一/第3章-机械波/第2节-波的反射和折射",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "第3节-波的干涉和衍射",
+      "sectionTitle": "波的干涉和衍射",
+      "sectionPath": "textbooks/鲁科版/选择性必修一/第3章-机械波/第3节-波的干涉和衍射",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第4节-多普勒效应及其应用",
+      "sectionTitle": "多普勒效应及其应用",
+      "sectionPath": "textbooks/鲁科版/选择性必修一/第3章-机械波/第4节-多普勒效应及其应用",
+      "chunkCount": 8
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "version": "鲁教版",
+  "publisher": "当前目录为本地整理版本，未映射到已下载公开 PDF",
+  "coverageFocus": "万有引力定律及航天",
+  "retrievalTags": [
+    "高中物理",
+    "航天",
+    "万有引力",
+    "宇宙航行"
+  ],
+  "volumes": [
+    {
+      "volume": "必修二",
+      "sourceFileName": "",
+      "sourcePath": "",
+      "chapterDirs": [
+        "第四章-万有引力定律及航天"
+      ],
+      "sectionFiles": [
+        "第3节-宇宙航行.md"
+      ]
+    }
+  ],
+  "sectionCount": 1
+}

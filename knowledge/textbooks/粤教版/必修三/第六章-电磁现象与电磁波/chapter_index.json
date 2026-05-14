@@ -1,0 +1,35 @@
+{
+  "chapter": "第六章-电磁现象与电磁波",
+  "sections": [
+    {
+      "sectionDir": "第一节-磁现象与磁场",
+      "sectionTitle": "磁现象与磁场",
+      "sectionPath": "textbooks/粤教版/必修三/第六章-电磁现象与电磁波/第一节-磁现象与磁场",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第二节-磁感应强度",
+      "sectionTitle": "磁感应强度",
+      "sectionPath": "textbooks/粤教版/必修三/第六章-电磁现象与电磁波/第二节-磁感应强度",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第三节-电磁感应现象",
+      "sectionTitle": "电磁感应现象",
+      "sectionPath": "textbooks/粤教版/必修三/第六章-电磁现象与电磁波/第三节-电磁感应现象",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第四节-电磁波及其应用",
+      "sectionTitle": "电磁波及其应用",
+      "sectionPath": "textbooks/粤教版/必修三/第六章-电磁现象与电磁波/第四节-电磁波及其应用",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第五节-量子化现象",
+      "sectionTitle": "量子化现象",
+      "sectionPath": "textbooks/粤教版/必修三/第六章-电磁现象与电磁波/第五节-量子化现象",
+      "chunkCount": 9
+    }
+  ]
+}

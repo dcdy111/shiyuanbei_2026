@@ -1,0 +1,41 @@
+{
+  "chapter": "第四章-运动和力的关系",
+  "sections": [
+    {
+      "sectionDir": "1-牛顿第一定律",
+      "sectionTitle": "牛顿第一定律",
+      "sectionPath": "textbooks/人教版/必修一/第四章-运动和力的关系/1-牛顿第一定律",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "2-实验：探究加速度与力、质量的关系",
+      "sectionTitle": "实验：探究加速度与力、质量的关系",
+      "sectionPath": "textbooks/人教版/必修一/第四章-运动和力的关系/2-实验：探究加速度与力、质量的关系",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "3-牛顿第二定律",
+      "sectionTitle": "牛顿第二定律",
+      "sectionPath": "textbooks/人教版/必修一/第四章-运动和力的关系/3-牛顿第二定律",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "4-力学单位制",
+      "sectionTitle": "力学单位制",
+      "sectionPath": "textbooks/人教版/必修一/第四章-运动和力的关系/4-力学单位制",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "5-牛顿运动定律的应用",
+      "sectionTitle": "牛顿运动定律的应用",
+      "sectionPath": "textbooks/人教版/必修一/第四章-运动和力的关系/5-牛顿运动定律的应用",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "6-超重和失重",
+      "sectionTitle": "超重和失重",
+      "sectionPath": "textbooks/人教版/必修一/第四章-运动和力的关系/6-超重和失重",
+      "chunkCount": 15
+    }
+  ]
+}

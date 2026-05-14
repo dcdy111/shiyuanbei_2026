@@ -1,0 +1,47 @@
+{
+  "chapter": "第4章-光及其应用",
+  "sections": [
+    {
+      "sectionDir": "4-1-光的折射",
+      "sectionTitle": "光的折射",
+      "sectionPath": "textbooks/沪科教版/选择性必修一/第4章-光及其应用/4-1-光的折射",
+      "chunkCount": 8
+    },
+    {
+      "sectionDir": "4-3-光的干涉",
+      "sectionTitle": "光的干涉",
+      "sectionPath": "textbooks/沪科教版/选择性必修一/第4章-光及其应用/4-3-光的干涉",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "4-7-激光",
+      "sectionTitle": "激光",
+      "sectionPath": "textbooks/沪科教版/选择性必修一/第4章-光及其应用/4-7-激光",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "4-2-全反射与光导纤维",
+      "sectionTitle": "全反射与光导纤维",
+      "sectionPath": "textbooks/沪科教版/选择性必修一/第4章-光及其应用/4-2-全反射与光导纤维",
+      "chunkCount": 2
+    },
+    {
+      "sectionDir": "4-4-用双缝干涉仪测量光的波长",
+      "sectionTitle": "用双缝干涉仪测量光的波长",
+      "sectionPath": "textbooks/沪科教版/选择性必修一/第4章-光及其应用/4-4-用双缝干涉仪测量光的波长",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "4-5-光的衍射",
+      "sectionTitle": "光的衍射",
+      "sectionPath": "textbooks/沪科教版/选择性必修一/第4章-光及其应用/4-5-光的衍射",
+      "chunkCount": 2
+    },
+    {
+      "sectionDir": "4-6-光的偏振与立体电影",
+      "sectionTitle": "光的偏振与立体电影",
+      "sectionPath": "textbooks/沪科教版/选择性必修一/第4章-光及其应用/4-6-光的偏振与立体电影",
+      "chunkCount": 10
+    }
+  ]
+}

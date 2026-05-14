@@ -1,0 +1,41 @@
+{
+  "chapter": "第二章-气体、液体和固体",
+  "sections": [
+    {
+      "sectionDir": "第一节-气体实验定律（）",
+      "sectionTitle": "气体实验定律（）",
+      "sectionPath": "textbooks/粤教版/选择性必修三/第二章-气体、液体和固体/第一节-气体实验定律（）",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "第二节-气体实验定律（）",
+      "sectionTitle": "气体实验定律（）",
+      "sectionPath": "textbooks/粤教版/选择性必修三/第二章-气体、液体和固体/第二节-气体实验定律（）",
+      "chunkCount": 9
+    },
+    {
+      "sectionDir": "第三节-气体实验定律的微观解释",
+      "sectionTitle": "气体实验定律的微观解释",
+      "sectionPath": "textbooks/粤教版/选择性必修三/第二章-气体、液体和固体/第三节-气体实验定律的微观解释",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第四节-液体的表面张力",
+      "sectionTitle": "液体的表面张力",
+      "sectionPath": "textbooks/粤教版/选择性必修三/第二章-气体、液体和固体/第四节-液体的表面张力",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "第五节-晶体",
+      "sectionTitle": "晶体",
+      "sectionPath": "textbooks/粤教版/选择性必修三/第二章-气体、液体和固体/第五节-晶体",
+      "chunkCount": 8
+    },
+    {
+      "sectionDir": "第六节-新材料",
+      "sectionTitle": "新材料",
+      "sectionPath": "textbooks/粤教版/选择性必修三/第二章-气体、液体和固体/第六节-新材料",
+      "chunkCount": 12
+    }
+  ]
+}

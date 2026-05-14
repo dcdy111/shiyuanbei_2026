@@ -1,0 +1,17 @@
+{
+  "chapter": "第6章-能源与可持续发展",
+  "sections": [
+    {
+      "sectionDir": "6-2-能源利用与环境污染",
+      "sectionTitle": "能源利用与环境污染",
+      "sectionPath": "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-2-能源利用与环境污染",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "6-3-能源开发与环境保护",
+      "sectionTitle": "能源开发与环境保护",
+      "sectionPath": "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-3-能源开发与环境保护",
+      "chunkCount": 13
+    }
+  ]
+}

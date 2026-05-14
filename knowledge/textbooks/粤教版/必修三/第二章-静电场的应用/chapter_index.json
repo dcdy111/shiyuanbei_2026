@@ -1,0 +1,23 @@
+{
+  "chapter": "第二章-静电场的应用",
+  "sections": [
+    {
+      "sectionDir": "第一节-电容器与电容",
+      "sectionTitle": "电容器与电容",
+      "sectionPath": "textbooks/粤教版/必修三/第二章-静电场的应用/第一节-电容器与电容",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "第二节-带电粒子在电场中的运动",
+      "sectionTitle": "带电粒子在电场中的运动",
+      "sectionPath": "textbooks/粤教版/必修三/第二章-静电场的应用/第二节-带电粒子在电场中的运动",
+      "chunkCount": 8
+    },
+    {
+      "sectionDir": "第三节-静电的利用与防护",
+      "sectionTitle": "静电的利用与防护",
+      "sectionPath": "textbooks/粤教版/必修三/第二章-静电场的应用/第三节-静电的利用与防护",
+      "chunkCount": 10
+    }
+  ]
+}

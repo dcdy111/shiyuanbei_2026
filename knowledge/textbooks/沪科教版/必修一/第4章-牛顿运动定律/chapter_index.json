@@ -1,0 +1,41 @@
+{
+  "chapter": "第4章-牛顿运动定律",
+  "sections": [
+    {
+      "sectionDir": "4-1-牛顿第一定律",
+      "sectionTitle": "牛顿第一定律",
+      "sectionPath": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-1-牛顿第一定律",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "4-2-探究加速度与力、-质量的关系",
+      "sectionTitle": "探究加速度与力、 质量的关系",
+      "sectionPath": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-2-探究加速度与力、-质量的关系",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "4-3-牛顿第二定律",
+      "sectionTitle": "牛顿第二定律",
+      "sectionPath": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-3-牛顿第二定律",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "4-4-牛顿第三定律",
+      "sectionTitle": "牛顿第三定律",
+      "sectionPath": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-4-牛顿第三定律",
+      "chunkCount": 2
+    },
+    {
+      "sectionDir": "4-5-牛顿运动定律的案例分析",
+      "sectionTitle": "牛顿运动定律的案例分析",
+      "sectionPath": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-5-牛顿运动定律的案例分析",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "4-6-超重与失重",
+      "sectionTitle": "超重与失重",
+      "sectionPath": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-6-超重与失重",
+      "chunkCount": 8
+    }
+  ]
+}

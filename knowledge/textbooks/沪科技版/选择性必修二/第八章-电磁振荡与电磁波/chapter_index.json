@@ -1,0 +1,29 @@
+{
+  "chapter": "第八章-电磁振荡与电磁波",
+  "sections": [
+    {
+      "sectionDir": "第一节-麦克斯韦电磁场理论",
+      "sectionTitle": "麦克斯韦电磁场理论",
+      "sectionPath": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第一节-麦克斯韦电磁场理论",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第二节-电磁波的产生与发射",
+      "sectionTitle": "电磁波的产生与发射",
+      "sectionPath": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第二节-电磁波的产生与发射",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "第三节-电磁波的传播和接收",
+      "sectionTitle": "电磁波的传播和接收",
+      "sectionPath": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第三节-电磁波的传播和接收",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第四节-电磁波的应用",
+      "sectionTitle": "电磁波的应用",
+      "sectionPath": "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用",
+      "chunkCount": 26
+    }
+  ]
+}

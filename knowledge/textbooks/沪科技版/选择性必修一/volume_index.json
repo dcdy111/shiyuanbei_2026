@@ -1,0 +1,28 @@
+{
+  "version": "沪科技版",
+  "volume": "选择性必修一",
+  "chapterDirs": [
+    "textbooks/沪科技版/选择性必修一/第一章-动量",
+    "textbooks/沪科技版/选择性必修一/第三章-机械波",
+    "textbooks/沪科技版/选择性必修一/第二章-机械振动"
+  ],
+  "sectionFiles": [
+    "textbooks/沪科技版/选择性必修一/第一章-动量/第三节-动量守恒定律/section.md",
+    "textbooks/沪科技版/选择性必修一/第一章-动量/第一节-相互作用中的守恒量-动量/section.md",
+    "textbooks/沪科技版/选择性必修一/第一章-动量/第二节-物体动量变化的原因-动量定理/section.md",
+    "textbooks/沪科技版/选择性必修一/第三章-机械波/第五节-多普勒效应/section.md",
+    "textbooks/沪科技版/选择性必修一/第三章-机械波/第一节-机械波的形成和传播/section.md",
+    "textbooks/沪科技版/选择性必修一/第三章-机械波/第二节-机械波的描述/section.md",
+    "textbooks/沪科技版/选择性必修一/第三章-机械波/第三节-机械波的反射和折射/section.md",
+    "textbooks/沪科技版/选择性必修一/第三章-机械波/第四节-机械波的干涉和衍射/section.md",
+    "textbooks/沪科技版/选择性必修一/第三章-机械波/第一节-光的折射/section.md",
+    "textbooks/沪科技版/选择性必修一/第三章-机械波/第三节-光的干涉/section.md",
+    "textbooks/沪科技版/选择性必修一/第三章-机械波/第二节-全反射/section.md",
+    "textbooks/沪科技版/选择性必修一/第三章-机械波/第五节-激光/section.md",
+    "textbooks/沪科技版/选择性必修一/第三章-机械波/第四节-光的衍射和偏振/section.md",
+    "textbooks/沪科技版/选择性必修一/第二章-机械振动/第三节-单摆/section.md",
+    "textbooks/沪科技版/选择性必修一/第二章-机械振动/第一节-机械振动-简谐运动/section.md",
+    "textbooks/沪科技版/选择性必修一/第二章-机械振动/第二节-简谐运动的回复力和能量/section.md",
+    "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振/section.md"
+  ]
+}

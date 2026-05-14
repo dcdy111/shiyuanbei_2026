@@ -1,0 +1,33 @@
+{
+  "chapter": "第四章-原子",
+  "sections": [
+    {
+      "order": 1,
+      "sectionDir": "1-电子的发现",
+      "sectionTitle": "电子的发现",
+      "sectionPath": "教科版/选择性必修三/第四章-原子/1-电子的发现",
+      "chunkCount": 3
+    },
+    {
+      "order": 2,
+      "sectionDir": "2-原子的核式结构模型",
+      "sectionTitle": "原子的核式结构模型",
+      "sectionPath": "教科版/选择性必修三/第四章-原子/2-原子的核式结构模型",
+      "chunkCount": 3
+    },
+    {
+      "order": 3,
+      "sectionDir": "3-光谱和原子光谱",
+      "sectionTitle": "光谱和原子光谱",
+      "sectionPath": "教科版/选择性必修三/第四章-原子/3-光谱和原子光谱",
+      "chunkCount": 4
+    },
+    {
+      "order": 4,
+      "sectionDir": "4-玻尔的原子模型与能级",
+      "sectionTitle": "玻尔的原子模型与能级",
+      "sectionPath": "教科版/选择性必修三/第四章-原子/4-玻尔的原子模型与能级",
+      "chunkCount": 4
+    }
+  ]
+}

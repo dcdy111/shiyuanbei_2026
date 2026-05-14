@@ -1,0 +1,35 @@
+{
+  "chapter": "第5章-牛顿运动定律",
+  "sections": [
+    {
+      "sectionDir": "第1节-牛顿第一运动定律",
+      "sectionTitle": "牛顿第一运动定律",
+      "sectionPath": "textbooks/鲁科版/必修一/第5章-牛顿运动定律/第1节-牛顿第一运动定律",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第2节-科学探究：加速度与力、质量的关系",
+      "sectionTitle": "科学探究：加速度与力、质量的关系",
+      "sectionPath": "textbooks/鲁科版/必修一/第5章-牛顿运动定律/第2节-科学探究：加速度与力、质量的关系",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第3节-牛顿第二运动定律",
+      "sectionTitle": "牛顿第二运动定律",
+      "sectionPath": "textbooks/鲁科版/必修一/第5章-牛顿运动定律/第3节-牛顿第二运动定律",
+      "chunkCount": 8
+    },
+    {
+      "sectionDir": "第4节-牛顿第三运动定律",
+      "sectionTitle": "牛顿第三运动定律",
+      "sectionPath": "textbooks/鲁科版/必修一/第5章-牛顿运动定律/第4节-牛顿第三运动定律",
+      "chunkCount": 2
+    },
+    {
+      "sectionDir": "第5节-超重与失重",
+      "sectionTitle": "超重与失重",
+      "sectionPath": "textbooks/鲁科版/必修一/第5章-牛顿运动定律/第5节-超重与失重",
+      "chunkCount": 10
+    }
+  ]
+}

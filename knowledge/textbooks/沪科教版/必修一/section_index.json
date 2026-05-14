@@ -1,0 +1,769 @@
+[
+  {
+    "chapter": "第1章-物体运动的描述",
+    "section": "运动与质点模型",
+    "sectionPath": "textbooks/沪科教版/必修一/第1章-物体运动的描述/1-1-运动与质点模型",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修一/第1章-物体运动的描述/1-1-运动与质点模型/_chunks/chunk-001.md",
+        "chars": 902
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修一/第1章-物体运动的描述/1-1-运动与质点模型/_chunks/chunk-002.md",
+        "chars": 582
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修一/第1章-物体运动的描述/1-1-运动与质点模型/_chunks/chunk-003.md",
+        "chars": 949
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修一/第1章-物体运动的描述/1-1-运动与质点模型/_chunks/chunk-004.md",
+        "chars": 988
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修一/第1章-物体运动的描述/1-1-运动与质点模型/_chunks/chunk-005.md",
+        "chars": 627
+      }
+    ],
+    "knowledgePoints": [
+      "1-运动与质点模型"
+    ],
+    "conceptAliases": [
+      "运动与质点模型",
+      "机械运动",
+      "时刻",
+      "时间"
+    ]
+  },
+  {
+    "chapter": "第1章-物体运动的描述",
+    "section": "怎样描述运动的快慢",
+    "sectionPath": "textbooks/沪科教版/必修一/第1章-物体运动的描述/1-2-怎样描述运动的快慢",
+    "chunkCount": 2,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修一/第1章-物体运动的描述/1-2-怎样描述运动的快慢/_chunks/chunk-001.md",
+        "chars": 911
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修一/第1章-物体运动的描述/1-2-怎样描述运动的快慢/_chunks/chunk-002.md",
+        "chars": 701
+      }
+    ],
+    "knowledgePoints": [
+      "2-怎样描述运动的快慢"
+    ],
+    "conceptAliases": [
+      "怎样描述运动的快慢",
+      "匀速直线运动",
+      "速度"
+    ]
+  },
+  {
+    "chapter": "第1章-物体运动的描述",
+    "section": "怎样描述运动的快慢 ( 续 )",
+    "sectionPath": "textbooks/沪科教版/必修一/第1章-物体运动的描述/1-3-怎样描述运动的快慢-(-续-)",
+    "chunkCount": 8,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修一/第1章-物体运动的描述/1-3-怎样描述运动的快慢-(-续-)/_chunks/chunk-001.md",
+        "chars": 140
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修一/第1章-物体运动的描述/1-3-怎样描述运动的快慢-(-续-)/_chunks/chunk-002.md",
+        "chars": 2008
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修一/第1章-物体运动的描述/1-3-怎样描述运动的快慢-(-续-)/_chunks/chunk-003.md",
+        "chars": 762
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修一/第1章-物体运动的描述/1-3-怎样描述运动的快慢-(-续-)/_chunks/chunk-004.md",
+        "chars": 1295
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修一/第1章-物体运动的描述/1-3-怎样描述运动的快慢-(-续-)/_chunks/chunk-005.md",
+        "chars": 879
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/必修一/第1章-物体运动的描述/1-3-怎样描述运动的快慢-(-续-)/_chunks/chunk-006.md",
+        "chars": 805
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科教版/必修一/第1章-物体运动的描述/1-3-怎样描述运动的快慢-(-续-)/_chunks/chunk-007.md",
+        "chars": 1157
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科教版/必修一/第1章-物体运动的描述/1-3-怎样描述运动的快慢-(-续-)/_chunks/chunk-008.md",
+        "chars": 847
+      }
+    ],
+    "knowledgePoints": [
+      "3-怎样描述运动的快慢-(-续-)"
+    ],
+    "conceptAliases": [
+      "平均速度",
+      "瞬时速度",
+      "瞬时速率",
+      "匀速直线运动",
+      "速度"
+    ]
+  },
+  {
+    "chapter": "第1章-物体运动的描述",
+    "section": "怎样描述速度变化的快慢",
+    "sectionPath": "textbooks/沪科教版/必修一/第1章-物体运动的描述/1-4-怎样描述速度变化的快慢",
+    "chunkCount": 2,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修一/第1章-物体运动的描述/1-4-怎样描述速度变化的快慢/_chunks/chunk-001.md",
+        "chars": 670
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修一/第1章-物体运动的描述/1-4-怎样描述速度变化的快慢/_chunks/chunk-002.md",
+        "chars": 4100
+      }
+    ],
+    "knowledgePoints": [
+      "4-怎样描述速度变化的快慢"
+    ],
+    "conceptAliases": [
+      "怎样描述速度变化的快慢",
+      "加速度",
+      "同一物体做变速直线运动"
+    ]
+  },
+  {
+    "chapter": "第2章-匀变速直线运动的",
+    "section": "匀变速直线运动的规律",
+    "sectionPath": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-2-匀变速直线运动的规律",
+    "chunkCount": 1,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-2-匀变速直线运动的规律/_chunks/chunk-001.md",
+        "chars": 262
+      }
+    ],
+    "knowledgePoints": [
+      "2-匀变速直线运动的规律"
+    ],
+    "conceptAliases": [
+      "匀变速直线运动的规律"
+    ]
+  },
+  {
+    "chapter": "第2章-匀变速直线运动的",
+    "section": "伽利略对落体运动的研究",
+    "sectionPath": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-1-伽利略对落体运动的研究",
+    "chunkCount": 7,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-1-伽利略对落体运动的研究/_chunks/chunk-001.md",
+        "chars": 926
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-1-伽利略对落体运动的研究/_chunks/chunk-002.md",
+        "chars": 810
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-1-伽利略对落体运动的研究/_chunks/chunk-003.md",
+        "chars": 777
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-1-伽利略对落体运动的研究/_chunks/chunk-004.md",
+        "chars": 998
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-1-伽利略对落体运动的研究/_chunks/chunk-005.md",
+        "chars": 777
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-1-伽利略对落体运动的研究/_chunks/chunk-006.md",
+        "chars": 965
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-1-伽利略对落体运动的研究/_chunks/chunk-007.md",
+        "chars": 2287
+      }
+    ],
+    "knowledgePoints": [
+      "1-伽利略对落体运动的研究"
+    ],
+    "conceptAliases": [
+      "伽利略对落体运动的研究",
+      "自由落体运动"
+    ]
+  },
+  {
+    "chapter": "第2章-匀变速直线运动的",
+    "section": "自由落体运动的规律",
+    "sectionPath": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-3-自由落体运动的规律",
+    "chunkCount": 3,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-3-自由落体运动的规律/_chunks/chunk-001.md",
+        "chars": 1734
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-3-自由落体运动的规律/_chunks/chunk-002.md",
+        "chars": 67
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-3-自由落体运动的规律/_chunks/chunk-003.md",
+        "chars": 1182
+      }
+    ],
+    "knowledgePoints": [
+      "3-自由落体运动的规律"
+    ],
+    "conceptAliases": [
+      "自由落体运动的规律"
+    ]
+  },
+  {
+    "chapter": "第2章-匀变速直线运动的",
+    "section": "匀变速直线运动规律的应用",
+    "sectionPath": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-4-匀变速直线运动规律的应用",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-4-匀变速直线运动规律的应用/_chunks/chunk-001.md",
+        "chars": 848
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-4-匀变速直线运动规律的应用/_chunks/chunk-002.md",
+        "chars": 759
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-4-匀变速直线运动规律的应用/_chunks/chunk-003.md",
+        "chars": 1041
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-4-匀变速直线运动规律的应用/_chunks/chunk-004.md",
+        "chars": 4880
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修一/第2章-匀变速直线运动的/2-4-匀变速直线运动规律的应用/_chunks/chunk-005.md",
+        "chars": 687
+      }
+    ],
+    "knowledgePoints": [
+      "4-匀变速直线运动规律的应用"
+    ],
+    "conceptAliases": [
+      "匀变速直线运动规律的应用"
+    ]
+  },
+  {
+    "chapter": "第3章-力与相互作用",
+    "section": "重力",
+    "sectionPath": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-1-重力",
+    "chunkCount": 2,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-1-重力/_chunks/chunk-001.md",
+        "chars": 1153
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-1-重力/_chunks/chunk-002.md",
+        "chars": 590
+      }
+    ],
+    "knowledgePoints": [
+      "1-重力"
+    ],
+    "conceptAliases": [
+      "重力",
+      "万有引力",
+      "表演者",
+      "薄板的重心"
+    ]
+  },
+  {
+    "chapter": "第3章-力与相互作用",
+    "section": "弹力",
+    "sectionPath": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-2-弹力",
+    "chunkCount": 3,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-2-弹力/_chunks/chunk-001.md",
+        "chars": 555
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-2-弹力/_chunks/chunk-002.md",
+        "chars": 1200
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-2-弹力/_chunks/chunk-003.md",
+        "chars": 563
+      }
+    ],
+    "knowledgePoints": [
+      "2-弹力"
+    ],
+    "conceptAliases": [
+      "弹力",
+      "范性形变"
+    ]
+  },
+  {
+    "chapter": "第3章-力与相互作用",
+    "section": "摩擦力",
+    "sectionPath": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-3-摩擦力",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-3-摩擦力/_chunks/chunk-001.md",
+        "chars": 748
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-3-摩擦力/_chunks/chunk-002.md",
+        "chars": 870
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-3-摩擦力/_chunks/chunk-003.md",
+        "chars": 983
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-3-摩擦力/_chunks/chunk-004.md",
+        "chars": 811
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-3-摩擦力/_chunks/chunk-005.md",
+        "chars": 3223
+      }
+    ],
+    "knowledgePoints": [
+      "3-摩擦力"
+    ],
+    "conceptAliases": [
+      "摩擦力",
+      "滑动摩擦力",
+      "最大静摩擦力"
+    ]
+  },
+  {
+    "chapter": "第3章-力与相互作用",
+    "section": "分析物体的受力情况",
+    "sectionPath": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-4-分析物体的受力情况",
+    "chunkCount": 3,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-4-分析物体的受力情况/_chunks/chunk-001.md",
+        "chars": 1033
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-4-分析物体的受力情况/_chunks/chunk-002.md",
+        "chars": 790
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-4-分析物体的受力情况/_chunks/chunk-003.md",
+        "chars": 710
+      }
+    ],
+    "knowledgePoints": [
+      "4-分析物体的受力情况"
+    ],
+    "conceptAliases": [
+      "分析物体的受力情况",
+      "隔离法",
+      "要分析研究对象受到的力"
+    ]
+  },
+  {
+    "chapter": "第3章-力与相互作用",
+    "section": "怎样求合力",
+    "sectionPath": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-5-怎样求合力",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-5-怎样求合力/_chunks/chunk-001.md",
+        "chars": 965
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-5-怎样求合力/_chunks/chunk-002.md",
+        "chars": 1030
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-5-怎样求合力/_chunks/chunk-003.md",
+        "chars": 469
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-5-怎样求合力/_chunks/chunk-004.md",
+        "chars": 1184
+      }
+    ],
+    "knowledgePoints": [
+      "5-怎样求合力"
+    ],
+    "conceptAliases": [
+      "怎样求合力",
+      "那几个力的合力",
+      "这个力的分力",
+      "共点力"
+    ]
+  },
+  {
+    "chapter": "第3章-力与相互作用",
+    "section": "怎样分解力",
+    "sectionPath": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-6-怎样分解力",
+    "chunkCount": 3,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-6-怎样分解力/_chunks/chunk-001.md",
+        "chars": 955
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-6-怎样分解力/_chunks/chunk-002.md",
+        "chars": 603
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-6-怎样分解力/_chunks/chunk-003.md",
+        "chars": 964
+      }
+    ],
+    "knowledgePoints": [
+      "6-怎样分解力"
+    ],
+    "conceptAliases": [
+      "怎样分解力",
+      "对斜面的压力"
+    ]
+  },
+  {
+    "chapter": "第3章-力与相互作用",
+    "section": "共点力的平衡及其应用",
+    "sectionPath": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-7-共点力的平衡及其应用",
+    "chunkCount": 8,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-7-共点力的平衡及其应用/_chunks/chunk-001.md",
+        "chars": 495
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-7-共点力的平衡及其应用/_chunks/chunk-002.md",
+        "chars": 789
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-7-共点力的平衡及其应用/_chunks/chunk-003.md",
+        "chars": 1142
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-7-共点力的平衡及其应用/_chunks/chunk-004.md",
+        "chars": 489
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-7-共点力的平衡及其应用/_chunks/chunk-005.md",
+        "chars": 957
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-7-共点力的平衡及其应用/_chunks/chunk-006.md",
+        "chars": 902
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-7-共点力的平衡及其应用/_chunks/chunk-007.md",
+        "chars": 984
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科教版/必修一/第3章-力与相互作用/3-7-共点力的平衡及其应用/_chunks/chunk-008.md",
+        "chars": 707
+      }
+    ],
+    "knowledgePoints": [
+      "7-共点力的平衡及其应用"
+    ],
+    "conceptAliases": [
+      "共点力的平衡及其应用",
+      "物体受到共点力作用时处于"
+    ]
+  },
+  {
+    "chapter": "第4章-牛顿运动定律",
+    "section": "牛顿第一定律",
+    "sectionPath": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-1-牛顿第一定律",
+    "chunkCount": 6,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-1-牛顿第一定律/_chunks/chunk-001.md",
+        "chars": 433
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-1-牛顿第一定律/_chunks/chunk-002.md",
+        "chars": 904
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-1-牛顿第一定律/_chunks/chunk-003.md",
+        "chars": 842
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-1-牛顿第一定律/_chunks/chunk-004.md",
+        "chars": 556
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-1-牛顿第一定律/_chunks/chunk-005.md",
+        "chars": 991
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-1-牛顿第一定律/_chunks/chunk-006.md",
+        "chars": 401
+      }
+    ],
+    "knowledgePoints": [
+      "1-牛顿第一定律"
+    ],
+    "conceptAliases": [
+      "牛顿第一定律",
+      "惯性",
+      "亚里士多德描述的情景",
+      "运动",
+      "惯性大小的量度",
+      "一个"
+    ]
+  },
+  {
+    "chapter": "第4章-牛顿运动定律",
+    "section": "探究加速度与力、 质量的关系",
+    "sectionPath": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-2-探究加速度与力、-质量的关系",
+    "chunkCount": 3,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-2-探究加速度与力、-质量的关系/_chunks/chunk-001.md",
+        "chars": 597
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-2-探究加速度与力、-质量的关系/_chunks/chunk-002.md",
+        "chars": 783
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-2-探究加速度与力、-质量的关系/_chunks/chunk-003.md",
+        "chars": 864
+      }
+    ],
+    "knowledgePoints": [
+      "2-探究加速度与力、-质量的关系"
+    ],
+    "conceptAliases": []
+  },
+  {
+    "chapter": "第4章-牛顿运动定律",
+    "section": "牛顿第二定律",
+    "sectionPath": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-3-牛顿第二定律",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-3-牛顿第二定律/_chunks/chunk-001.md",
+        "chars": 1165
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-3-牛顿第二定律/_chunks/chunk-002.md",
+        "chars": 1065
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-3-牛顿第二定律/_chunks/chunk-003.md",
+        "chars": 937
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-3-牛顿第二定律/_chunks/chunk-004.md",
+        "chars": 956
+      }
+    ],
+    "knowledgePoints": [
+      "3-牛顿第二定律"
+    ],
+    "conceptAliases": [
+      "牛顿第二定律",
+      "匀速直线运动",
+      "速度"
+    ]
+  },
+  {
+    "chapter": "第4章-牛顿运动定律",
+    "section": "牛顿第三定律",
+    "sectionPath": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-4-牛顿第三定律",
+    "chunkCount": 2,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-4-牛顿第三定律/_chunks/chunk-001.md",
+        "chars": 1170
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-4-牛顿第三定律/_chunks/chunk-002.md",
+        "chars": 814
+      }
+    ],
+    "knowledgePoints": [
+      "4-牛顿第三定律"
+    ],
+    "conceptAliases": [
+      "牛顿第三定律",
+      "作用力",
+      "反作用力",
+      "我国古代流传下来的竹"
+    ]
+  },
+  {
+    "chapter": "第4章-牛顿运动定律",
+    "section": "牛顿运动定律的案例分析",
+    "sectionPath": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-5-牛顿运动定律的案例分析",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-5-牛顿运动定律的案例分析/_chunks/chunk-001.md",
+        "chars": 1023
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-5-牛顿运动定律的案例分析/_chunks/chunk-002.md",
+        "chars": 897
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-5-牛顿运动定律的案例分析/_chunks/chunk-003.md",
+        "chars": 3529
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-5-牛顿运动定律的案例分析/_chunks/chunk-004.md",
+        "chars": 261
+      }
+    ],
+    "knowledgePoints": [
+      "5-牛顿运动定律的案例分析"
+    ],
+    "conceptAliases": []
+  },
+  {
+    "chapter": "第4章-牛顿运动定律",
+    "section": "超重与失重",
+    "sectionPath": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-6-超重与失重",
+    "chunkCount": 8,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-6-超重与失重/_chunks/chunk-001.md",
+        "chars": 638
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-6-超重与失重/_chunks/chunk-002.md",
+        "chars": 870
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-6-超重与失重/_chunks/chunk-003.md",
+        "chars": 1135
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-6-超重与失重/_chunks/chunk-004.md",
+        "chars": 717
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-6-超重与失重/_chunks/chunk-005.md",
+        "chars": 7776
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-6-超重与失重/_chunks/chunk-006.md",
+        "chars": 306
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-6-超重与失重/_chunks/chunk-007.md",
+        "chars": 1067
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科教版/必修一/第4章-牛顿运动定律/4-6-超重与失重/_chunks/chunk-008.md",
+        "chars": 967
+      }
+    ],
+    "knowledgePoints": [
+      "6-超重与失重"
+    ],
+    "conceptAliases": [
+      "超重与失重",
+      "超重",
+      "感到胸部受到压力"
+    ]
+  }
+]

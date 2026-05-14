@@ -1,0 +1,29 @@
+{
+  "chapter": "第1章-碰撞与动量守恒",
+  "sections": [
+    {
+      "sectionDir": "1-2-动量守恒定律",
+      "sectionTitle": "动量守恒定律",
+      "sectionPath": "textbooks/沪科教版/选择性必修一/第1章-碰撞与动量守恒/1-2-动量守恒定律",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "1-1-动量变化与冲量的关系",
+      "sectionTitle": "动量变化与冲量的关系",
+      "sectionPath": "textbooks/沪科教版/选择性必修一/第1章-碰撞与动量守恒/1-1-动量变化与冲量的关系",
+      "chunkCount": 8
+    },
+    {
+      "sectionDir": "1-3-动量守恒定律的案例分析",
+      "sectionTitle": "动量守恒定律的案例分析",
+      "sectionPath": "textbooks/沪科教版/选择性必修一/第1章-碰撞与动量守恒/1-3-动量守恒定律的案例分析",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "1-4-美妙的守恒定律",
+      "sectionTitle": "美妙的守恒定律",
+      "sectionPath": "textbooks/沪科教版/选择性必修一/第1章-碰撞与动量守恒/1-4-美妙的守恒定律",
+      "chunkCount": 6
+    }
+  ]
+}

@@ -1,0 +1,978 @@
+[
+  {
+    "chapter": "第九章-静电场及其应用",
+    "section": "电荷",
+    "sectionPath": "textbooks/人教版/必修三/第九章-静电场及其应用/1-电荷",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/人教版/必修三/第九章-静电场及其应用/1-电荷/_chunks/chunk-001.md",
+        "chars": 896
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/人教版/必修三/第九章-静电场及其应用/1-电荷/_chunks/chunk-002.md",
+        "chars": 807
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/人教版/必修三/第九章-静电场及其应用/1-电荷/_chunks/chunk-003.md",
+        "chars": 851
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/人教版/必修三/第九章-静电场及其应用/1-电荷/_chunks/chunk-004.md",
+        "chars": 892
+      }
+    ],
+    "knowledgePoints": [
+      "电荷"
+    ],
+    "conceptAliases": [
+      "电荷",
+      "摩擦起电的原因",
+      "元电荷",
+      "电子所带的电"
+    ]
+  },
+  {
+    "chapter": "第九章-静电场及其应用",
+    "section": "库仑定律",
+    "sectionPath": "textbooks/人教版/必修三/第九章-静电场及其应用/2-库仑定律",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/人教版/必修三/第九章-静电场及其应用/2-库仑定律/_chunks/chunk-001.md",
+        "chars": 726
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/人教版/必修三/第九章-静电场及其应用/2-库仑定律/_chunks/chunk-002.md",
+        "chars": 811
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/人教版/必修三/第九章-静电场及其应用/2-库仑定律/_chunks/chunk-003.md",
+        "chars": 1092
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/人教版/必修三/第九章-静电场及其应用/2-库仑定律/_chunks/chunk-004.md",
+        "chars": 1002
+      }
+    ],
+    "knowledgePoints": [
+      "库仑定律",
+      "万有引力定律"
+    ],
+    "conceptAliases": [
+      "库仑定律",
+      "万有引力定律"
+    ]
+  },
+  {
+    "chapter": "第九章-静电场及其应用",
+    "section": "电场 电场强度",
+    "sectionPath": "textbooks/人教版/必修三/第九章-静电场及其应用/3-电场-电场强度",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/人教版/必修三/第九章-静电场及其应用/3-电场-电场强度/_chunks/chunk-001.md",
+        "chars": 1158
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/人教版/必修三/第九章-静电场及其应用/3-电场-电场强度/_chunks/chunk-002.md",
+        "chars": 797
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/人教版/必修三/第九章-静电场及其应用/3-电场-电场强度/_chunks/chunk-003.md",
+        "chars": 1165
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/人教版/必修三/第九章-静电场及其应用/3-电场-电场强度/_chunks/chunk-004.md",
+        "chars": 849
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/人教版/必修三/第九章-静电场及其应用/3-电场-电场强度/_chunks/chunk-005.md",
+        "chars": 561
+      }
+    ],
+    "knowledgePoints": [
+      "电场-电场强度",
+      "电场强度"
+    ],
+    "conceptAliases": [
+      "电场-电场强度",
+      "电场强度",
+      "这个电场给",
+      "电荷",
+      "电荷B",
+      "画电场线"
+    ]
+  },
+  {
+    "chapter": "第九章-静电场及其应用",
+    "section": "静电的防止与利用",
+    "sectionPath": "textbooks/人教版/必修三/第九章-静电场及其应用/4-静电的防止与利用",
+    "chunkCount": 7,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/人教版/必修三/第九章-静电场及其应用/4-静电的防止与利用/_chunks/chunk-001.md",
+        "chars": 663
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/人教版/必修三/第九章-静电场及其应用/4-静电的防止与利用/_chunks/chunk-002.md",
+        "chars": 803
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/人教版/必修三/第九章-静电场及其应用/4-静电的防止与利用/_chunks/chunk-003.md",
+        "chars": 733
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/人教版/必修三/第九章-静电场及其应用/4-静电的防止与利用/_chunks/chunk-004.md",
+        "chars": 707
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/人教版/必修三/第九章-静电场及其应用/4-静电的防止与利用/_chunks/chunk-005.md",
+        "chars": 745
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/人教版/必修三/第九章-静电场及其应用/4-静电的防止与利用/_chunks/chunk-006.md",
+        "chars": 819
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/人教版/必修三/第九章-静电场及其应用/4-静电的防止与利用/_chunks/chunk-007.md",
+        "chars": 888
+      }
+    ],
+    "knowledgePoints": [
+      "静电的防止与利用",
+      "电场强度"
+    ],
+    "conceptAliases": [
+      "静电的防止与利用",
+      "电场强度",
+      "闪电",
+      "静电除尘"
+    ]
+  },
+  {
+    "chapter": "第十章-静电场中的能量",
+    "section": "电势能和电势",
+    "sectionPath": "textbooks/人教版/必修三/第十章-静电场中的能量/1-电势能和电势",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/1-电势能和电势/_chunks/chunk-001.md",
+        "chars": 730
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/1-电势能和电势/_chunks/chunk-002.md",
+        "chars": 895
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/1-电势能和电势/_chunks/chunk-003.md",
+        "chars": 834
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/1-电势能和电势/_chunks/chunk-004.md",
+        "chars": 835
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/1-电势能和电势/_chunks/chunk-005.md",
+        "chars": 1157
+      }
+    ],
+    "knowledgePoints": [
+      "电势能和电势",
+      "动能定理",
+      "重力势能",
+      "电场强度"
+    ],
+    "conceptAliases": [
+      "电势能和电势",
+      "动能定理",
+      "重力势能",
+      "电场强度"
+    ]
+  },
+  {
+    "chapter": "第十章-静电场中的能量",
+    "section": "电势差",
+    "sectionPath": "textbooks/人教版/必修三/第十章-静电场中的能量/2-电势差",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/2-电势差/_chunks/chunk-001.md",
+        "chars": 557
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/2-电势差/_chunks/chunk-002.md",
+        "chars": 765
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/2-电势差/_chunks/chunk-003.md",
+        "chars": 648
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/2-电势差/_chunks/chunk-004.md",
+        "chars": 767
+      }
+    ],
+    "knowledgePoints": [
+      "电势差",
+      "重力势能",
+      "电场强度"
+    ],
+    "conceptAliases": [
+      "电势差",
+      "重力势能",
+      "电场强度",
+      "电场线跟等势面垂直"
+    ]
+  },
+  {
+    "chapter": "第十章-静电场中的能量",
+    "section": "电势差与电场强度的关系",
+    "sectionPath": "textbooks/人教版/必修三/第十章-静电场中的能量/3-电势差与电场强度的关系",
+    "chunkCount": 3,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/3-电势差与电场强度的关系/_chunks/chunk-001.md",
+        "chars": 1106
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/3-电势差与电场强度的关系/_chunks/chunk-002.md",
+        "chars": 341
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/3-电势差与电场强度的关系/_chunks/chunk-003.md",
+        "chars": 945
+      }
+    ],
+    "knowledgePoints": [
+      "电势差与电场强度的关系",
+      "动能定理",
+      "电场强度",
+      "电势差"
+    ],
+    "conceptAliases": [
+      "电势差与电场强度的关系",
+      "动能定理",
+      "电场强度",
+      "电势差",
+      "电场线较密的地方等势线也"
+    ]
+  },
+  {
+    "chapter": "第十章-静电场中的能量",
+    "section": "电容器的电容",
+    "sectionPath": "textbooks/人教版/必修三/第十章-静电场中的能量/4-电容器的电容",
+    "chunkCount": 6,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/4-电容器的电容/_chunks/chunk-001.md",
+        "chars": 564
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/4-电容器的电容/_chunks/chunk-002.md",
+        "chars": 759
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/4-电容器的电容/_chunks/chunk-003.md",
+        "chars": 808
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/4-电容器的电容/_chunks/chunk-004.md",
+        "chars": 1086
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/4-电容器的电容/_chunks/chunk-005.md",
+        "chars": 596
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/4-电容器的电容/_chunks/chunk-006.md",
+        "chars": 727
+      }
+    ],
+    "knowledgePoints": [
+      "电容器的电容",
+      "电场强度",
+      "电势差"
+    ],
+    "conceptAliases": [
+      "电容器的电容",
+      "电场强度",
+      "电势差",
+      "这样的容"
+    ]
+  },
+  {
+    "chapter": "第十章-静电场中的能量",
+    "section": "带电粒子在电场中的运动",
+    "sectionPath": "textbooks/人教版/必修三/第十章-静电场中的能量/5-带电粒子在电场中的运动",
+    "chunkCount": 7,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/5-带电粒子在电场中的运动/_chunks/chunk-001.md",
+        "chars": 1170
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/5-带电粒子在电场中的运动/_chunks/chunk-002.md",
+        "chars": 922
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/5-带电粒子在电场中的运动/_chunks/chunk-003.md",
+        "chars": 540
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/5-带电粒子在电场中的运动/_chunks/chunk-004.md",
+        "chars": 730
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/5-带电粒子在电场中的运动/_chunks/chunk-005.md",
+        "chars": 784
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/5-带电粒子在电场中的运动/_chunks/chunk-006.md",
+        "chars": 687
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/人教版/必修三/第十章-静电场中的能量/5-带电粒子在电场中的运动/_chunks/chunk-007.md",
+        "chars": 739
+      }
+    ],
+    "knowledgePoints": [
+      "带电粒子在电场中的运动",
+      "动能定理",
+      "平抛运动",
+      "电场强度",
+      "电势差"
+    ],
+    "conceptAliases": [
+      "带电粒子在电场中的运动",
+      "动能定理",
+      "平抛运动",
+      "电场强度",
+      "电势差",
+      "示波管的原理"
+    ]
+  },
+  {
+    "chapter": "第十一章-电路及其应用",
+    "section": "电源和电流",
+    "sectionPath": "textbooks/人教版/必修三/第十一章-电路及其应用/1-电源和电流",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/人教版/必修三/第十一章-电路及其应用/1-电源和电流/_chunks/chunk-001.md",
+        "chars": 750
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/人教版/必修三/第十一章-电路及其应用/1-电源和电流/_chunks/chunk-002.md",
+        "chars": 881
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/人教版/必修三/第十一章-电路及其应用/1-电源和电流/_chunks/chunk-003.md",
+        "chars": 844
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/人教版/必修三/第十一章-电路及其应用/1-电源和电流/_chunks/chunk-004.md",
+        "chars": 822
+      }
+    ],
+    "knowledgePoints": [
+      "电源和电流",
+      "电场强度",
+      "电势差"
+    ],
+    "conceptAliases": [
+      "电源和电流",
+      "电场强度",
+      "电势差",
+      "电源"
+    ]
+  },
+  {
+    "chapter": "第十一章-电路及其应用",
+    "section": "导体的电阻",
+    "sectionPath": "textbooks/人教版/必修三/第十一章-电路及其应用/2-导体的电阻",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/人教版/必修三/第十一章-电路及其应用/2-导体的电阻/_chunks/chunk-001.md",
+        "chars": 529
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/人教版/必修三/第十一章-电路及其应用/2-导体的电阻/_chunks/chunk-002.md",
+        "chars": 746
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/人教版/必修三/第十一章-电路及其应用/2-导体的电阻/_chunks/chunk-003.md",
+        "chars": 759
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/人教版/必修三/第十一章-电路及其应用/2-导体的电阻/_chunks/chunk-004.md",
+        "chars": 866
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/人教版/必修三/第十一章-电路及其应用/2-导体的电阻/_chunks/chunk-005.md",
+        "chars": 851
+      }
+    ],
+    "knowledgePoints": [
+      "导体的电阻"
+    ],
+    "conceptAliases": [
+      "导体的电阻",
+      "电流I与电压U成正比"
+    ]
+  },
+  {
+    "chapter": "第十一章-电路及其应用",
+    "section": "实验：导体电阻率的测量",
+    "sectionPath": "textbooks/人教版/必修三/第十一章-电路及其应用/3-实验：导体电阻率的测量",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/人教版/必修三/第十一章-电路及其应用/3-实验：导体电阻率的测量/_chunks/chunk-001.md",
+        "chars": 1197
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/人教版/必修三/第十一章-电路及其应用/3-实验：导体电阻率的测量/_chunks/chunk-002.md",
+        "chars": 763
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/人教版/必修三/第十一章-电路及其应用/3-实验：导体电阻率的测量/_chunks/chunk-003.md",
+        "chars": 925
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/人教版/必修三/第十一章-电路及其应用/3-实验：导体电阻率的测量/_chunks/chunk-004.md",
+        "chars": 761
+      }
+    ],
+    "knowledgePoints": [
+      "实验：导体电阻率的测量"
+    ],
+    "conceptAliases": [
+      "被测物体的长度"
+    ]
+  },
+  {
+    "chapter": "第十一章-电路及其应用",
+    "section": "串联电路和并联电路",
+    "sectionPath": "textbooks/人教版/必修三/第十一章-电路及其应用/4-串联电路和并联电路",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/人教版/必修三/第十一章-电路及其应用/4-串联电路和并联电路/_chunks/chunk-001.md",
+        "chars": 611
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/人教版/必修三/第十一章-电路及其应用/4-串联电路和并联电路/_chunks/chunk-002.md",
+        "chars": 665
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/人教版/必修三/第十一章-电路及其应用/4-串联电路和并联电路/_chunks/chunk-003.md",
+        "chars": 801
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/人教版/必修三/第十一章-电路及其应用/4-串联电路和并联电路/_chunks/chunk-004.md",
+        "chars": 974
+      }
+    ],
+    "knowledgePoints": [
+      "串联电路和并联电路",
+      "电势差"
+    ],
+    "conceptAliases": [
+      "串联电路和并联电路",
+      "电势差",
+      "一个电阻"
+    ]
+  },
+  {
+    "chapter": "第十一章-电路及其应用",
+    "section": "实验：练习使用多用电表",
+    "sectionPath": "textbooks/人教版/必修三/第十一章-电路及其应用/5-实验：练习使用多用电表",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/人教版/必修三/第十一章-电路及其应用/5-实验：练习使用多用电表/_chunks/chunk-001.md",
+        "chars": 1166
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/人教版/必修三/第十一章-电路及其应用/5-实验：练习使用多用电表/_chunks/chunk-002.md",
+        "chars": 827
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/人教版/必修三/第十一章-电路及其应用/5-实验：练习使用多用电表/_chunks/chunk-003.md",
+        "chars": 836
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/人教版/必修三/第十一章-电路及其应用/5-实验：练习使用多用电表/_chunks/chunk-004.md",
+        "chars": 912
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/人教版/必修三/第十一章-电路及其应用/5-实验：练习使用多用电表/_chunks/chunk-005.md",
+        "chars": 843
+      }
+    ],
+    "knowledgePoints": [
+      "实验：练习使用多用电表"
+    ],
+    "conceptAliases": []
+  },
+  {
+    "chapter": "第十二章-电能-能量守恒定律",
+    "section": "电路中的能量转化",
+    "sectionPath": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/1-电路中的能量转化",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/1-电路中的能量转化/_chunks/chunk-001.md",
+        "chars": 825
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/1-电路中的能量转化/_chunks/chunk-002.md",
+        "chars": 635
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/1-电路中的能量转化/_chunks/chunk-003.md",
+        "chars": 648
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/1-电路中的能量转化/_chunks/chunk-004.md",
+        "chars": 876
+      }
+    ],
+    "knowledgePoints": [
+      "电路中的能量转化",
+      "电势差"
+    ],
+    "conceptAliases": [
+      "电路中的能量转化",
+      "电势差",
+      "电流通过导体发热的功率"
+    ]
+  },
+  {
+    "chapter": "第十二章-电能-能量守恒定律",
+    "section": "闭合电路的欧姆定律",
+    "sectionPath": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/2-闭合电路的欧姆定律",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/2-闭合电路的欧姆定律/_chunks/chunk-001.md",
+        "chars": 1196
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/2-闭合电路的欧姆定律/_chunks/chunk-002.md",
+        "chars": 1078
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/2-闭合电路的欧姆定律/_chunks/chunk-003.md",
+        "chars": 1057
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/2-闭合电路的欧姆定律/_chunks/chunk-004.md",
+        "chars": 909
+      }
+    ],
+    "knowledgePoints": [
+      "闭合电路的欧姆定律",
+      "电场强度"
+    ],
+    "conceptAliases": [
+      "闭合电路的欧姆定律",
+      "电场强度",
+      "电流的方向",
+      "一个电源"
+    ]
+  },
+  {
+    "chapter": "第十二章-电能-能量守恒定律",
+    "section": "实验：电池电动势和内阻的测量",
+    "sectionPath": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/3-实验：电池电动势和内阻的测量",
+    "chunkCount": 3,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/3-实验：电池电动势和内阻的测量/_chunks/chunk-001.md",
+        "chars": 1180
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/3-实验：电池电动势和内阻的测量/_chunks/chunk-002.md",
+        "chars": 727
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/3-实验：电池电动势和内阻的测量/_chunks/chunk-003.md",
+        "chars": 595
+      }
+    ],
+    "knowledgePoints": [
+      "实验：电池电动势和内阻的测量"
+    ],
+    "conceptAliases": []
+  },
+  {
+    "chapter": "第十二章-电能-能量守恒定律",
+    "section": "能源与可持续发展",
+    "sectionPath": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/4-能源与可持续发展",
+    "chunkCount": 9,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/4-能源与可持续发展/_chunks/chunk-001.md",
+        "chars": 1039
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/4-能源与可持续发展/_chunks/chunk-002.md",
+        "chars": 347
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/4-能源与可持续发展/_chunks/chunk-003.md",
+        "chars": 935
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/4-能源与可持续发展/_chunks/chunk-004.md",
+        "chars": 832
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/4-能源与可持续发展/_chunks/chunk-005.md",
+        "chars": 959
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/4-能源与可持续发展/_chunks/chunk-006.md",
+        "chars": 941
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/4-能源与可持续发展/_chunks/chunk-007.md",
+        "chars": 994
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/4-能源与可持续发展/_chunks/chunk-008.md",
+        "chars": 925
+      },
+      {
+        "name": "chunk-009.md",
+        "path": "textbooks/人教版/必修三/第十二章-电能-能量守恒定律/4-能源与可持续发展/_chunks/chunk-009.md",
+        "chars": 418
+      }
+    ],
+    "knowledgePoints": [
+      "能源与可持续发展",
+      "机械能守恒定律"
+    ],
+    "conceptAliases": [
+      "能源与可持续发展",
+      "机械能守恒定律",
+      "利用"
+    ]
+  },
+  {
+    "chapter": "第十三章-电磁感应与电磁波初步",
+    "section": "磁场 磁感线",
+    "sectionPath": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/1-磁场-磁感线",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/1-磁场-磁感线/_chunks/chunk-001.md",
+        "chars": 738
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/1-磁场-磁感线/_chunks/chunk-002.md",
+        "chars": 653
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/1-磁场-磁感线/_chunks/chunk-003.md",
+        "chars": 718
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/1-磁场-磁感线/_chunks/chunk-004.md",
+        "chars": 686
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/1-磁场-磁感线/_chunks/chunk-005.md",
+        "chars": 811
+      }
+    ],
+    "knowledgePoints": [
+      "磁场-磁感线"
+    ],
+    "conceptAliases": [
+      "磁场-磁感线",
+      "磁感线环绕的方向",
+      "环形导线"
+    ]
+  },
+  {
+    "chapter": "第十三章-电磁感应与电磁波初步",
+    "section": "磁感应强度 磁通量",
+    "sectionPath": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/2-磁感应强度-磁通量",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/2-磁感应强度-磁通量/_chunks/chunk-001.md",
+        "chars": 1001
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/2-磁感应强度-磁通量/_chunks/chunk-002.md",
+        "chars": 1000
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/2-磁感应强度-磁通量/_chunks/chunk-003.md",
+        "chars": 858
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/2-磁感应强度-磁通量/_chunks/chunk-004.md",
+        "chars": 612
+      }
+    ],
+    "knowledgePoints": [
+      "磁感应强度-磁通量",
+      "电场强度",
+      "变压器"
+    ],
+    "conceptAliases": [
+      "磁感应强度-磁通量",
+      "电场强度",
+      "变压器",
+      "地磁偏角"
+    ]
+  },
+  {
+    "chapter": "第十三章-电磁感应与电磁波初步",
+    "section": "电磁感应现象及应用",
+    "sectionPath": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/3-电磁感应现象及应用",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/3-电磁感应现象及应用/_chunks/chunk-001.md",
+        "chars": 715
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/3-电磁感应现象及应用/_chunks/chunk-002.md",
+        "chars": 738
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/3-电磁感应现象及应用/_chunks/chunk-003.md",
+        "chars": 596
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/3-电磁感应现象及应用/_chunks/chunk-004.md",
+        "chars": 1194
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/3-电磁感应现象及应用/_chunks/chunk-005.md",
+        "chars": 556
+      }
+    ],
+    "knowledgePoints": [
+      "电磁感应现象及应用",
+      "变压器"
+    ],
+    "conceptAliases": [
+      "电磁感应现象及应用",
+      "变压器"
+    ]
+  },
+  {
+    "chapter": "第十三章-电磁感应与电磁波初步",
+    "section": "电磁波的发现及应用",
+    "sectionPath": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/4-电磁波的发现及应用",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/4-电磁波的发现及应用/_chunks/chunk-001.md",
+        "chars": 578
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/4-电磁波的发现及应用/_chunks/chunk-002.md",
+        "chars": 720
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/4-电磁波的发现及应用/_chunks/chunk-003.md",
+        "chars": 1038
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/4-电磁波的发现及应用/_chunks/chunk-004.md",
+        "chars": 718
+      }
+    ],
+    "knowledgePoints": [
+      "电磁波的发现及应用"
+    ],
+    "conceptAliases": [
+      "电磁波的发现及应用",
+      "多少",
+      "电磁波谱"
+    ]
+  },
+  {
+    "chapter": "第十三章-电磁感应与电磁波初步",
+    "section": "能量量子化",
+    "sectionPath": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/5-能量量子化",
+    "chunkCount": 11,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/5-能量量子化/_chunks/chunk-001.md",
+        "chars": 383
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/5-能量量子化/_chunks/chunk-002.md",
+        "chars": 852
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/5-能量量子化/_chunks/chunk-003.md",
+        "chars": 561
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/5-能量量子化/_chunks/chunk-004.md",
+        "chars": 1052
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/5-能量量子化/_chunks/chunk-005.md",
+        "chars": 996
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/5-能量量子化/_chunks/chunk-006.md",
+        "chars": 815
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/5-能量量子化/_chunks/chunk-007.md",
+        "chars": 690
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/5-能量量子化/_chunks/chunk-008.md",
+        "chars": 790
+      },
+      {
+        "name": "chunk-009.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/5-能量量子化/_chunks/chunk-009.md",
+        "chars": 855
+      },
+      {
+        "name": "chunk-010.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/5-能量量子化/_chunks/chunk-010.md",
+        "chars": 1074
+      },
+      {
+        "name": "chunk-011.md",
+        "path": "textbooks/人教版/必修三/第十三章-电磁感应与电磁波初步/5-能量量子化/_chunks/chunk-011.md",
+        "chars": 1181
+      }
+    ],
+    "knowledgePoints": [
+      "能量量子化"
+    ],
+    "conceptAliases": [
+      "能量量子化",
+      "由一个个不可分割的能量子"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "chapter": "第3章-交变电流与远距离输电",
+  "sections": [
+    {
+      "sectionDir": "第1节-交变电流的特点",
+      "sectionTitle": "交变电流的特点",
+      "sectionPath": "textbooks/鲁科版/选择性必修二/第3章-交变电流与远距离输电/第1节-交变电流的特点",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第2节-交变电流的产生",
+      "sectionTitle": "交变电流的产生",
+      "sectionPath": "textbooks/鲁科版/选择性必修二/第3章-交变电流与远距离输电/第2节-交变电流的产生",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "第3节-科学探究：变压器",
+      "sectionTitle": "科学探究：变压器",
+      "sectionPath": "textbooks/鲁科版/选择性必修二/第3章-交变电流与远距离输电/第3节-科学探究：变压器",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第4节-电能的远距离输送",
+      "sectionTitle": "电能的远距离输送",
+      "sectionPath": "textbooks/鲁科版/选择性必修二/第3章-交变电流与远距离输电/第4节-电能的远距离输送",
+      "chunkCount": 12
+    }
+  ]
+}

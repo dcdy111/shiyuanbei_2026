@@ -1,0 +1,29 @@
+{
+  "chapter": "第三章-恒定电流",
+  "sections": [
+    {
+      "sectionDir": "第一节-导体的伏安特性曲线",
+      "sectionTitle": "导体的伏安特性曲线",
+      "sectionPath": "textbooks/粤教版/必修三/第三章-恒定电流/第一节-导体的伏安特性曲线",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第二节-决定导体电阻大小的因素",
+      "sectionTitle": "决定导体电阻大小的因素",
+      "sectionPath": "textbooks/粤教版/必修三/第三章-恒定电流/第二节-决定导体电阻大小的因素",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第三节-测量金属丝的电阻率",
+      "sectionTitle": "测量金属丝的电阻率",
+      "sectionPath": "textbooks/粤教版/必修三/第三章-恒定电流/第三节-测量金属丝的电阻率",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第四节-电阻的串联和并联",
+      "sectionTitle": "电阻的串联和并联",
+      "sectionPath": "textbooks/粤教版/必修三/第三章-恒定电流/第四节-电阻的串联和并联",
+      "chunkCount": 7
+    }
+  ]
+}

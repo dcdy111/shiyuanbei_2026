@@ -1,0 +1,35 @@
+{
+  "chapter": "第三章-相互作用力",
+  "sections": [
+    {
+      "sectionDir": "2-摩擦力",
+      "sectionTitle": "摩擦力",
+      "sectionPath": "textbooks/人教版/必修一/第三章-相互作用力/2-摩擦力",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "1-重力与弹力",
+      "sectionTitle": "重力与弹力",
+      "sectionPath": "textbooks/人教版/必修一/第三章-相互作用力/1-重力与弹力",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "3-牛顿第三定律",
+      "sectionTitle": "牛顿第三定律",
+      "sectionPath": "textbooks/人教版/必修一/第三章-相互作用力/3-牛顿第三定律",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "4-力的合成和分解",
+      "sectionTitle": "力的合成和分解",
+      "sectionPath": "textbooks/人教版/必修一/第三章-相互作用力/4-力的合成和分解",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "5-共点力的平衡",
+      "sectionTitle": "共点力的平衡",
+      "sectionPath": "textbooks/人教版/必修一/第三章-相互作用力/5-共点力的平衡",
+      "chunkCount": 6
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "chapter": "第2章-机械振动",
+  "sections": [
+    {
+      "sectionDir": "2-1-简谐运动",
+      "sectionTitle": "简谐运动",
+      "sectionPath": "textbooks/沪科教版/选择性必修一/第2章-机械振动/2-1-简谐运动",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "2-2-物体做简谐运动的原因",
+      "sectionTitle": "物体做简谐运动的原因",
+      "sectionPath": "textbooks/沪科教版/选择性必修一/第2章-机械振动/2-2-物体做简谐运动的原因",
+      "chunkCount": 2
+    },
+    {
+      "sectionDir": "2-3-摆钟的物理原理",
+      "sectionTitle": "摆钟的物理原理",
+      "sectionPath": "textbooks/沪科教版/选择性必修一/第2章-机械振动/2-3-摆钟的物理原理",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "2-4-单摆振动的周期",
+      "sectionTitle": "单摆振动的周期",
+      "sectionPath": "textbooks/沪科教版/选择性必修一/第2章-机械振动/2-4-单摆振动的周期",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "2-5-受迫振动与共振",
+      "sectionTitle": "受迫振动与共振",
+      "sectionPath": "textbooks/沪科教版/选择性必修一/第2章-机械振动/2-5-受迫振动与共振",
+      "chunkCount": 5
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "chapter": "第四章-电磁振荡与电磁波",
+  "sections": [
+    {
+      "sectionDir": "1-电磁振荡",
+      "sectionTitle": "电磁振荡",
+      "sectionPath": "textbooks/人教版/选择性必修二/第四章-电磁振荡与电磁波/1-电磁振荡",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "2-电磁场与电磁波",
+      "sectionTitle": "电磁场与电磁波",
+      "sectionPath": "textbooks/人教版/选择性必修二/第四章-电磁振荡与电磁波/2-电磁场与电磁波",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "3-无线电波的发射和接收",
+      "sectionTitle": "无线电波的发射和接收",
+      "sectionPath": "textbooks/人教版/选择性必修二/第四章-电磁振荡与电磁波/3-无线电波的发射和接收",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "4-电磁波谱",
+      "sectionTitle": "电磁波谱",
+      "sectionPath": "textbooks/人教版/选择性必修二/第四章-电磁振荡与电磁波/4-电磁波谱",
+      "chunkCount": 28
+    }
+  ]
+}

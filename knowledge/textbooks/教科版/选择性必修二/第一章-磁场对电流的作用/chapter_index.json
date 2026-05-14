@@ -1,0 +1,33 @@
+{
+  "chapter": "第一章-磁场对电流的作用",
+  "sections": [
+    {
+      "order": 1,
+      "sectionDir": "1-安培力",
+      "sectionTitle": "安培力",
+      "sectionPath": "教科版/选择性必修二/第一章-磁场对电流的作用/1-安培力",
+      "chunkCount": 3
+    },
+    {
+      "order": 2,
+      "sectionDir": "2-安培力的应用",
+      "sectionTitle": "安培力的应用",
+      "sectionPath": "教科版/选择性必修二/第一章-磁场对电流的作用/2-安培力的应用",
+      "chunkCount": 3
+    },
+    {
+      "order": 3,
+      "sectionDir": "3-洛伦兹力",
+      "sectionTitle": "洛伦兹力",
+      "sectionPath": "教科版/选择性必修二/第一章-磁场对电流的作用/3-洛伦兹力",
+      "chunkCount": 4
+    },
+    {
+      "order": 4,
+      "sectionDir": "4-洛伦兹力的应用",
+      "sectionTitle": "洛伦兹力的应用",
+      "sectionPath": "教科版/选择性必修二/第一章-磁场对电流的作用/4-洛伦兹力的应用",
+      "chunkCount": 7
+    }
+  ]
+}

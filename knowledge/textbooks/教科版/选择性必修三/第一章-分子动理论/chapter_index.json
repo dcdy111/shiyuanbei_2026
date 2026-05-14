@@ -1,0 +1,40 @@
+{
+  "chapter": "第一章-分子动理论",
+  "sections": [
+    {
+      "order": 1,
+      "sectionDir": "1-物体是由大量分子组成的",
+      "sectionTitle": "物体是由大量分子组成的",
+      "sectionPath": "教科版/选择性必修三/第一章-分子动理论/1-物体是由大量分子组成的",
+      "chunkCount": 3
+    },
+    {
+      "order": 2,
+      "sectionDir": "2-实验：用油膜法估测油酸分子的大小",
+      "sectionTitle": "实验：用油膜法估测油酸分子的大小",
+      "sectionPath": "教科版/选择性必修三/第一章-分子动理论/2-实验：用油膜法估测油酸分子的大小",
+      "chunkCount": 3
+    },
+    {
+      "order": 3,
+      "sectionDir": "3-分子的热运动",
+      "sectionTitle": "分子的热运动",
+      "sectionPath": "教科版/选择性必修三/第一章-分子动理论/3-分子的热运动",
+      "chunkCount": 4
+    },
+    {
+      "order": 4,
+      "sectionDir": "4-分子间的相互作用",
+      "sectionTitle": "分子间的相互作用",
+      "sectionPath": "教科版/选择性必修三/第一章-分子动理论/4-分子间的相互作用",
+      "chunkCount": 3
+    },
+    {
+      "order": 5,
+      "sectionDir": "5-分子热运动的统计规律",
+      "sectionTitle": "分子热运动的统计规律",
+      "sectionPath": "教科版/选择性必修三/第一章-分子动理论/5-分子热运动的统计规律",
+      "chunkCount": 5
+    }
+  ]
+}

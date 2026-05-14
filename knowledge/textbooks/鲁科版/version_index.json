@@ -1,0 +1,29 @@
+{
+  "version": "鲁科版",
+  "volumes": [
+    {
+      "volume": "必修一",
+      "sectionDocs": 20
+    },
+    {
+      "volume": "必修三",
+      "sectionDocs": 27
+    },
+    {
+      "volume": "必修二",
+      "sectionDocs": 18
+    },
+    {
+      "volume": "选择性必修一",
+      "sectionDocs": 22
+    },
+    {
+      "volume": "选择性必修三",
+      "sectionDocs": 26
+    },
+    {
+      "volume": "选择性必修二",
+      "sectionDocs": 16
+    }
+  ]
+}

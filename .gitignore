@@ -1,0 +1,42 @@
+# Runtime
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.vendor/
+backend/.env
+
+# Logs and local runtime outputs
+.codex-logs/
+storage/logs/
+backend/*.log
+frontend/*.log
+frontend/build-output.txt
+tmp/
+output/
+
+# Local databases and generated runtime assets
+storage/local_demo.db
+storage/generated/
+storage/uploads/
+storage/generated_textbook_previews/
+
+# Browser/debug artifacts
+.playwright-cli/
+.playwright-mcp/
+frontend/output/
+frontend/output/playwright/
+
+# Dependency/reference repos
+openai-agents-python-main/
+references/
+
+# Frontend deps/build
+frontend/node_modules/
+frontend/dist/
+
+# OS/editor
+.DS_Store
+Thumbs.db

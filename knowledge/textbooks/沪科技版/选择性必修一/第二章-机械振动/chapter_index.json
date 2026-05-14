@@ -1,0 +1,29 @@
+{
+  "chapter": "第二章-机械振动",
+  "sections": [
+    {
+      "sectionDir": "第三节-单摆",
+      "sectionTitle": "单摆",
+      "sectionPath": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第三节-单摆",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "第一节-机械振动-简谐运动",
+      "sectionTitle": "机械振动 简谐运动",
+      "sectionPath": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第一节-机械振动-简谐运动",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第二节-简谐运动的回复力和能量",
+      "sectionTitle": "简谐运动的回复力和能量",
+      "sectionPath": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第二节-简谐运动的回复力和能量",
+      "chunkCount": 8
+    },
+    {
+      "sectionDir": "第四节-受迫振动-共振",
+      "sectionTitle": "受迫振动 共振",
+      "sectionPath": "textbooks/沪科技版/选择性必修一/第二章-机械振动/第四节-受迫振动-共振",
+      "chunkCount": 47
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "chapter": "第3章-圆周运动",
+  "sections": [
+    {
+      "sectionDir": "第1节-匀速圆周运动快慢的描述",
+      "sectionTitle": "匀速圆周运动快慢的描述",
+      "sectionPath": "textbooks/鲁科版/必修二/第3章-圆周运动/第1节-匀速圆周运动快慢的描述",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "第2节-科学探究：向心力",
+      "sectionTitle": "科学探究：向心力",
+      "sectionPath": "textbooks/鲁科版/必修二/第3章-圆周运动/第2节-科学探究：向心力",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第3节-离心现象",
+      "sectionTitle": "离心现象",
+      "sectionPath": "textbooks/鲁科版/必修二/第3章-圆周运动/第3节-离心现象",
+      "chunkCount": 9
+    }
+  ]
+}

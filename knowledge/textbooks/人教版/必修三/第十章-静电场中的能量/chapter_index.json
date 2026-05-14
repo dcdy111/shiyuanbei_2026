@@ -1,0 +1,35 @@
+{
+  "chapter": "第十章-静电场中的能量",
+  "sections": [
+    {
+      "sectionDir": "1-电势能和电势",
+      "sectionTitle": "电势能和电势",
+      "sectionPath": "textbooks/人教版/必修三/第十章-静电场中的能量/1-电势能和电势",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "2-电势差",
+      "sectionTitle": "电势差",
+      "sectionPath": "textbooks/人教版/必修三/第十章-静电场中的能量/2-电势差",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "3-电势差与电场强度的关系",
+      "sectionTitle": "电势差与电场强度的关系",
+      "sectionPath": "textbooks/人教版/必修三/第十章-静电场中的能量/3-电势差与电场强度的关系",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "4-电容器的电容",
+      "sectionTitle": "电容器的电容",
+      "sectionPath": "textbooks/人教版/必修三/第十章-静电场中的能量/4-电容器的电容",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "5-带电粒子在电场中的运动",
+      "sectionTitle": "带电粒子在电场中的运动",
+      "sectionPath": "textbooks/人教版/必修三/第十章-静电场中的能量/5-带电粒子在电场中的运动",
+      "chunkCount": 7
+    }
+  ]
+}

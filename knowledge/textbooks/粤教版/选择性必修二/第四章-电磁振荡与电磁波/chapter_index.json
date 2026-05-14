@@ -1,0 +1,29 @@
+{
+  "chapter": "第四章-电磁振荡与电磁波",
+  "sections": [
+    {
+      "sectionDir": "第一节-电磁振荡",
+      "sectionTitle": "电磁振荡",
+      "sectionPath": "textbooks/粤教版/选择性必修二/第四章-电磁振荡与电磁波/第一节-电磁振荡",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第二节-麦克斯韦电磁场理论",
+      "sectionTitle": "麦克斯韦电磁场理论",
+      "sectionPath": "textbooks/粤教版/选择性必修二/第四章-电磁振荡与电磁波/第二节-麦克斯韦电磁场理论",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第三节-电磁波的发射、传播和接收",
+      "sectionTitle": "电磁波的发射、传播和接收",
+      "sectionPath": "textbooks/粤教版/选择性必修二/第四章-电磁振荡与电磁波/第三节-电磁波的发射、传播和接收",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第四节-电磁波谱",
+      "sectionTitle": "电磁波谱",
+      "sectionPath": "textbooks/粤教版/选择性必修二/第四章-电磁振荡与电磁波/第四节-电磁波谱",
+      "chunkCount": 10
+    }
+  ]
+}

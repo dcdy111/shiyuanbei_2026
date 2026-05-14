@@ -1,0 +1,33 @@
+{
+  "chapter": "第三章-交流电",
+  "sections": [
+    {
+      "order": 1,
+      "sectionDir": "1-交变电流",
+      "sectionTitle": "交变电流",
+      "sectionPath": "教科版/选择性必修二/第三章-交流电/1-交变电流",
+      "chunkCount": 4
+    },
+    {
+      "order": 2,
+      "sectionDir": "2-正弦交变电流的描述",
+      "sectionTitle": "正弦交变电流的描述",
+      "sectionPath": "教科版/选择性必修二/第三章-交流电/2-正弦交变电流的描述",
+      "chunkCount": 4
+    },
+    {
+      "order": 3,
+      "sectionDir": "3-变压器",
+      "sectionTitle": "变压器",
+      "sectionPath": "教科版/选择性必修二/第三章-交流电/3-变压器",
+      "chunkCount": 3
+    },
+    {
+      "order": 4,
+      "sectionDir": "4-电能的传输",
+      "sectionTitle": "电能的传输",
+      "sectionPath": "教科版/选择性必修二/第三章-交流电/4-电能的传输",
+      "chunkCount": 6
+    }
+  ]
+}

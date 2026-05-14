@@ -1,0 +1,28 @@
+{
+  "version": "教科版",
+  "volume": "必修三",
+  "chapter": "_source_chunks",
+  "sections": [
+    "chunk-001.md",
+    "chunk-002.md",
+    "chunk-003.md",
+    "chunk-004.md",
+    "chunk-005.md",
+    "chunk-006.md",
+    "chunk-007.md",
+    "chunk-008.md",
+    "chunk-009.md",
+    "chunk-010.md",
+    "chunk-011.md",
+    "chunk-012.md",
+    "chunk-013.md",
+    "chunk-014.md",
+    "chunk-015.md",
+    "chunk-016.md",
+    "chunk-017.md",
+    "chunk-018.md",
+    "chunk-019.md",
+    "chunk-020.md",
+    "chunk-021.md"
+  ]
+}

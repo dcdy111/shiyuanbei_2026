@@ -1,0 +1,36 @@
+{
+  "version": "人教版",
+  "volume": "选择性必修三",
+  "chapterDirs": [
+    "textbooks/人教版/选择性必修三/第一章-分子动理论",
+    "textbooks/人教版/选择性必修三/第五章-原子核",
+    "textbooks/人教版/选择性必修三/第二章-气体、固体和液体",
+    "textbooks/人教版/选择性必修三/第三章-热力学定律",
+    "textbooks/人教版/选择性必修三/第四章-原子结构和波粒二象性"
+  ],
+  "sectionFiles": [
+    "textbooks/人教版/选择性必修三/第一章-分子动理论/1-分子动理论的基本内容/section.md",
+    "textbooks/人教版/选择性必修三/第一章-分子动理论/2-实验：用油膜法估测油酸分子的大小/section.md",
+    "textbooks/人教版/选择性必修三/第一章-分子动理论/3-分子运动速率分布规律/section.md",
+    "textbooks/人教版/选择性必修三/第一章-分子动理论/4-分子动能和分子势能/section.md",
+    "textbooks/人教版/选择性必修三/第五章-原子核/5-“基本”粒子/section.md",
+    "textbooks/人教版/选择性必修三/第五章-原子核/1-原子核的组成/section.md",
+    "textbooks/人教版/选择性必修三/第五章-原子核/2-放射性元素的衰变/section.md",
+    "textbooks/人教版/选择性必修三/第五章-原子核/3-核力与结合能/section.md",
+    "textbooks/人教版/选择性必修三/第五章-原子核/4-核裂变与核聚变/section.md",
+    "textbooks/人教版/选择性必修三/第二章-气体、固体和液体/4-固体/section.md",
+    "textbooks/人教版/选择性必修三/第二章-气体、固体和液体/5-液体/section.md",
+    "textbooks/人教版/选择性必修三/第二章-气体、固体和液体/1-温度和温标/section.md",
+    "textbooks/人教版/选择性必修三/第二章-气体、固体和液体/2-气体的等温变化/section.md",
+    "textbooks/人教版/选择性必修三/第二章-气体、固体和液体/3-气体的等压变化和等容变化/section.md",
+    "textbooks/人教版/选择性必修三/第三章-热力学定律/1-功、热和内能的改变/section.md",
+    "textbooks/人教版/选择性必修三/第三章-热力学定律/2-热力学第一定律/section.md",
+    "textbooks/人教版/选择性必修三/第三章-热力学定律/3-能量守恒定律/section.md",
+    "textbooks/人教版/选择性必修三/第三章-热力学定律/4-热力学第二定律/section.md",
+    "textbooks/人教版/选择性必修三/第四章-原子结构和波粒二象性/1-普朗克黑体辐射理论/section.md",
+    "textbooks/人教版/选择性必修三/第四章-原子结构和波粒二象性/2-光电效应/section.md",
+    "textbooks/人教版/选择性必修三/第四章-原子结构和波粒二象性/3-原子的核式结构模型/section.md",
+    "textbooks/人教版/选择性必修三/第四章-原子结构和波粒二象性/4-氢原子光谱和玻尔的原子模型/section.md",
+    "textbooks/人教版/选择性必修三/第四章-原子结构和波粒二象性/5-粒子的波动性和量子力学的建立/section.md"
+  ]
+}

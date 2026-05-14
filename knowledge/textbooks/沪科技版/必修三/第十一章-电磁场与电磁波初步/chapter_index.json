@@ -1,0 +1,29 @@
+{
+  "chapter": "第十一章-电磁场与电磁波初步",
+  "sections": [
+    {
+      "sectionDir": "第四节-电磁场与电磁波",
+      "sectionTitle": "电磁场与电磁波",
+      "sectionPath": "textbooks/沪科技版/必修三/第十一章-电磁场与电磁波初步/第四节-电磁场与电磁波",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "第一节-磁现象-磁感线",
+      "sectionTitle": "磁现象 磁感线",
+      "sectionPath": "textbooks/沪科技版/必修三/第十一章-电磁场与电磁波初步/第一节-磁现象-磁感线",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "第二节-电流的磁场-磁感应强度",
+      "sectionTitle": "电流的磁场 磁感应强度",
+      "sectionPath": "textbooks/沪科技版/必修三/第十一章-电磁场与电磁波初步/第二节-电流的磁场-磁感应强度",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第三节-磁通量-电磁感应现象",
+      "sectionTitle": "磁通量 电磁感应现象",
+      "sectionPath": "textbooks/沪科技版/必修三/第十一章-电磁场与电磁波初步/第三节-磁通量-电磁感应现象",
+      "chunkCount": 13
+    }
+  ]
+}

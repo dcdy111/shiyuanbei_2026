@@ -1,0 +1,29 @@
+{
+  "chapter": "第七章-机械能守恒定律",
+  "sections": [
+    {
+      "sectionDir": "第二节-功率",
+      "sectionTitle": "功率",
+      "sectionPath": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第二节-功率",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "第五节-机械能守恒定律",
+      "sectionTitle": "机械能守恒定律",
+      "sectionPath": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第五节-机械能守恒定律",
+      "chunkCount": 14
+    },
+    {
+      "sectionDir": "第四节-重力势能",
+      "sectionTitle": "重力势能",
+      "sectionPath": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第四节-重力势能",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "第三节-动能-动能定理",
+      "sectionTitle": "动能 动能定理",
+      "sectionPath": "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第三节-动能-动能定理",
+      "chunkCount": 13
+    }
+  ]
+}

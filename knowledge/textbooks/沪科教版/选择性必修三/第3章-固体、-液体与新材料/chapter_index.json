@@ -1,0 +1,29 @@
+{
+  "chapter": "第3章-固体、-液体与新材料",
+  "sections": [
+    {
+      "sectionDir": "3-2-液体的表面性质",
+      "sectionTitle": "液体的表面性质",
+      "sectionPath": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-2-液体的表面性质",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "3-1-固体的性质",
+      "sectionTitle": "固体的性质",
+      "sectionPath": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-1-固体的性质",
+      "chunkCount": 9
+    },
+    {
+      "sectionDir": "3-3-液晶与显示器",
+      "sectionTitle": "液晶与显示器",
+      "sectionPath": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-3-液晶与显示器",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "3-4-半导体材料和纳米材料",
+      "sectionTitle": "半导体材料和纳米材料",
+      "sectionPath": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-4-半导体材料和纳米材料",
+      "chunkCount": 8
+    }
+  ]
+}

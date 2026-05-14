@@ -1,0 +1,26 @@
+{
+  "chapter": "第六章-波粒二象性",
+  "sections": [
+    {
+      "order": 1,
+      "sectionDir": "1-量子论初步",
+      "sectionTitle": "量子论初步",
+      "sectionPath": "教科版/选择性必修三/第六章-波粒二象性/1-量子论初步",
+      "chunkCount": 4
+    },
+    {
+      "order": 2,
+      "sectionDir": "2-光电效应",
+      "sectionTitle": "光电效应",
+      "sectionPath": "教科版/选择性必修三/第六章-波粒二象性/2-光电效应",
+      "chunkCount": 5
+    },
+    {
+      "order": 3,
+      "sectionDir": "3-波粒二象性",
+      "sectionTitle": "波粒二象性",
+      "sectionPath": "教科版/选择性必修三/第六章-波粒二象性/3-波粒二象性",
+      "chunkCount": 7
+    }
+  ]
+}

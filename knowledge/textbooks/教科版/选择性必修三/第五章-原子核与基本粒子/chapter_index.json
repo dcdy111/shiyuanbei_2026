@@ -1,0 +1,40 @@
+{
+  "chapter": "第五章-原子核与基本粒子",
+  "sections": [
+    {
+      "order": 1,
+      "sectionDir": "1-原子核的组成",
+      "sectionTitle": "原子核的组成",
+      "sectionPath": "教科版/选择性必修三/第五章-原子核与基本粒子/1-原子核的组成",
+      "chunkCount": 4
+    },
+    {
+      "order": 2,
+      "sectionDir": "2-放射性元素的衰变",
+      "sectionTitle": "放射性元素的衰变",
+      "sectionPath": "教科版/选择性必修三/第五章-原子核与基本粒子/2-放射性元素的衰变",
+      "chunkCount": 3
+    },
+    {
+      "order": 3,
+      "sectionDir": "3-核反应与结合能",
+      "sectionTitle": "核反应与结合能",
+      "sectionPath": "教科版/选择性必修三/第五章-原子核与基本粒子/3-核反应与结合能",
+      "chunkCount": 4
+    },
+    {
+      "order": 4,
+      "sectionDir": "4-核裂变与核聚变",
+      "sectionTitle": "核裂变与核聚变",
+      "sectionPath": "教科版/选择性必修三/第五章-原子核与基本粒子/4-核裂变与核聚变",
+      "chunkCount": 6
+    },
+    {
+      "order": 5,
+      "sectionDir": "5-粒子物理学发展概况",
+      "sectionTitle": "粒子物理学发展概况",
+      "sectionPath": "教科版/选择性必修三/第五章-原子核与基本粒子/5-粒子物理学发展概况",
+      "chunkCount": 8
+    }
+  ]
+}

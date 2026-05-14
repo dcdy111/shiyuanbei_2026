@@ -1,0 +1,23 @@
+{
+  "chapter": "第五章-磁场",
+  "sections": [
+    {
+      "sectionDir": "第一节-安培力",
+      "sectionTitle": "安培力",
+      "sectionPath": "textbooks/沪科技版/选择性必修二/第五章-磁场/第一节-安培力",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第二节-洛伦兹力",
+      "sectionTitle": "洛伦兹力",
+      "sectionPath": "textbooks/沪科技版/选择性必修二/第五章-磁场/第二节-洛伦兹力",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第三节-带电粒子在匀强磁场中的圆周运动",
+      "sectionTitle": "带电粒子在匀强磁场中的圆周运动",
+      "sectionPath": "textbooks/沪科技版/选择性必修二/第五章-磁场/第三节-带电粒子在匀强磁场中的圆周运动",
+      "chunkCount": 8
+    }
+  ]
+}

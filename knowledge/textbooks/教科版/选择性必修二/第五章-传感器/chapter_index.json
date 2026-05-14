@@ -1,0 +1,33 @@
+{
+  "chapter": "第五章-传感器",
+  "sections": [
+    {
+      "order": 1,
+      "sectionDir": "1-认识传感器",
+      "sectionTitle": "认识传感器",
+      "sectionPath": "教科版/选择性必修二/第五章-传感器/1-认识传感器",
+      "chunkCount": 2
+    },
+    {
+      "order": 2,
+      "sectionDir": "2-常见传感器的工作原理",
+      "sectionTitle": "常见传感器的工作原理",
+      "sectionPath": "教科版/选择性必修二/第五章-传感器/2-常见传感器的工作原理",
+      "chunkCount": 4
+    },
+    {
+      "order": 3,
+      "sectionDir": "3-传感器的应用举例",
+      "sectionTitle": "传感器的应用举例",
+      "sectionPath": "教科版/选择性必修二/第五章-传感器/3-传感器的应用举例",
+      "chunkCount": 3
+    },
+    {
+      "order": 4,
+      "sectionDir": "4-自制简单的控制电路",
+      "sectionTitle": "自制简单的控制电路",
+      "sectionPath": "教科版/选择性必修二/第五章-传感器/4-自制简单的控制电路",
+      "chunkCount": 5
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "chapter": "第四章-光及其应用",
+  "sections": [
+    {
+      "sectionDir": "第一节-光的折射定律",
+      "sectionTitle": "光的折射定律",
+      "sectionPath": "textbooks/粤教版/选择性必修一/第四章-光及其应用/第一节-光的折射定律",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第二节-测定介质的折射率",
+      "sectionTitle": "测定介质的折射率",
+      "sectionPath": "textbooks/粤教版/选择性必修一/第四章-光及其应用/第二节-测定介质的折射率",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第三节-光的全反射与光纤技术",
+      "sectionTitle": "光的全反射与光纤技术",
+      "sectionPath": "textbooks/粤教版/选择性必修一/第四章-光及其应用/第三节-光的全反射与光纤技术",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "第四节-光的干涉",
+      "sectionTitle": "光的干涉",
+      "sectionPath": "textbooks/粤教版/选择性必修一/第四章-光及其应用/第四节-光的干涉",
+      "chunkCount": 8
+    },
+    {
+      "sectionDir": "第五节-用双缝干涉实验测定光的波长",
+      "sectionTitle": "用双缝干涉实验测定光的波长",
+      "sectionPath": "textbooks/粤教版/选择性必修一/第四章-光及其应用/第五节-用双缝干涉实验测定光的波长",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "第六节-光的衍射和偏振",
+      "sectionTitle": "光的衍射和偏振",
+      "sectionPath": "textbooks/粤教版/选择性必修一/第四章-光及其应用/第六节-光的衍射和偏振",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第七节-激光",
+      "sectionTitle": "激光",
+      "sectionPath": "textbooks/粤教版/选择性必修一/第四章-光及其应用/第七节-激光",
+      "chunkCount": 9
+    }
+  ]
+}

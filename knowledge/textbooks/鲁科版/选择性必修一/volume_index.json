@@ -1,0 +1,35 @@
+{
+  "version": "鲁科版",
+  "volume": "选择性必修一",
+  "chapterDirs": [
+    "textbooks/鲁科版/选择性必修一/第1章-动量及其守恒定律",
+    "textbooks/鲁科版/选择性必修一/第2章-机械振动",
+    "textbooks/鲁科版/选择性必修一/第3章-机械波",
+    "textbooks/鲁科版/选择性必修一/第4章-光的折射和全反射",
+    "textbooks/鲁科版/选择性必修一/第5章-光的干涉、衍射和偏振"
+  ],
+  "sectionFiles": [
+    "textbooks/鲁科版/选择性必修一/第1章-动量及其守恒定律/第1节-动量和动量定理/section.md",
+    "textbooks/鲁科版/选择性必修一/第1章-动量及其守恒定律/第2节-动量守恒定律及其应用/section.md",
+    "textbooks/鲁科版/选择性必修一/第1章-动量及其守恒定律/第3节-科学验证：动量守恒定律/section.md",
+    "textbooks/鲁科版/选择性必修一/第1章-动量及其守恒定律/第4节-弹性碰撞与非弹性碰撞/section.md",
+    "textbooks/鲁科版/选择性必修一/第2章-机械振动/第1节-简谐运动/section.md",
+    "textbooks/鲁科版/选择性必修一/第2章-机械振动/第2节-振动的描述/section.md",
+    "textbooks/鲁科版/选择性必修一/第2章-机械振动/第3节-单-摆/section.md",
+    "textbooks/鲁科版/选择性必修一/第2章-机械振动/第4节-科学测量：用单摆测量重力加速度/section.md",
+    "textbooks/鲁科版/选择性必修一/第2章-机械振动/第5节-生活中的振动/section.md",
+    "textbooks/鲁科版/选择性必修一/第3章-机械波/第1节-波的形成和描述/section.md",
+    "textbooks/鲁科版/选择性必修一/第3章-机械波/第2节-波的反射和折射/section.md",
+    "textbooks/鲁科版/选择性必修一/第3章-机械波/第3节-波的干涉和衍射/section.md",
+    "textbooks/鲁科版/选择性必修一/第3章-机械波/第4节-多普勒效应及其应用/section.md",
+    "textbooks/鲁科版/选择性必修一/第4章-光的折射和全反射/第1节-光的折射/section.md",
+    "textbooks/鲁科版/选择性必修一/第4章-光的折射和全反射/第2节-科学测量：玻璃的折射率/section.md",
+    "textbooks/鲁科版/选择性必修一/第4章-光的折射和全反射/第3节-光的全反射/section.md",
+    "textbooks/鲁科版/选择性必修一/第4章-光的折射和全反射/第4节-光导纤维及其应用/section.md",
+    "textbooks/鲁科版/选择性必修一/第5章-光的干涉、衍射和偏振/第1节-光的干涉/section.md",
+    "textbooks/鲁科版/选择性必修一/第5章-光的干涉、衍射和偏振/第2节-科学测量：用双缝干涉测光的波长/section.md",
+    "textbooks/鲁科版/选择性必修一/第5章-光的干涉、衍射和偏振/第3节-光的衍射/section.md",
+    "textbooks/鲁科版/选择性必修一/第5章-光的干涉、衍射和偏振/第4节-光的偏振/section.md",
+    "textbooks/鲁科版/选择性必修一/第5章-光的干涉、衍射和偏振/第5节-激光与全息照相/section.md"
+  ]
+}

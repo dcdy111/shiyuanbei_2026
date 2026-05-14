@@ -1,0 +1,35 @@
+{
+  "chapter": "第八章-机械能守恒定律",
+  "sections": [
+    {
+      "sectionDir": "4-机械能守恒定律",
+      "sectionTitle": "机械能守恒定律",
+      "sectionPath": "textbooks/人教版/必修二/第八章-机械能守恒定律/4-机械能守恒定律",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "1-功与功率",
+      "sectionTitle": "功与功率",
+      "sectionPath": "textbooks/人教版/必修二/第八章-机械能守恒定律/1-功与功率",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "2-重力势能",
+      "sectionTitle": "重力势能",
+      "sectionPath": "textbooks/人教版/必修二/第八章-机械能守恒定律/2-重力势能",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "3-动能和动能定理",
+      "sectionTitle": "动能和动能定理",
+      "sectionPath": "textbooks/人教版/必修二/第八章-机械能守恒定律/3-动能和动能定理",
+      "chunkCount": 8
+    },
+    {
+      "sectionDir": "5-实验：验证机械能守恒定律",
+      "sectionTitle": "实验：验证机械能守恒定律",
+      "sectionPath": "textbooks/人教版/必修二/第八章-机械能守恒定律/5-实验：验证机械能守恒定律",
+      "chunkCount": 9
+    }
+  ]
+}

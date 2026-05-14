@@ -1,0 +1,47 @@
+{
+  "chapter": "第九章-静电场",
+  "sections": [
+    {
+      "sectionDir": "第一节-静电现象-电荷",
+      "sectionTitle": "静电现象 电荷",
+      "sectionPath": "textbooks/沪科技版/必修三/第九章-静电场/第一节-静电现象-电荷",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "第二节-电荷的相互作用-库仑定律",
+      "sectionTitle": "电荷的相互作用 库仑定律",
+      "sectionPath": "textbooks/沪科技版/必修三/第九章-静电场/第二节-电荷的相互作用-库仑定律",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第三节-电场力-电场强度",
+      "sectionTitle": "电场力 电场强度",
+      "sectionPath": "textbooks/沪科技版/必修三/第九章-静电场/第三节-电场力-电场强度",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第四节-电势能-电势",
+      "sectionTitle": "电势能 电势",
+      "sectionPath": "textbooks/沪科技版/必修三/第九章-静电场/第四节-电势能-电势",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第五节-带电粒子在电场中的运动",
+      "sectionTitle": "带电粒子在电场中的运动",
+      "sectionPath": "textbooks/沪科技版/必修三/第九章-静电场/第五节-带电粒子在电场中的运动",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第六节-电容-电容器",
+      "sectionTitle": "电容 电容器",
+      "sectionPath": "textbooks/沪科技版/必修三/第九章-静电场/第六节-电容-电容器",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第七节-静电的利用与防范",
+      "sectionTitle": "静电的利用与防范",
+      "sectionPath": "textbooks/沪科技版/必修三/第九章-静电场/第七节-静电的利用与防范",
+      "chunkCount": 6
+    }
+  ]
+}

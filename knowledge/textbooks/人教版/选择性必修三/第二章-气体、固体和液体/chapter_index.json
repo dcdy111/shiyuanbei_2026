@@ -1,0 +1,35 @@
+{
+  "chapter": "第二章-气体、固体和液体",
+  "sections": [
+    {
+      "sectionDir": "4-固体",
+      "sectionTitle": "固体",
+      "sectionPath": "textbooks/人教版/选择性必修三/第二章-气体、固体和液体/4-固体",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "5-液体",
+      "sectionTitle": "液体",
+      "sectionPath": "textbooks/人教版/选择性必修三/第二章-气体、固体和液体/5-液体",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "1-温度和温标",
+      "sectionTitle": "温度和温标",
+      "sectionPath": "textbooks/人教版/选择性必修三/第二章-气体、固体和液体/1-温度和温标",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "2-气体的等温变化",
+      "sectionTitle": "气体的等温变化",
+      "sectionPath": "textbooks/人教版/选择性必修三/第二章-气体、固体和液体/2-气体的等温变化",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "3-气体的等压变化和等容变化",
+      "sectionTitle": "气体的等压变化和等容变化",
+      "sectionPath": "textbooks/人教版/选择性必修三/第二章-气体、固体和液体/3-气体的等压变化和等容变化",
+      "chunkCount": 18
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "chapter": "第2章-匀变速直线运动",
+  "sections": [
+    {
+      "sectionDir": "第1节-速度变化规律",
+      "sectionTitle": "速度变化规律",
+      "sectionPath": "textbooks/鲁科版/必修一/第2章-匀变速直线运动/第1节-速度变化规律",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第2节-位移变化规律",
+      "sectionTitle": "位移变化规律",
+      "sectionPath": "textbooks/鲁科版/必修一/第2章-匀变速直线运动/第2节-位移变化规律",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第3节-实验中的误差和有效数字",
+      "sectionTitle": "实验中的误差和有效数字",
+      "sectionPath": "textbooks/鲁科版/必修一/第2章-匀变速直线运动/第3节-实验中的误差和有效数字",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "第4节-科学测量：做直线运动物体的瞬时速度",
+      "sectionTitle": "科学测量：做直线运动物体的瞬时速度",
+      "sectionPath": "textbooks/鲁科版/必修一/第2章-匀变速直线运动/第4节-科学测量：做直线运动物体的瞬时速度",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "第5节-自由落体运动",
+      "sectionTitle": "自由落体运动",
+      "sectionPath": "textbooks/鲁科版/必修一/第2章-匀变速直线运动/第5节-自由落体运动",
+      "chunkCount": 10
+    }
+  ]
+}

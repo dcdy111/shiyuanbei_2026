@@ -1,0 +1,23 @@
+{
+  "chapter": "第一章-动量",
+  "sections": [
+    {
+      "sectionDir": "第三节-动量守恒定律",
+      "sectionTitle": "动量守恒定律",
+      "sectionPath": "textbooks/沪科技版/选择性必修一/第一章-动量/第三节-动量守恒定律",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "第一节-相互作用中的守恒量-动量",
+      "sectionTitle": "相互作用中的守恒量 动量",
+      "sectionPath": "textbooks/沪科技版/选择性必修一/第一章-动量/第一节-相互作用中的守恒量-动量",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "第二节-物体动量变化的原因-动量定理",
+      "sectionTitle": "物体动量变化的原因 动量定理",
+      "sectionPath": "textbooks/沪科技版/选择性必修一/第一章-动量/第二节-物体动量变化的原因-动量定理",
+      "chunkCount": 14
+    }
+  ]
+}

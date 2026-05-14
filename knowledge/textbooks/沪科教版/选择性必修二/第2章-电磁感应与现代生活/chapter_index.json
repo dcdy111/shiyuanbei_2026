@@ -1,0 +1,41 @@
+{
+  "chapter": "第2章-电磁感应与现代生活",
+  "sections": [
+    {
+      "sectionDir": "2-1-感应电流产生的条件",
+      "sectionTitle": "感应电流产生的条件",
+      "sectionPath": "textbooks/沪科教版/选择性必修二/第2章-电磁感应与现代生活/2-1-感应电流产生的条件",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "2-2-感应电流的方向楞次定律",
+      "sectionTitle": "感应电流的方向楞次定律",
+      "sectionPath": "textbooks/沪科教版/选择性必修二/第2章-电磁感应与现代生活/2-2-感应电流的方向楞次定律",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "2-3-感应电动势的大小法拉第电磁",
+      "sectionTitle": "感应电动势的大小法拉第电磁",
+      "sectionPath": "textbooks/沪科教版/选择性必修二/第2章-电磁感应与现代生活/2-3-感应电动势的大小法拉第电磁",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "2-4-电磁感应的案例分析",
+      "sectionTitle": "电磁感应的案例分析",
+      "sectionPath": "textbooks/沪科教版/选择性必修二/第2章-电磁感应与现代生活/2-4-电磁感应的案例分析",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "2-5-自感现象与日光灯",
+      "sectionTitle": "自感现象与日光灯",
+      "sectionPath": "textbooks/沪科教版/选择性必修二/第2章-电磁感应与现代生活/2-5-自感现象与日光灯",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "2-6-涡流现象与电磁炉",
+      "sectionTitle": "涡流现象与电磁炉",
+      "sectionPath": "textbooks/沪科教版/选择性必修二/第2章-电磁感应与现代生活/2-6-涡流现象与电磁炉",
+      "chunkCount": 7
+    }
+  ]
+}

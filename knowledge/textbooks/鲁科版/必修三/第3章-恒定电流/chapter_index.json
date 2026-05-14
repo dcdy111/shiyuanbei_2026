@@ -1,0 +1,29 @@
+{
+  "chapter": "第3章-恒定电流",
+  "sections": [
+    {
+      "sectionDir": "第3节-电功与电热",
+      "sectionTitle": "电功与电热",
+      "sectionPath": "textbooks/鲁科版/必修三/第3章-恒定电流/第3节-电功与电热",
+      "chunkCount": 16
+    },
+    {
+      "sectionDir": "第4节-串联电路和并联电路",
+      "sectionTitle": "串联电路和并联电路",
+      "sectionPath": "textbooks/鲁科版/必修三/第3章-恒定电流/第4节-串联电路和并联电路",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第5节-科学测量：长度的测量及测量工具的选用",
+      "sectionTitle": "科学测量：长度的测量及测量工具的选用",
+      "sectionPath": "textbooks/鲁科版/必修三/第3章-恒定电流/第5节-科学测量：长度的测量及测量工具的选用",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第6节-科学测量：金属丝的电阻率",
+      "sectionTitle": "科学测量：金属丝的电阻率",
+      "sectionPath": "textbooks/鲁科版/必修三/第3章-恒定电流/第6节-科学测量：金属丝的电阻率",
+      "chunkCount": 6
+    }
+  ]
+}

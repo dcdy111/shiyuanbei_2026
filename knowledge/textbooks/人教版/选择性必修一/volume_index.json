@@ -1,0 +1,33 @@
+{
+  "version": "人教版",
+  "volume": "选择性必修一",
+  "chapterDirs": [
+    "textbooks/人教版/选择性必修一/第一章-动量守恒定律",
+    "textbooks/人教版/选择性必修一/第三章-机械波"
+  ],
+  "sectionFiles": [
+    "textbooks/人教版/选择性必修一/第一章-动量守恒定律/1-动量/section.md",
+    "textbooks/人教版/选择性必修一/第一章-动量守恒定律/3-动量守恒定律/section.md",
+    "textbooks/人教版/选择性必修一/第一章-动量守恒定律/2-动量定理/section.md",
+    "textbooks/人教版/选择性必修一/第一章-动量守恒定律/4-实验：验证动量守恒定律/section.md",
+    "textbooks/人教版/选择性必修一/第一章-动量守恒定律/5-弹性碰撞和非弹性碰撞/section.md",
+    "textbooks/人教版/选择性必修一/第一章-动量守恒定律/6-反冲现象-火箭/section.md",
+    "textbooks/人教版/选择性必修一/第一章-动量守恒定律/1-简谐运动/section.md",
+    "textbooks/人教版/选择性必修一/第一章-动量守恒定律/2-简谐运动的描述/section.md",
+    "textbooks/人教版/选择性必修一/第一章-动量守恒定律/3-简谐运动的回复力和能量/section.md",
+    "textbooks/人教版/选择性必修一/第一章-动量守恒定律/4-单摆/section.md",
+    "textbooks/人教版/选择性必修一/第一章-动量守恒定律/5-实验：用单摆测量重力加速度/section.md",
+    "textbooks/人教版/选择性必修一/第一章-动量守恒定律/6-受迫振动-共振/section.md",
+    "textbooks/人教版/选择性必修一/第三章-机械波/1-波的形成/section.md",
+    "textbooks/人教版/选择性必修一/第三章-机械波/2-波的描述/section.md",
+    "textbooks/人教版/选择性必修一/第三章-机械波/3-波的反射、折射和衍射/section.md",
+    "textbooks/人教版/选择性必修一/第三章-机械波/4-波的干涉/section.md",
+    "textbooks/人教版/选择性必修一/第三章-机械波/5-多普勒效应/section.md",
+    "textbooks/人教版/选择性必修一/第三章-机械波/1-光的折射/section.md",
+    "textbooks/人教版/选择性必修一/第三章-机械波/2-全反射/section.md",
+    "textbooks/人教版/选择性必修一/第三章-机械波/3-光的干涉/section.md",
+    "textbooks/人教版/选择性必修一/第三章-机械波/4-实验：用双缝干涉测量光的波长/section.md",
+    "textbooks/人教版/选择性必修一/第三章-机械波/5-光的衍射/section.md",
+    "textbooks/人教版/选择性必修一/第三章-机械波/6-光的偏振-激光/section.md"
+  ]
+}

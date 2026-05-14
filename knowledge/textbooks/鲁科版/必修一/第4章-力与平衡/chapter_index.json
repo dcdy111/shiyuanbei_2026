@@ -1,0 +1,23 @@
+{
+  "chapter": "第4章-力与平衡",
+  "sections": [
+    {
+      "sectionDir": "第1节-科学探究：力的合成",
+      "sectionTitle": "科学探究：力的合成",
+      "sectionPath": "textbooks/鲁科版/必修一/第4章-力与平衡/第1节-科学探究：力的合成",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第2节-力的分解",
+      "sectionTitle": "力的分解",
+      "sectionPath": "textbooks/鲁科版/必修一/第4章-力与平衡/第2节-力的分解",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第3节-共点力的平衡",
+      "sectionTitle": "共点力的平衡",
+      "sectionPath": "textbooks/鲁科版/必修一/第4章-力与平衡/第3节-共点力的平衡",
+      "chunkCount": 8
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "chapter": "第三章-交变电流",
+  "sections": [
+    {
+      "sectionDir": "1-交变电流",
+      "sectionTitle": "交变电流",
+      "sectionPath": "textbooks/人教版/选择性必修二/第三章-交变电流/1-交变电流",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "2-交变电流的描述",
+      "sectionTitle": "交变电流的描述",
+      "sectionPath": "textbooks/人教版/选择性必修二/第三章-交变电流/2-交变电流的描述",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "3-变压器",
+      "sectionTitle": "变压器",
+      "sectionPath": "textbooks/人教版/选择性必修二/第三章-交变电流/3-变压器",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "4-电能的输送",
+      "sectionTitle": "电能的输送",
+      "sectionPath": "textbooks/人教版/选择性必修二/第三章-交变电流/4-电能的输送",
+      "chunkCount": 7
+    }
+  ]
+}

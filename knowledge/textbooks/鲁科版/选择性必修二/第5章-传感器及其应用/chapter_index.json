@@ -1,0 +1,23 @@
+{
+  "chapter": "第5章-传感器及其应用",
+  "sections": [
+    {
+      "sectionDir": "第1节-常见传感器的工作原理",
+      "sectionTitle": "常见传感器的工作原理",
+      "sectionPath": "textbooks/鲁科版/选择性必修二/第5章-传感器及其应用/第1节-常见传感器的工作原理",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第2节-科学制作：简单的自动控制装置",
+      "sectionTitle": "科学制作：简单的自动控制装置",
+      "sectionPath": "textbooks/鲁科版/选择性必修二/第5章-传感器及其应用/第2节-科学制作：简单的自动控制装置",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "第3节-大显身手的传感器",
+      "sectionTitle": "大显身手的传感器",
+      "sectionPath": "textbooks/鲁科版/选择性必修二/第5章-传感器及其应用/第3节-大显身手的传感器",
+      "chunkCount": 8
+    }
+  ]
+}

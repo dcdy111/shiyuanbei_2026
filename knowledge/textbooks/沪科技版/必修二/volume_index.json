@@ -1,0 +1,30 @@
+{
+  "version": "沪科技版",
+  "volume": "必修二",
+  "chapterDirs": [
+    "textbooks/沪科技版/必修二/第五章-曲线运动",
+    "textbooks/沪科技版/必修二/第六章-万有引力定律",
+    "textbooks/沪科技版/必修二/第七章-机械能守恒定律",
+    "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性"
+  ],
+  "sectionFiles": [
+    "textbooks/沪科技版/必修二/第五章-曲线运动/第一节-曲线运动/section.md",
+    "textbooks/沪科技版/必修二/第五章-曲线运动/第二节-平抛运动/section.md",
+    "textbooks/沪科技版/必修二/第五章-曲线运动/第三节-圆周运动/section.md",
+    "textbooks/沪科技版/必修二/第五章-曲线运动/第四节-向心力-向心加速度/section.md",
+    "textbooks/沪科技版/必修二/第五章-曲线运动/第五节-圆周运动的应用/section.md",
+    "textbooks/沪科技版/必修二/第六章-万有引力定律/第二节-万有引力定律/section.md",
+    "textbooks/沪科技版/必修二/第六章-万有引力定律/第一节-行星的运动/section.md",
+    "textbooks/沪科技版/必修二/第六章-万有引力定律/第三节-万有引力定律的应用/section.md",
+    "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第二节-功率/section.md",
+    "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第五节-机械能守恒定律/section.md",
+    "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第四节-重力势能/section.md",
+    "textbooks/沪科技版/必修二/第七章-机械能守恒定律/第三节-动能-动能定理/section.md",
+    "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/1-了解物体的曲线运动及其条件-，认识平抛运动规律，用线速度、角速度和周期等概/section.md",
+    "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/2-通过实验探究平抛运动和匀速圆周运动的规律/section.md",
+    "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/3-运用运动合成与分解的方法分析生活中的抛体运动-，运用牛顿第二定律分析匀速圆/section.md",
+    "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第一节-牛顿力学的局限性/section.md",
+    "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第二节-相对论初步/section.md",
+    "textbooks/沪科技版/必修二/第八章-牛顿力学的局限性/第三节-宇宙的起源与演化/section.md"
+  ]
+}

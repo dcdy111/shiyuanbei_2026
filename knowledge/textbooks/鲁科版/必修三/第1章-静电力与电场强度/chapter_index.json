@@ -1,0 +1,35 @@
+{
+  "chapter": "第1章-静电力与电场强度",
+  "sections": [
+    {
+      "sectionDir": "第1节-静电的产生及其微观解释",
+      "sectionTitle": "静电的产生及其微观解释",
+      "sectionPath": "textbooks/鲁科版/必修三/第1章-静电力与电场强度/第1节-静电的产生及其微观解释",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第2节-库仑定律",
+      "sectionTitle": "库仑定律",
+      "sectionPath": "textbooks/鲁科版/必修三/第1章-静电力与电场强度/第2节-库仑定律",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第3节-电场与电场强度",
+      "sectionTitle": "电场与电场强度",
+      "sectionPath": "textbooks/鲁科版/必修三/第1章-静电力与电场强度/第3节-电场与电场强度",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第4节-点电荷的电场-匀强电场",
+      "sectionTitle": "点电荷的电场 匀强电场",
+      "sectionPath": "textbooks/鲁科版/必修三/第1章-静电力与电场强度/第4节-点电荷的电场-匀强电场",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第5节-静电的利用与防护",
+      "sectionTitle": "静电的利用与防护",
+      "sectionPath": "textbooks/鲁科版/必修三/第1章-静电力与电场强度/第5节-静电的利用与防护",
+      "chunkCount": 7
+    }
+  ]
+}

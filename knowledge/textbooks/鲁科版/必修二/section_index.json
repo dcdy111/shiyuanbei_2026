@@ -1,0 +1,836 @@
+[
+  {
+    "chapter": "第1章-功和机械能",
+    "section": "机械功",
+    "sectionPath": "textbooks/鲁科版/必修二/第1章-功和机械能/第1节-机械功",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第1节-机械功/_chunks/chunk-001.md",
+        "chars": 898
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第1节-机械功/_chunks/chunk-002.md",
+        "chars": 890
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第1节-机械功/_chunks/chunk-003.md",
+        "chars": 1064
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第1节-机械功/_chunks/chunk-004.md",
+        "chars": 778
+      }
+    ],
+    "knowledgePoints": [
+      "-机械功"
+    ],
+    "conceptAliases": [
+      "机械功",
+      "初中物理中作用力与物体位"
+    ]
+  },
+  {
+    "chapter": "第1章-功和机械能",
+    "section": "功 率",
+    "sectionPath": "textbooks/鲁科版/必修二/第1章-功和机械能/第2节-功-率",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第2节-功-率/_chunks/chunk-001.md",
+        "chars": 601
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第2节-功-率/_chunks/chunk-002.md",
+        "chars": 916
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第2节-功-率/_chunks/chunk-003.md",
+        "chars": 842
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第2节-功-率/_chunks/chunk-004.md",
+        "chars": 1065
+      }
+    ],
+    "knowledgePoints": [
+      "-功-率"
+    ],
+    "conceptAliases": [
+      "功-率"
+    ]
+  },
+  {
+    "chapter": "第1章-功和机械能",
+    "section": "动能和动能定理",
+    "sectionPath": "textbooks/鲁科版/必修二/第1章-功和机械能/第3节-动能和动能定理",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第3节-动能和动能定理/_chunks/chunk-001.md",
+        "chars": 527
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第3节-动能和动能定理/_chunks/chunk-002.md",
+        "chars": 761
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第3节-动能和动能定理/_chunks/chunk-003.md",
+        "chars": 870
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第3节-动能和动能定理/_chunks/chunk-004.md",
+        "chars": 888
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第3节-动能和动能定理/_chunks/chunk-005.md",
+        "chars": 831
+      }
+    ],
+    "knowledgePoints": [
+      "-动能和动能定理",
+      "动能定理"
+    ],
+    "conceptAliases": [
+      "动能和动能定理",
+      "动能定理"
+    ]
+  },
+  {
+    "chapter": "第1章-功和机械能",
+    "section": "势能及其改变",
+    "sectionPath": "textbooks/鲁科版/必修二/第1章-功和机械能/第4节-势能及其改变",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第4节-势能及其改变/_chunks/chunk-001.md",
+        "chars": 533
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第4节-势能及其改变/_chunks/chunk-002.md",
+        "chars": 1023
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第4节-势能及其改变/_chunks/chunk-003.md",
+        "chars": 968
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第4节-势能及其改变/_chunks/chunk-004.md",
+        "chars": 861
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第4节-势能及其改变/_chunks/chunk-005.md",
+        "chars": 405
+      }
+    ],
+    "knowledgePoints": [
+      "-势能及其改变",
+      "重力势能"
+    ],
+    "conceptAliases": [
+      "势能及其改变",
+      "重力势能",
+      "把重力势能转化为动能"
+    ]
+  },
+  {
+    "chapter": "第1章-功和机械能",
+    "section": "科学验证：机械能守恒定律",
+    "sectionPath": "textbooks/鲁科版/必修二/第1章-功和机械能/第5节-科学验证：机械能守恒定律",
+    "chunkCount": 10,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第5节-科学验证：机械能守恒定律/_chunks/chunk-001.md",
+        "chars": 649
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第5节-科学验证：机械能守恒定律/_chunks/chunk-002.md",
+        "chars": 788
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第5节-科学验证：机械能守恒定律/_chunks/chunk-003.md",
+        "chars": 878
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第5节-科学验证：机械能守恒定律/_chunks/chunk-004.md",
+        "chars": 808
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第5节-科学验证：机械能守恒定律/_chunks/chunk-005.md",
+        "chars": 896
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第5节-科学验证：机械能守恒定律/_chunks/chunk-006.md",
+        "chars": 691
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第5节-科学验证：机械能守恒定律/_chunks/chunk-007.md",
+        "chars": 1170
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第5节-科学验证：机械能守恒定律/_chunks/chunk-008.md",
+        "chars": 829
+      },
+      {
+        "name": "chunk-009.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第5节-科学验证：机械能守恒定律/_chunks/chunk-009.md",
+        "chars": 1116
+      },
+      {
+        "name": "chunk-010.md",
+        "path": "textbooks/鲁科版/必修二/第1章-功和机械能/第5节-科学验证：机械能守恒定律/_chunks/chunk-010.md",
+        "chars": 618
+      }
+    ],
+    "knowledgePoints": [
+      "-科学验证：机械能守恒定律",
+      "机械能守恒定律",
+      "动能定理",
+      "重力势能"
+    ],
+    "conceptAliases": [
+      "机械能守恒定律",
+      "动能定理",
+      "重力势能",
+      "更普遍的能量守恒定律"
+    ]
+  },
+  {
+    "chapter": "第2章-抛体运动",
+    "section": "运动的合成与分解",
+    "sectionPath": "textbooks/鲁科版/必修二/第2章-抛体运动/第1节-运动的合成与分解",
+    "chunkCount": 1,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/鲁科版/必修二/第2章-抛体运动/第1节-运动的合成与分解/_chunks/chunk-001.md",
+        "chars": 579
+      }
+    ],
+    "knowledgePoints": [
+      "-运动的合成与分解",
+      "机械能守恒定律",
+      "平抛运动"
+    ],
+    "conceptAliases": [
+      "运动的合成与分解",
+      "机械能守恒定律",
+      "平抛运动"
+    ]
+  },
+  {
+    "chapter": "第2章-抛体运动",
+    "section": "平抛运动",
+    "sectionPath": "textbooks/鲁科版/必修二/第2章-抛体运动/第2节-平抛运动",
+    "chunkCount": 9,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/鲁科版/必修二/第2章-抛体运动/第2节-平抛运动/_chunks/chunk-001.md",
+        "chars": 757
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/鲁科版/必修二/第2章-抛体运动/第2节-平抛运动/_chunks/chunk-002.md",
+        "chars": 765
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/鲁科版/必修二/第2章-抛体运动/第2节-平抛运动/_chunks/chunk-003.md",
+        "chars": 678
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/鲁科版/必修二/第2章-抛体运动/第2节-平抛运动/_chunks/chunk-004.md",
+        "chars": 680
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/鲁科版/必修二/第2章-抛体运动/第2节-平抛运动/_chunks/chunk-005.md",
+        "chars": 1021
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/鲁科版/必修二/第2章-抛体运动/第2节-平抛运动/_chunks/chunk-006.md",
+        "chars": 839
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/鲁科版/必修二/第2章-抛体运动/第2节-平抛运动/_chunks/chunk-007.md",
+        "chars": 683
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/鲁科版/必修二/第2章-抛体运动/第2节-平抛运动/_chunks/chunk-008.md",
+        "chars": 852
+      },
+      {
+        "name": "chunk-009.md",
+        "path": "textbooks/鲁科版/必修二/第2章-抛体运动/第2节-平抛运动/_chunks/chunk-009.md",
+        "chars": 814
+      }
+    ],
+    "knowledgePoints": [
+      "-平抛运动",
+      "平抛运动"
+    ],
+    "conceptAliases": [
+      "平抛运动",
+      "这几个运动的合运动",
+      "物体实际运动的分运",
+      "沿曲线在该点的切线方向",
+      "上述两个分运动的合"
+    ]
+  },
+  {
+    "chapter": "第2章-抛体运动",
+    "section": "科学探究：平抛运动的特点",
+    "sectionPath": "textbooks/鲁科版/必修二/第2章-抛体运动/第3节-科学探究：平抛运动的特点",
+    "chunkCount": 2,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/鲁科版/必修二/第2章-抛体运动/第3节-科学探究：平抛运动的特点/_chunks/chunk-001.md",
+        "chars": 492
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/鲁科版/必修二/第2章-抛体运动/第3节-科学探究：平抛运动的特点/_chunks/chunk-002.md",
+        "chars": 1185
+      }
+    ],
+    "knowledgePoints": [
+      "-科学探究：平抛运动的特点",
+      "平抛运动"
+    ],
+    "conceptAliases": [
+      "平抛运动"
+    ]
+  },
+  {
+    "chapter": "第2章-抛体运动",
+    "section": "生活中的抛体运动",
+    "sectionPath": "textbooks/鲁科版/必修二/第2章-抛体运动/第4节-生活中的抛体运动",
+    "chunkCount": 3,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/鲁科版/必修二/第2章-抛体运动/第4节-生活中的抛体运动/_chunks/chunk-001.md",
+        "chars": 1166
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/鲁科版/必修二/第2章-抛体运动/第4节-生活中的抛体运动/_chunks/chunk-002.md",
+        "chars": 1075
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/鲁科版/必修二/第2章-抛体运动/第4节-生活中的抛体运动/_chunks/chunk-003.md",
+        "chars": 828
+      }
+    ],
+    "knowledgePoints": [
+      "-生活中的抛体运动",
+      "平抛运动",
+      "斜抛运动"
+    ],
+    "conceptAliases": [
+      "生活中的抛体运动",
+      "平抛运动",
+      "斜抛运动"
+    ]
+  },
+  {
+    "chapter": "第3章-圆周运动",
+    "section": "匀速圆周运动快慢的描述",
+    "sectionPath": "textbooks/鲁科版/必修二/第3章-圆周运动/第1节-匀速圆周运动快慢的描述",
+    "chunkCount": 7,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/鲁科版/必修二/第3章-圆周运动/第1节-匀速圆周运动快慢的描述/_chunks/chunk-001.md",
+        "chars": 899
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/鲁科版/必修二/第3章-圆周运动/第1节-匀速圆周运动快慢的描述/_chunks/chunk-002.md",
+        "chars": 601
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/鲁科版/必修二/第3章-圆周运动/第1节-匀速圆周运动快慢的描述/_chunks/chunk-003.md",
+        "chars": 953
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/鲁科版/必修二/第3章-圆周运动/第1节-匀速圆周运动快慢的描述/_chunks/chunk-004.md",
+        "chars": 826
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/鲁科版/必修二/第3章-圆周运动/第1节-匀速圆周运动快慢的描述/_chunks/chunk-005.md",
+        "chars": 567
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/鲁科版/必修二/第3章-圆周运动/第1节-匀速圆周运动快慢的描述/_chunks/chunk-006.md",
+        "chars": 717
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/鲁科版/必修二/第3章-圆周运动/第1节-匀速圆周运动快慢的描述/_chunks/chunk-007.md",
+        "chars": 542
+      }
+    ],
+    "knowledgePoints": [
+      "-匀速圆周运动快慢的描述",
+      "向心力",
+      "向心加速度",
+      "圆周运动"
+    ],
+    "conceptAliases": [
+      "匀速圆周运动快慢的描述",
+      "向心力",
+      "向心加速度",
+      "圆周运动"
+    ]
+  },
+  {
+    "chapter": "第3章-圆周运动",
+    "section": "科学探究：向心力",
+    "sectionPath": "textbooks/鲁科版/必修二/第3章-圆周运动/第2节-科学探究：向心力",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/鲁科版/必修二/第3章-圆周运动/第2节-科学探究：向心力/_chunks/chunk-001.md",
+        "chars": 1187
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/鲁科版/必修二/第3章-圆周运动/第2节-科学探究：向心力/_chunks/chunk-002.md",
+        "chars": 1027
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/鲁科版/必修二/第3章-圆周运动/第2节-科学探究：向心力/_chunks/chunk-003.md",
+        "chars": 1148
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/鲁科版/必修二/第3章-圆周运动/第2节-科学探究：向心力/_chunks/chunk-004.md",
+        "chars": 631
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/鲁科版/必修二/第3章-圆周运动/第2节-科学探究：向心力/_chunks/chunk-005.md",
+        "chars": 631
+      }
+    ],
+    "knowledgePoints": [
+      "-科学探究：向心力",
+      "向心力",
+      "向心加速度",
+      "圆周运动"
+    ],
+    "conceptAliases": [
+      "向心力",
+      "向心加速度",
+      "圆周运动",
+      "绳子的拉力",
+      "小球做圆周运动的原因"
+    ]
+  },
+  {
+    "chapter": "第3章-圆周运动",
+    "section": "离心现象",
+    "sectionPath": "textbooks/鲁科版/必修二/第3章-圆周运动/第3节-离心现象",
+    "chunkCount": 9,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/鲁科版/必修二/第3章-圆周运动/第3节-离心现象/_chunks/chunk-001.md",
+        "chars": 652
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/鲁科版/必修二/第3章-圆周运动/第3节-离心现象/_chunks/chunk-002.md",
+        "chars": 762
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/鲁科版/必修二/第3章-圆周运动/第3节-离心现象/_chunks/chunk-003.md",
+        "chars": 682
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/鲁科版/必修二/第3章-圆周运动/第3节-离心现象/_chunks/chunk-004.md",
+        "chars": 907
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/鲁科版/必修二/第3章-圆周运动/第3节-离心现象/_chunks/chunk-005.md",
+        "chars": 1196
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/鲁科版/必修二/第3章-圆周运动/第3节-离心现象/_chunks/chunk-006.md",
+        "chars": 1033
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/鲁科版/必修二/第3章-圆周运动/第3节-离心现象/_chunks/chunk-007.md",
+        "chars": 677
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/鲁科版/必修二/第3章-圆周运动/第3节-离心现象/_chunks/chunk-008.md",
+        "chars": 1049
+      },
+      {
+        "name": "chunk-009.md",
+        "path": "textbooks/鲁科版/必修二/第3章-圆周运动/第3节-离心现象/_chunks/chunk-009.md",
+        "chars": 650
+      }
+    ],
+    "knowledgePoints": [
+      "-离心现象",
+      "向心力",
+      "圆周运动"
+    ],
+    "conceptAliases": [
+      "离心现象",
+      "向心力",
+      "圆周运动",
+      "坐过山车"
+    ]
+  },
+  {
+    "chapter": "第4章-万有引力定律及航天",
+    "section": "天地力的综合：万有引力定律",
+    "sectionPath": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第1节-天地力的综合：万有引力定律",
+    "chunkCount": 7,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第1节-天地力的综合：万有引力定律/_chunks/chunk-001.md",
+        "chars": 914
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第1节-天地力的综合：万有引力定律/_chunks/chunk-002.md",
+        "chars": 716
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第1节-天地力的综合：万有引力定律/_chunks/chunk-003.md",
+        "chars": 620
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第1节-天地力的综合：万有引力定律/_chunks/chunk-004.md",
+        "chars": 973
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第1节-天地力的综合：万有引力定律/_chunks/chunk-005.md",
+        "chars": 727
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第1节-天地力的综合：万有引力定律/_chunks/chunk-006.md",
+        "chars": 821
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第1节-天地力的综合：万有引力定律/_chunks/chunk-007.md",
+        "chars": 1055
+      }
+    ],
+    "knowledgePoints": [
+      "-天地力的综合：万有引力定律",
+      "第二宇宙速度",
+      "第三宇宙速度",
+      "万有引力定律",
+      "开普勒第一定律",
+      "开普勒第二定律"
+    ],
+    "conceptAliases": [
+      "第二宇宙速度",
+      "第三宇宙速度",
+      "万有引力定律",
+      "开普勒第一定律",
+      "开普勒第二定律",
+      "开普勒第三定律",
+      "向心力",
+      "圆周运动"
+    ]
+  },
+  {
+    "chapter": "第4章-万有引力定律及航天",
+    "section": "万有引力定律的应用",
+    "sectionPath": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第2节-万有引力定律的应用",
+    "chunkCount": 8,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第2节-万有引力定律的应用/_chunks/chunk-001.md",
+        "chars": 554
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第2节-万有引力定律的应用/_chunks/chunk-002.md",
+        "chars": 774
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第2节-万有引力定律的应用/_chunks/chunk-003.md",
+        "chars": 800
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第2节-万有引力定律的应用/_chunks/chunk-004.md",
+        "chars": 640
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第2节-万有引力定律的应用/_chunks/chunk-005.md",
+        "chars": 614
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第2节-万有引力定律的应用/_chunks/chunk-006.md",
+        "chars": 899
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第2节-万有引力定律的应用/_chunks/chunk-007.md",
+        "chars": 734
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第2节-万有引力定律的应用/_chunks/chunk-008.md",
+        "chars": 749
+      }
+    ],
+    "knowledgePoints": [
+      "-万有引力定律的应用",
+      "第一宇宙速度",
+      "第二宇宙速度",
+      "第三宇宙速度",
+      "万有引力定律",
+      "卫星轨道"
+    ],
+    "conceptAliases": [
+      "万有引力定律的应用",
+      "第一宇宙速度",
+      "第二宇宙速度",
+      "第三宇宙速度",
+      "万有引力定律",
+      "卫星轨道",
+      "人造地球卫星或宇宙飞船上",
+      "宇宙航行",
+      "向心力",
+      "圆周运动"
+    ]
+  },
+  {
+    "chapter": "第4章-万有引力定律及航天",
+    "section": "人类对太空的不懈探索",
+    "sectionPath": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第3节-人类对太空的不懈探索",
+    "chunkCount": 8,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第3节-人类对太空的不懈探索/_chunks/chunk-001.md",
+        "chars": 690
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第3节-人类对太空的不懈探索/_chunks/chunk-002.md",
+        "chars": 948
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第3节-人类对太空的不懈探索/_chunks/chunk-003.md",
+        "chars": 917
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第3节-人类对太空的不懈探索/_chunks/chunk-004.md",
+        "chars": 875
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第3节-人类对太空的不懈探索/_chunks/chunk-005.md",
+        "chars": 1154
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第3节-人类对太空的不懈探索/_chunks/chunk-006.md",
+        "chars": 852
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第3节-人类对太空的不懈探索/_chunks/chunk-007.md",
+        "chars": 937
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/鲁科版/必修二/第4章-万有引力定律及航天/第3节-人类对太空的不懈探索/_chunks/chunk-008.md",
+        "chars": 743
+      }
+    ],
+    "knowledgePoints": [
+      "-人类对太空的不懈探索",
+      "万有引力定律",
+      "向心力",
+      "圆周运动"
+    ],
+    "conceptAliases": [
+      "人类对太空的不懈探索",
+      "万有引力定律",
+      "向心力",
+      "圆周运动"
+    ]
+  },
+  {
+    "chapter": "第5章-科学进步无止境",
+    "section": "初识相对论",
+    "sectionPath": "textbooks/鲁科版/必修二/第5章-科学进步无止境/第1节-初识相对论",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/鲁科版/必修二/第5章-科学进步无止境/第1节-初识相对论/_chunks/chunk-001.md",
+        "chars": 976
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/鲁科版/必修二/第5章-科学进步无止境/第1节-初识相对论/_chunks/chunk-002.md",
+        "chars": 666
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/鲁科版/必修二/第5章-科学进步无止境/第1节-初识相对论/_chunks/chunk-003.md",
+        "chars": 1125
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/鲁科版/必修二/第5章-科学进步无止境/第1节-初识相对论/_chunks/chunk-004.md",
+        "chars": 86
+      }
+    ],
+    "knowledgePoints": [
+      "-初识相对论"
+    ],
+    "conceptAliases": [
+      "初识相对论"
+    ]
+  },
+  {
+    "chapter": "第5章-科学进步无止境",
+    "section": "相对论中的神奇时空",
+    "sectionPath": "textbooks/鲁科版/必修二/第5章-科学进步无止境/第2节-相对论中的神奇时空",
+    "chunkCount": 3,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/鲁科版/必修二/第5章-科学进步无止境/第2节-相对论中的神奇时空/_chunks/chunk-001.md",
+        "chars": 685
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/鲁科版/必修二/第5章-科学进步无止境/第2节-相对论中的神奇时空/_chunks/chunk-002.md",
+        "chars": 826
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/鲁科版/必修二/第5章-科学进步无止境/第2节-相对论中的神奇时空/_chunks/chunk-003.md",
+        "chars": 1085
+      }
+    ],
+    "knowledgePoints": [
+      "-相对论中的神奇时空",
+      "光电效应"
+    ],
+    "conceptAliases": [
+      "相对论中的神奇时空",
+      "光电效应",
+      "著名的质能关系式",
+      "著名的曼哈顿计划的起源"
+    ]
+  },
+  {
+    "chapter": "第5章-科学进步无止境",
+    "section": "探索宇宙的奥秘",
+    "sectionPath": "textbooks/鲁科版/必修二/第5章-科学进步无止境/第3节-探索宇宙的奥秘",
+    "chunkCount": 6,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/鲁科版/必修二/第5章-科学进步无止境/第3节-探索宇宙的奥秘/_chunks/chunk-001.md",
+        "chars": 740
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/鲁科版/必修二/第5章-科学进步无止境/第3节-探索宇宙的奥秘/_chunks/chunk-002.md",
+        "chars": 1064
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/鲁科版/必修二/第5章-科学进步无止境/第3节-探索宇宙的奥秘/_chunks/chunk-003.md",
+        "chars": 830
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/鲁科版/必修二/第5章-科学进步无止境/第3节-探索宇宙的奥秘/_chunks/chunk-004.md",
+        "chars": 1093
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/鲁科版/必修二/第5章-科学进步无止境/第3节-探索宇宙的奥秘/_chunks/chunk-005.md",
+        "chars": 1103
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/鲁科版/必修二/第5章-科学进步无止境/第3节-探索宇宙的奥秘/_chunks/chunk-006.md",
+        "chars": 1175
+      }
+    ],
+    "knowledgePoints": [
+      "-探索宇宙的奥秘"
+    ],
+    "conceptAliases": [
+      "探索宇宙的奥秘",
+      "著名",
+      "著名的霍"
+    ]
+  }
+]

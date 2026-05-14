@@ -1,0 +1,29 @@
+{
+  "version": "人教版",
+  "volumes": [
+    {
+      "volume": "必修一",
+      "sectionDocs": 19
+    },
+    {
+      "volume": "必修三",
+      "sectionDocs": 23
+    },
+    {
+      "volume": "必修二",
+      "sectionDocs": 18
+    },
+    {
+      "volume": "选择性必修一",
+      "sectionDocs": 23
+    },
+    {
+      "volume": "选择性必修三",
+      "sectionDocs": 23
+    },
+    {
+      "volume": "选择性必修二",
+      "sectionDocs": 19
+    }
+  ]
+}

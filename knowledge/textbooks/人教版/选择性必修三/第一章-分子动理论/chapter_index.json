@@ -1,0 +1,29 @@
+{
+  "chapter": "第一章-分子动理论",
+  "sections": [
+    {
+      "sectionDir": "1-分子动理论的基本内容",
+      "sectionTitle": "分子动理论的基本内容",
+      "sectionPath": "textbooks/人教版/选择性必修三/第一章-分子动理论/1-分子动理论的基本内容",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "2-实验：用油膜法估测油酸分子的大小",
+      "sectionTitle": "实验：用油膜法估测油酸分子的大小",
+      "sectionPath": "textbooks/人教版/选择性必修三/第一章-分子动理论/2-实验：用油膜法估测油酸分子的大小",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "3-分子运动速率分布规律",
+      "sectionTitle": "分子运动速率分布规律",
+      "sectionPath": "textbooks/人教版/选择性必修三/第一章-分子动理论/3-分子运动速率分布规律",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "4-分子动能和分子势能",
+      "sectionTitle": "分子动能和分子势能",
+      "sectionPath": "textbooks/人教版/选择性必修三/第一章-分子动理论/4-分子动能和分子势能",
+      "chunkCount": 112
+    }
+  ]
+}

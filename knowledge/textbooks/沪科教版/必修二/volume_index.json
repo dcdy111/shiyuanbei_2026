@@ -1,0 +1,31 @@
+{
+  "version": "沪科教版",
+  "volume": "必修二",
+  "chapterDirs": [
+    "textbooks/沪科教版/必修二/第1章-功和机械能",
+    "textbooks/沪科教版/必修二/第2章-抛体运动",
+    "textbooks/沪科教版/必修二/第3章-圆周运动",
+    "textbooks/沪科教版/必修二/第4章-万有引力与航天",
+    "textbooks/沪科教版/必修二/第5章-经典力学的局限性与"
+  ],
+  "sectionFiles": [
+    "textbooks/沪科教版/必修二/第1章-功和机械能/1-1-动能变化跟做功的关系/section.md",
+    "textbooks/沪科教版/必修二/第1章-功和机械能/1-5-机械能守恒定律/section.md",
+    "textbooks/沪科教版/必修二/第1章-功和机械能/1-2-功与功率/section.md",
+    "textbooks/沪科教版/必修二/第1章-功和机械能/1-3-动能定理的应用/section.md",
+    "textbooks/沪科教版/必修二/第1章-功和机械能/1-4-势能的变化与机械功/section.md",
+    "textbooks/沪科教版/必修二/第2章-抛体运动/2-2-平抛运动的规律/section.md",
+    "textbooks/沪科教版/必修二/第2章-抛体运动/2-1-飞机投弹与平抛运动/section.md",
+    "textbooks/沪科教版/必修二/第2章-抛体运动/2-3-斜抛运动/section.md",
+    "textbooks/沪科教版/必修二/第3章-圆周运动/3-2-匀速圆周运动的规律/section.md",
+    "textbooks/沪科教版/必修二/第3章-圆周运动/3-1-怎样描述圆周运动/section.md",
+    "textbooks/沪科教版/必修二/第3章-圆周运动/3-3-圆周运动的案例分析/section.md",
+    "textbooks/沪科教版/必修二/第3章-圆周运动/3-4-离心现象及其应用/section.md",
+    "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-1-从托勒密到开普勒/section.md",
+    "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-2-万有引力定律是怎样发现的/section.md",
+    "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-3-飞出地球去/section.md",
+    "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-1-经典力学的巨大成就和局限性/section.md",
+    "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-2-狭义相对论的基本原理/section.md",
+    "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-3-相对论的时空观与宇宙演化/section.md"
+  ]
+}

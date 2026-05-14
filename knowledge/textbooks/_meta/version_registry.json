@@ -1,0 +1,558 @@
+[
+  {
+    "version": "人教版",
+    "publisher": "人民教育出版社",
+    "coverageFocus": "万有引力与宇宙航行",
+    "sourceDir": "人教版-人民教育出版社",
+    "sourceVolumes": [
+      {
+        "volume": "必修一",
+        "sourceFileName": "普通高中教科书·物理必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理必修 第一册.pdf"
+      },
+      {
+        "volume": "必修二",
+        "sourceFileName": "普通高中教科书·物理必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理必修 第二册.pdf"
+      },
+      {
+        "volume": "必修三",
+        "sourceFileName": "普通高中教科书·物理必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理必修 第三册.pdf"
+      },
+      {
+        "volume": "选择性必修一",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理选择性必修 第一册.pdf"
+      },
+      {
+        "volume": "选择性必修二",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理选择性必修 第二册.pdf"
+      },
+      {
+        "volume": "选择性必修三",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理选择性必修 第三册.pdf"
+      }
+    ],
+    "sourceVolumeCount": 6,
+    "sectionCount": 5,
+    "retrievalTags": [
+      "高中物理",
+      "航天",
+      "万有引力",
+      "宇宙航行",
+      "科学史"
+    ],
+    "volumes": [
+      {
+        "volume": "必修一",
+        "sourceFileName": "普通高中教科书·物理必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理必修 第一册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "必修二",
+        "sourceFileName": "普通高中教科书·物理必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理必修 第二册.pdf",
+        "chapterDirs": [
+          "第七章-万有引力与宇宙航行"
+        ],
+        "sectionFiles": []
+      },
+      {
+        "volume": "必修三",
+        "sourceFileName": "普通高中教科书·物理必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理必修 第三册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "选择性必修一",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理选择性必修 第一册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "选择性必修二",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理选择性必修 第二册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "选择性必修三",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\人教版-人民教育出版社\\普通高中教科书·物理选择性必修 第三册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      }
+    ]
+  },
+  {
+    "version": "教科版",
+    "publisher": "教育科学出版社",
+    "coverageFocus": "万有引力与航天",
+    "sourceDir": "教科版-教育科学出版社",
+    "sourceVolumes": [
+      {
+        "volume": "必修一",
+        "sourceFileName": "普通高中教科书·物理必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理必修 第一册.pdf"
+      },
+      {
+        "volume": "必修二",
+        "sourceFileName": "普通高中教科书·物理必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理必修 第二册.pdf"
+      },
+      {
+        "volume": "必修三",
+        "sourceFileName": "普通高中教科书·物理必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理必修 第三册.pdf"
+      },
+      {
+        "volume": "选择性必修一",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理选择性必修 第一册.pdf"
+      },
+      {
+        "volume": "选择性必修二",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理选择性必修 第二册.pdf"
+      },
+      {
+        "volume": "选择性必修三",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理选择性必修 第三册.pdf"
+      }
+    ],
+    "sourceVolumeCount": 6,
+    "sectionCount": 7,
+    "retrievalTags": [
+      "高中物理",
+      "航天",
+      "万有引力",
+      "宇宙航行",
+      "科学探究"
+    ],
+    "volumes": [
+      {
+        "volume": "必修一",
+        "sourceFileName": "普通高中教科书·物理必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理必修 第一册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "必修二",
+        "sourceFileName": "普通高中教科书·物理必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理必修 第二册.pdf",
+        "chapterDirs": [
+          "第三章-万有引力与航天"
+        ],
+        "sectionFiles": []
+      },
+      {
+        "volume": "必修三",
+        "sourceFileName": "普通高中教科书·物理必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理必修 第三册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "选择性必修一",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理选择性必修 第一册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "选择性必修二",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理选择性必修 第二册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "选择性必修三",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\教科版-教育科学出版社\\普通高中教科书·物理选择性必修 第三册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      }
+    ]
+  },
+  {
+    "version": "沪科技版",
+    "publisher": "上海科学技术出版社",
+    "coverageFocus": "高中物理全册公开教材源",
+    "sourceDir": "沪科技版-上海科学技术出版社",
+    "sourceVolumes": [
+      {
+        "volume": "必修一",
+        "sourceFileName": "普通高中教科书·物理必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理必修 第一册.pdf"
+      },
+      {
+        "volume": "必修二",
+        "sourceFileName": "普通高中教科书·物理必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理必修 第二册.pdf"
+      },
+      {
+        "volume": "必修三",
+        "sourceFileName": "普通高中教科书·物理必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理必修 第三册.pdf"
+      },
+      {
+        "volume": "选择性必修一",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理选择性必修 第一册.pdf"
+      },
+      {
+        "volume": "选择性必修二",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理选择性必修 第二册.pdf"
+      },
+      {
+        "volume": "选择性必修三",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理选择性必修 第三册.pdf"
+      }
+    ],
+    "sourceVolumeCount": 6,
+    "sectionCount": 5,
+    "retrievalTags": [
+      "高中物理",
+      "教材原文",
+      "必修",
+      "选择性必修",
+      "上海科学技术出版社"
+    ],
+    "volumes": [
+      {
+        "volume": "必修一",
+        "sourceFileName": "普通高中教科书·物理必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理必修 第一册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "必修二",
+        "sourceFileName": "普通高中教科书·物理必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理必修 第二册.pdf",
+        "chapterDirs": [
+          "第六章-天体运动与万有引力"
+        ],
+        "sectionFiles": []
+      },
+      {
+        "volume": "必修三",
+        "sourceFileName": "普通高中教科书·物理必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理必修 第三册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "选择性必修一",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理选择性必修 第一册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "选择性必修二",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理选择性必修 第二册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "选择性必修三",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科技版-上海科学技术出版社\\普通高中教科书·物理选择性必修 第三册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      }
+    ]
+  },
+  {
+    "version": "沪科教版",
+    "publisher": "上海科技教育出版社",
+    "coverageFocus": "高中物理全册公开教材源",
+    "sourceDir": "沪科教版-上海科技教育出版社",
+    "sourceVolumes": [
+      {
+        "volume": "必修一",
+        "sourceFileName": "普通高中教科书·物理必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理必修 第一册.pdf"
+      },
+      {
+        "volume": "必修二",
+        "sourceFileName": "普通高中教科书·物理必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理必修 第二册.pdf"
+      },
+      {
+        "volume": "必修三",
+        "sourceFileName": "普通高中教科书·物理必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理必修 第三册.pdf"
+      },
+      {
+        "volume": "选择性必修一",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理选择性必修 第一册.pdf"
+      },
+      {
+        "volume": "选择性必修二",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理选择性必修 第二册.pdf"
+      },
+      {
+        "volume": "选择性必修三",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理选择性必修 第三册.pdf"
+      }
+    ],
+    "sourceVolumeCount": 6,
+    "sectionCount": 0,
+    "retrievalTags": [
+      "高中物理",
+      "教材原文",
+      "必修",
+      "选择性必修",
+      "上海科技教育出版社"
+    ],
+    "volumes": [
+      {
+        "volume": "必修一",
+        "sourceFileName": "普通高中教科书·物理必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理必修 第一册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "必修二",
+        "sourceFileName": "普通高中教科书·物理必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理必修 第二册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "必修三",
+        "sourceFileName": "普通高中教科书·物理必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理必修 第三册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "选择性必修一",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理选择性必修 第一册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "选择性必修二",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理选择性必修 第二册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "选择性必修三",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\沪科教版-上海科技教育出版社\\普通高中教科书·物理选择性必修 第三册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      }
+    ]
+  },
+  {
+    "version": "粤教版",
+    "publisher": "广东教育出版社",
+    "coverageFocus": "万有引力与航天",
+    "sourceDir": "粤教版-广东教育出版社",
+    "sourceVolumes": [
+      {
+        "volume": "必修一",
+        "sourceFileName": "普通高中教科书·物理必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理必修 第一册.pdf"
+      },
+      {
+        "volume": "必修二",
+        "sourceFileName": "普通高中教科书·物理必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理必修 第二册.pdf"
+      },
+      {
+        "volume": "必修三",
+        "sourceFileName": "普通高中教科书·物理必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理必修 第三册.pdf"
+      },
+      {
+        "volume": "选择性必修一",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理选择性必修 第一册.pdf"
+      },
+      {
+        "volume": "选择性必修二",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理选择性必修 第二册.pdf"
+      },
+      {
+        "volume": "选择性必修三",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理选择性必修 第三册.pdf"
+      }
+    ],
+    "sourceVolumeCount": 6,
+    "sectionCount": 8,
+    "retrievalTags": [
+      "高中物理",
+      "航天",
+      "万有引力",
+      "宇宙航行",
+      "科学方法"
+    ],
+    "volumes": [
+      {
+        "volume": "必修一",
+        "sourceFileName": "普通高中教科书·物理必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理必修 第一册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "必修二",
+        "sourceFileName": "普通高中教科书·物理必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理必修 第二册.pdf",
+        "chapterDirs": [
+          "第三章-万有引力与航天"
+        ],
+        "sectionFiles": []
+      },
+      {
+        "volume": "必修三",
+        "sourceFileName": "普通高中教科书·物理必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理必修 第三册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "选择性必修一",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理选择性必修 第一册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "选择性必修二",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理选择性必修 第二册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "选择性必修三",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\粤教版-广东教育出版社\\普通高中教科书·物理选择性必修 第三册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      }
+    ]
+  },
+  {
+    "version": "鲁科版",
+    "publisher": "山东科学技术出版社",
+    "coverageFocus": "万有引力定律及航天",
+    "sourceDir": "鲁科版-山东科学技术出版社",
+    "sourceVolumes": [
+      {
+        "volume": "必修一",
+        "sourceFileName": "普通高中教科书·物理必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理必修 第一册.pdf"
+      },
+      {
+        "volume": "必修二",
+        "sourceFileName": "普通高中教科书·物理必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理必修 第二册.pdf"
+      },
+      {
+        "volume": "必修三",
+        "sourceFileName": "普通高中教科书·物理必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理必修 第三册.pdf"
+      },
+      {
+        "volume": "选择性必修一",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理选择性必修 第一册.pdf"
+      },
+      {
+        "volume": "选择性必修二",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理选择性必修 第二册.pdf"
+      },
+      {
+        "volume": "选择性必修三",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理选择性必修 第三册.pdf"
+      }
+    ],
+    "sourceVolumeCount": 6,
+    "sectionCount": 9,
+    "retrievalTags": [
+      "高中物理",
+      "航天",
+      "万有引力",
+      "宇宙航行",
+      "时代价值"
+    ],
+    "volumes": [
+      {
+        "volume": "必修一",
+        "sourceFileName": "普通高中教科书·物理必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理必修 第一册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "必修二",
+        "sourceFileName": "普通高中教科书·物理必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理必修 第二册.pdf",
+        "chapterDirs": [
+          "第四章-万有引力定律及航天"
+        ],
+        "sectionFiles": []
+      },
+      {
+        "volume": "必修三",
+        "sourceFileName": "普通高中教科书·物理必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理必修 第三册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "选择性必修一",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第一册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理选择性必修 第一册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "选择性必修二",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第二册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理选择性必修 第二册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      },
+      {
+        "volume": "选择性必修三",
+        "sourceFileName": "普通高中教科书·物理选择性必修 第三册.pdf",
+        "sourcePath": "D:\\桌面\\大二比赛\\师元杯-2026\\materials\\textbooks\\鲁科版-山东科学技术出版社\\普通高中教科书·物理选择性必修 第三册.pdf",
+        "chapterDirs": [],
+        "sectionFiles": []
+      }
+    ]
+  }
+]

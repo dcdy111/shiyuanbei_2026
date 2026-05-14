@@ -1,0 +1,23 @@
+{
+  "chapter": "第3章-电路",
+  "sections": [
+    {
+      "sectionDir": "3-1-多用电表",
+      "sectionTitle": "多用电表",
+      "sectionPath": "textbooks/沪科教版/必修三/第3章-电路/3-1-多用电表",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "3-2-电流、-电压和电阻",
+      "sectionTitle": "电流、 电压和电阻",
+      "sectionPath": "textbooks/沪科教版/必修三/第3章-电路/3-2-电流、-电压和电阻",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "3-3-影响电阻的因素",
+      "sectionTitle": "影响电阻的因素",
+      "sectionPath": "textbooks/沪科教版/必修三/第3章-电路/3-3-影响电阻的因素",
+      "chunkCount": 6
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+/* ===== 教师端侧边栏 ===== */
+.sidebar-teacher {
+  background: rgba(249, 251, 252, 0.76);
+  backdrop-filter: blur(24px);
+  border-right: 1px solid rgba(255, 255, 255, 0.72);
+  color: var(--text-strong);
+}
+
+.sidebar-teacher .sidebar-logo {
+  color: var(--text-strong);
+  border-bottom: 1px solid rgba(18, 42, 64, 0.08);
+  padding: 24px 20px 18px;
+}
+
+.sidebar-teacher .sidebar-item {
+  color: var(--text-soft);
+  transition: background var(--transition-fast), color var(--transition-fast), transform var(--transition-fast);
+}
+
+.sidebar-teacher .sidebar-item:hover {
+  background: rgba(31, 111, 178, 0.06);
+  color: var(--text-strong);
+}
+
+.sidebar-teacher .sidebar-item.active {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.84), rgba(244, 248, 251, 0.88));
+  color: var(--text-strong);
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.7), 0 10px 22px rgba(16, 34, 53, 0.06);
+}
+
+.sidebar-teacher .sidebar-logout:hover {
+  background: rgba(183, 70, 70, 0.08);
+  color: #b74646;
+}
+
+/* ===== 学生端侧边栏 ===== */
+.sidebar-student {
+  background:
+    linear-gradient(180deg, rgba(11, 19, 30, 0.96), rgba(8, 16, 26, 0.94));
+  border-right: 1px solid rgba(255,255,255,0.08);
+  color: var(--student-text);
+  backdrop-filter: blur(18px);
+}
+
+.sidebar-student .sidebar-logo {
+  color: var(--student-text);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  padding: 24px 20px 18px;
+}
+
+.sidebar-student .sidebar-item {
+  color: var(--student-text-soft);
+  transition: background var(--transition-fast), color var(--transition-fast), transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.sidebar-student .sidebar-item:hover {
+  background: rgba(255,255,255,0.06);
+  color: var(--student-text);
+}
+
+.sidebar-student .sidebar-item.active {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.05));
+  color: #f5f7fa;
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.08);
+}
+
+.sidebar-student .sidebar-logout:hover {
+  background: rgba(239, 68, 68, 0.15);
+  color: #fc8181;
+}
+
+/* ===== 共享样式 ===== */
+.sidebar {
+  width: var(--nav-width);
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  z-index: 100;
+}
+
+.sidebar-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.sidebar-logo-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.sidebar-logo-title {
+  font-size: 15px;
+  line-height: 1.2;
+}
+
+.sidebar-logo-sub {
+  font-size: 11px;
+  font-weight: 400;
+  opacity: 0.7;
+}
+
+.sidebar-nav {
+  flex: 1;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  overflow-y: auto;
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  text-decoration: none;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  background: none;
+  width: 100%;
+  text-align: left;
+}
+
+.sidebar-footer {
+  padding: 12px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+@media (max-width: 960px) {
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: sticky;
+    top: 0;
+    z-index: 120;
+    display: block;
+  }
+
+  .sidebar-nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    overflow: visible;
+    padding: 0 12px 10px;
+    gap: 8px;
+    flex: none;
+  }
+
+  .sidebar-item {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .sidebar-footer {
+    border-top: 0;
+    padding: 0 12px 12px;
+  }
+}
+
+@media (max-width: 640px) {
+  .sidebar-logo {
+    padding: 16px 16px 12px;
+  }
+
+  .sidebar-nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 0 16px 10px;
+  }
+
+  .sidebar-footer {
+    padding: 0 16px 12px;
+  }
+}

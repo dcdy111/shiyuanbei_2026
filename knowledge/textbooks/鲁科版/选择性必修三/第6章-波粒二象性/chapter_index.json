@@ -1,0 +1,35 @@
+{
+  "chapter": "第6章-波粒二象性",
+  "sections": [
+    {
+      "sectionDir": "第1节-光电效应及其解释",
+      "sectionTitle": "光电效应及其解释",
+      "sectionPath": "textbooks/鲁科版/选择性必修三/第6章-波粒二象性/第1节-光电效应及其解释",
+      "chunkCount": 10
+    },
+    {
+      "sectionDir": "第2节-实物粒子的波粒二象性",
+      "sectionTitle": "实物粒子的波粒二象性",
+      "sectionPath": "textbooks/鲁科版/选择性必修三/第6章-波粒二象性/第2节-实物粒子的波粒二象性",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "第2节-科学测量：用油膜法估",
+      "sectionTitle": "科学测量：用油膜法估",
+      "sectionPath": "textbooks/鲁科版/选择性必修三/第6章-波粒二象性/第2节-科学测量：用油膜法估",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "第3节-气体分子速率分布的统",
+      "sectionTitle": "气体分子速率分布的统",
+      "sectionPath": "textbooks/鲁科版/选择性必修三/第6章-波粒二象性/第3节-气体分子速率分布的统",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "第4节-科学探究：气体压强与",
+      "sectionTitle": "科学探究：气体压强与",
+      "sectionPath": "textbooks/鲁科版/选择性必修三/第6章-波粒二象性/第4节-科学探究：气体压强与",
+      "chunkCount": 8
+    }
+  ]
+}

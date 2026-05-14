@@ -1,0 +1,29 @@
+{
+  "chapter": "第2章-电场的性质",
+  "sections": [
+    {
+      "sectionDir": "2-1-电场强度",
+      "sectionTitle": "电场强度",
+      "sectionPath": "textbooks/沪科教版/必修三/第2章-电场的性质/2-1-电场强度",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "2-2-电场力做功的特点-电势能",
+      "sectionTitle": "电场力做功的特点 电势能",
+      "sectionPath": "textbooks/沪科教版/必修三/第2章-电场的性质/2-2-电场力做功的特点-电势能",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "2-3-电势-电荷在电场中的运动",
+      "sectionTitle": "电势 电荷在电场中的运动",
+      "sectionPath": "textbooks/沪科教版/必修三/第2章-电场的性质/2-3-电势-电荷在电场中的运动",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "2-4-电容器-电容",
+      "sectionTitle": "电容器 电容",
+      "sectionPath": "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容",
+      "chunkCount": 81
+    }
+  ]
+}

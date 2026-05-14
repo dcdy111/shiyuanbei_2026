@@ -1,0 +1,35 @@
+{
+  "chapter": "第1章-分子动理论与气体实验定律",
+  "sections": [
+    {
+      "sectionDir": "第1节-分子动理论的基本观点",
+      "sectionTitle": "分子动理论的基本观点",
+      "sectionPath": "textbooks/鲁科版/选择性必修三/第1章-分子动理论与气体实验定律/第1节-分子动理论的基本观点",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第2节-科学测量：用油膜法估测油酸分子的大小",
+      "sectionTitle": "科学测量：用油膜法估测油酸分子的大小",
+      "sectionPath": "textbooks/鲁科版/选择性必修三/第1章-分子动理论与气体实验定律/第2节-科学测量：用油膜法估测油酸分子的大小",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "第3节-气体分子速率分布的统计规律",
+      "sectionTitle": "气体分子速率分布的统计规律",
+      "sectionPath": "textbooks/鲁科版/选择性必修三/第1章-分子动理论与气体实验定律/第3节-气体分子速率分布的统计规律",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "第4节-科学探究：气体压强与体积的关系",
+      "sectionTitle": "科学探究：气体压强与体积的关系",
+      "sectionPath": "textbooks/鲁科版/选择性必修三/第1章-分子动理论与气体实验定律/第4节-科学探究：气体压强与体积的关系",
+      "chunkCount": 2
+    },
+    {
+      "sectionDir": "第5节-气体实验定律",
+      "sectionTitle": "气体实验定律",
+      "sectionPath": "textbooks/鲁科版/选择性必修三/第1章-分子动理论与气体实验定律/第5节-气体实验定律",
+      "chunkCount": 12
+    }
+  ]
+}

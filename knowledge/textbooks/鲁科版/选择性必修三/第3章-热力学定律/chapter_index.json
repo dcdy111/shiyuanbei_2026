@@ -1,0 +1,29 @@
+{
+  "chapter": "第3章-热力学定律",
+  "sections": [
+    {
+      "sectionDir": "第1节-热力学第一定律",
+      "sectionTitle": "热力学第一定律",
+      "sectionPath": "textbooks/鲁科版/选择性必修三/第3章-热力学定律/第1节-热力学第一定律",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第2节-能量的转化与守恒",
+      "sectionTitle": "能量的转化与守恒",
+      "sectionPath": "textbooks/鲁科版/选择性必修三/第3章-热力学定律/第2节-能量的转化与守恒",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第3节-热力学第二定律",
+      "sectionTitle": "热力学第二定律",
+      "sectionPath": "textbooks/鲁科版/选择性必修三/第3章-热力学定律/第3节-热力学第二定律",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第4节-熵系统无序程度的量度",
+      "sectionTitle": "熵系统无序程度的量度",
+      "sectionPath": "textbooks/鲁科版/选择性必修三/第3章-热力学定律/第4节-熵系统无序程度的量度",
+      "chunkCount": 8
+    }
+  ]
+}

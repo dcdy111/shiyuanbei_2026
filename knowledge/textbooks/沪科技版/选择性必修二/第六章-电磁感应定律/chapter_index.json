@@ -1,0 +1,17 @@
+{
+  "chapter": "第六章-电磁感应定律",
+  "sections": [
+    {
+      "sectionDir": "第一节-楞次定律",
+      "sectionTitle": "楞次定律",
+      "sectionPath": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第一节-楞次定律",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "第二节-法拉第电磁感应定律",
+      "sectionTitle": "法拉第电磁感应定律",
+      "sectionPath": "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第二节-法拉第电磁感应定律",
+      "chunkCount": 14
+    }
+  ]
+}

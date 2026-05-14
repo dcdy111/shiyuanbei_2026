@@ -1,0 +1,23 @@
+{
+  "chapter": "第4章-万有引力与航天",
+  "sections": [
+    {
+      "sectionDir": "4-1-从托勒密到开普勒",
+      "sectionTitle": "从托勒密到开普勒",
+      "sectionPath": "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-1-从托勒密到开普勒",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "4-2-万有引力定律是怎样发现的",
+      "sectionTitle": "万有引力定律是怎样发现的",
+      "sectionPath": "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-2-万有引力定律是怎样发现的",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "4-3-飞出地球去",
+      "sectionTitle": "飞出地球去",
+      "sectionPath": "textbooks/沪科教版/必修二/第4章-万有引力与航天/4-3-飞出地球去",
+      "chunkCount": 7
+    }
+  ]
+}

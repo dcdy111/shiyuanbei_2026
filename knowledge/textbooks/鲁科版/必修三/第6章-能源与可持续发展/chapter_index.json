@@ -1,0 +1,23 @@
+{
+  "chapter": "第6章-能源与可持续发展",
+  "sections": [
+    {
+      "sectionDir": "第1节-能量的多种形式",
+      "sectionTitle": "能量的多种形式",
+      "sectionPath": "textbooks/鲁科版/必修三/第6章-能源与可持续发展/第1节-能量的多种形式",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第2节-能量的转化与守恒",
+      "sectionTitle": "能量的转化与守恒",
+      "sectionPath": "textbooks/鲁科版/必修三/第6章-能源与可持续发展/第2节-能量的转化与守恒",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "第3节-珍惜大自然",
+      "sectionTitle": "珍惜大自然",
+      "sectionPath": "textbooks/鲁科版/必修三/第6章-能源与可持续发展/第3节-珍惜大自然",
+      "chunkCount": 6
+    }
+  ]
+}

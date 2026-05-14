@@ -1,0 +1,29 @@
+{
+  "chapter": "第七章-电磁感应定律的应用",
+  "sections": [
+    {
+      "sectionDir": "第三节-变压器",
+      "sectionTitle": "变压器",
+      "sectionPath": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第三节-变压器",
+      "chunkCount": 2
+    },
+    {
+      "sectionDir": "第二节-交变电流",
+      "sectionTitle": "交变电流",
+      "sectionPath": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第二节-交变电流",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "第一节-自感现象和涡流现象",
+      "sectionTitle": "自感现象和涡流现象",
+      "sectionPath": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第一节-自感现象和涡流现象",
+      "chunkCount": 14
+    },
+    {
+      "sectionDir": "第四节-发电机和电动机",
+      "sectionTitle": "发电机和电动机",
+      "sectionPath": "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第四节-发电机和电动机",
+      "chunkCount": 5
+    }
+  ]
+}

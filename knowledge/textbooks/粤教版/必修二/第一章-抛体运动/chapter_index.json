@@ -1,0 +1,29 @@
+{
+  "chapter": "第一章-抛体运动",
+  "sections": [
+    {
+      "sectionDir": "第一节-曲线运动",
+      "sectionTitle": "曲线运动",
+      "sectionPath": "textbooks/粤教版/必修二/第一章-抛体运动/第一节-曲线运动",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第二节-运动的合成与分解",
+      "sectionTitle": "运动的合成与分解",
+      "sectionPath": "textbooks/粤教版/必修二/第一章-抛体运动/第二节-运动的合成与分解",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第三节-平抛运动",
+      "sectionTitle": "平抛运动",
+      "sectionPath": "textbooks/粤教版/必修二/第一章-抛体运动/第三节-平抛运动",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第四节-生活和生产中的抛体运动",
+      "sectionTitle": "生活和生产中的抛体运动",
+      "sectionPath": "textbooks/粤教版/必修二/第一章-抛体运动/第四节-生活和生产中的抛体运动",
+      "chunkCount": 7
+    }
+  ]
+}

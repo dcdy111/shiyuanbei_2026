@@ -1,0 +1,29 @@
+{
+  "chapter": "第6章-波粒二象性",
+  "sections": [
+    {
+      "sectionDir": "6-1-光电效应现象",
+      "sectionTitle": "光电效应现象",
+      "sectionPath": "textbooks/沪科教版/选择性必修三/第6章-波粒二象性/6-1-光电效应现象",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "6-3-光的波粒二象性",
+      "sectionTitle": "光的波粒二象性",
+      "sectionPath": "textbooks/沪科教版/选择性必修三/第6章-波粒二象性/6-3-光的波粒二象性",
+      "chunkCount": 2
+    },
+    {
+      "sectionDir": "6-4-实物粒子具有波动性",
+      "sectionTitle": "实物粒子具有波动性",
+      "sectionPath": "textbooks/沪科教版/选择性必修三/第6章-波粒二象性/6-4-实物粒子具有波动性",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "6-2-光电效应的理论解释",
+      "sectionTitle": "光电效应的理论解释",
+      "sectionPath": "textbooks/沪科教版/选择性必修三/第6章-波粒二象性/6-2-光电效应的理论解释",
+      "chunkCount": 4
+    }
+  ]
+}

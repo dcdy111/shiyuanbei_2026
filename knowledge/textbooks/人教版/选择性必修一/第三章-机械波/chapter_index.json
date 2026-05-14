@@ -1,0 +1,71 @@
+{
+  "chapter": "第三章-机械波",
+  "sections": [
+    {
+      "sectionDir": "1-波的形成",
+      "sectionTitle": "波的形成",
+      "sectionPath": "textbooks/人教版/选择性必修一/第三章-机械波/1-波的形成",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "2-波的描述",
+      "sectionTitle": "波的描述",
+      "sectionPath": "textbooks/人教版/选择性必修一/第三章-机械波/2-波的描述",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "3-波的反射、折射和衍射",
+      "sectionTitle": "波的反射、折射和衍射",
+      "sectionPath": "textbooks/人教版/选择性必修一/第三章-机械波/3-波的反射、折射和衍射",
+      "chunkCount": 2
+    },
+    {
+      "sectionDir": "4-波的干涉",
+      "sectionTitle": "波的干涉",
+      "sectionPath": "textbooks/人教版/选择性必修一/第三章-机械波/4-波的干涉",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "5-多普勒效应",
+      "sectionTitle": "多普勒效应",
+      "sectionPath": "textbooks/人教版/选择性必修一/第三章-机械波/5-多普勒效应",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "1-光的折射",
+      "sectionTitle": "光的折射",
+      "sectionPath": "textbooks/人教版/选择性必修一/第三章-机械波/1-光的折射",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "2-全反射",
+      "sectionTitle": "全反射",
+      "sectionPath": "textbooks/人教版/选择性必修一/第三章-机械波/2-全反射",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "3-光的干涉",
+      "sectionTitle": "光的干涉",
+      "sectionPath": "textbooks/人教版/选择性必修一/第三章-机械波/3-光的干涉",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "4-实验：用双缝干涉测量光的波长",
+      "sectionTitle": "实验：用双缝干涉测量光的波长",
+      "sectionPath": "textbooks/人教版/选择性必修一/第三章-机械波/4-实验：用双缝干涉测量光的波长",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "5-光的衍射",
+      "sectionTitle": "光的衍射",
+      "sectionPath": "textbooks/人教版/选择性必修一/第三章-机械波/5-光的衍射",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "6-光的偏振-激光",
+      "sectionTitle": "光的偏振 激光",
+      "sectionPath": "textbooks/人教版/选择性必修一/第三章-机械波/6-光的偏振-激光",
+      "chunkCount": 11
+    }
+  ]
+}

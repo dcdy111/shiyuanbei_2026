@@ -1,0 +1,687 @@
+[
+  {
+    "page": 1,
+    "chars": 154,
+    "preview": "普通高中教科书\n物 理物 理\n普 通 高 中 教 科 书\n广东教育出版社 选择性必修 \n第一册\n广东教育出版社\n W U L I\n选择性必修\n第一册\n批准文号：粤发改价格［2017］434号 举报电话:12315\n 定价：10.05元\nč\u0012\u0013\u0014\u0012\u0016Ď\u000fJOEE\u0001\u0001\u0001\u0012 \u0013\u0011\u0013\u0011\u0010\u0012\u0013\u0010\u0012\u0011\u0001\u0001\u0001༯໶\u0016\u001b\u0011\u001a"
+  },
+  {
+    "page": 3,
+    "chars": 787,
+    "preview": "图书在版编目(CIP)数据\n 物理：选择性必修．第一册 / 熊建文主编．—广州：广东\n教育出版社，2020.2（2021.12重印）\n 普通高中教科书\n ISBN 978-7-5548-2981-3\n Ⅰ. ①物… Ⅱ. ①熊… Ⅲ. ①中学物理课—高中—教材\nⅣ. ①G634.71\n 中国版本图书馆CIP数据核字（2019）第187548号\n 编 写 单 位  广东教育出版社\n \n主 编 熊 建"
+  },
+  {
+    "page": 4,
+    "chars": 1009,
+    "preview": ". 1 .\n \n欢迎进入《物理》选择性必修第一册的学习.\n本册将在必修课的基础上，学习较为复杂的物质相互作用和运动以及这些复杂运动所\n涉及的能量与运动形式的物理规律.\n我们在必修课学习的作用力较为简单，大小与方向至少有一个恒定. 本册将学习一种\n力的大小随时间无规则变化的物体相互作用——碰撞，以及力的大小和方向都随时间变化\n的物体运动——振动. 碰撞过程的作用力大但不恒定；产生振动的力（回复力）的"
+  },
+  {
+    "page": 5,
+    "chars": 222,
+    "preview": ". 2 .\n果，反思自己的学习情况．\n学习物理，不仅是为了记住物理概念和认识物理规律，而且是为了帮助我们形成正确\n的物理观念，指导我们认识自然万物；培养科学思维，辩证地分析实际生产和生活中遇到\n的问题；学会科学探究的方法，培养基于观察和实验探究自然规律的能力；形成正确的科\n学态度与社会责任意识．这才是物理学习的要义，让我们共同努力！\n前言\nPHYSICS\n\u0012\u0015:\u0014\u0011\u0019\u0014ႆ඗\u000eభ࿽ଢ੣\u000fJOEE\u0001\u0001"
+  },
+  {
+    "page": 6,
+    "chars": 253,
+    "preview": ". 1 .\n目 录\n第二章  机械振动\n 第一节 简谐运动\n 第二节 简谐运动的描述\n 第三节 单摆\n 第四节 用单摆测量重力加速度\n 第五节 受迫振动 共振\n第一章  动量和动量守恒定律\n 第一节 冲量 动量\n 第二节 动量定理\n 第三节 动量守恒定律\n 第四节 动量守恒定律的应用\n 第五节 弹性碰撞与非弹性碰撞\n 第六节 自然界中的守恒定律\n2\n7\n12\n17\n22\n26\n1\n35\n36\n42"
+  },
+  {
+    "page": 7,
+    "chars": 270,
+    "preview": ". 2 .\n第四章  光及其应用\n 第一节 光的折射定律\n 第二节 测定介质的折射率\n 第三节 光的全反射与光纤技术\n 第四节 光的干涉\n 第五节 用双缝干涉实验测定光的波长\n 第六节 光的衍射和偏振\n 第七节 激光\n \n第三章  机械波\n 第一节 机械波的产生和传播\n 第二节 机械波的描述\n 第三节 机械波的传播现象\n 第四节 多普勒效应\n66\n70\n76\n83\n65\n91\n92\n97\n101\n"
+  },
+  {
+    "page": 8,
+    "chars": 280,
+    "preview": "冲击、碰撞是常见的物理现象，如打桩机打桩、台球碰撞等. 这类现象\n发生时间极短，力、速度等物理量的变化规律复杂，直接运用牛顿运动定律\n难以处理. 为了研究这类问题，物理学家们引入了动量的概念，并在牛顿运\n动定律的基础上确定了与动量有关的规律. 应用与动量有关的知识，这类问\n题就容易解决了.\n本章从描述碰撞的物理量——冲量和动量入手，探究动量定理和动量守\n恒定律；通过利用动量守恒定律对相关现象的具体"
+  },
+  {
+    "page": 9,
+    "chars": 1874,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21/G22/G23 /G24/G25/G21/G26/G25\n/G21/G22/G23/G24/G25/G21/G26/G27/G28/G29/G2A/G2B/G2C/G2D/G2D/G2E/G2F/G30/G21/G31/G21/G32/G2C/G33"
+  },
+  {
+    "page": 10,
+    "chars": 2953,
+    "preview": "/G21\n/G21\n/G22\n/G23\n/G21\n/G24\n/G25\n/G21\n/G26\n/G25\n/GAE/G8C/GC0/GC1 /G21/GA8/G21/GB9/GBA/G8F/GA8/G21/G35/G90/GBB/G61/GC2/GC3/G56/G25/GA8/GBC/GBD/G2B/G6A/GBE/GC4/G4D /G21/GC4/GC5/GA4/G71/GA5/G2B/G46/G40"
+  },
+  {
+    "page": 11,
+    "chars": 2802,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G27/G28/GF0/GF9/G29/G2A/G26/GFA/G21/G59\n/G21/G2C/G24 /G26\n/GE8/G24/G25/G36/G26/GCE/G5B/G5C/G2B/G36/G90/G2B/G2C/G21/G59\n/G25/G22/G"
+  },
+  {
+    "page": 12,
+    "chars": 4335,
+    "preview": "/G21\n/G21\n/G22\n/G23\n/G21\n/G24\n/G25\n/G21\n/G26\n/G25\n/GB5/G23 /G24 /G23 /G24 /G38/G21/G55/G56/G57\n/G77/G78/G3D/G25/G3E/G79/G7A/G7B/G24/G3E /G2D /G3F /G2B /G2A /G40 /G3B /G41 /G32 /G2B /G2A/G21/G23/G3C/G4"
+  },
+  {
+    "page": 13,
+    "chars": 3463,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G2E/G21/GA6/GA5/GDF/GE0/G2E/G67/G57/GC1/GA4/G2A/G25/G30/G22/G50/G5F/G5E/G2E/G95/G60/GB5/GBE/G3A/G2E/G6C/G9D/G39/G3A/G30/G52/G53/G"
+  },
+  {
+    "page": 14,
+    "chars": 2491,
+    "preview": "/G21\n/G21\n/G27\n/G23\n/G21\n/G26\n/G25\n/G28\n/G29\n/G21/G27/G23 /G26/G25/G28/G29\n/G50/G51/G6E/G25/G39 /G2F/G2B /G72/GA5/GA4/G71/GBB /G21/G5C/GB2/G93/GFC/G7C /G93/GA0 /G29/GBB/GD1/G88/G89/G8F/GF0/GF9 /G29/G2"
+  },
+  {
+    "page": 15,
+    "chars": 3905,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/GAE/GB3/GFC/G7C/GA0 /GB7/G22/GAE/GB3/GA4/G39 /GB8/GE3/G7B /GB9/G21/G8F/G47/G84/GA4/G71/GCA/GCB /G21/G97/GD8 /G25/G40 /GAE/GB4/GB5"
+  },
+  {
+    "page": 16,
+    "chars": 4519,
+    "preview": "/G21\n/G21\n/G27\n/G23\n/G21\n/G26\n/G25\n/G28\n/G29\n/G39/G3A/G22/G23 /G24/G23/G25/G71/GBD/GB2/G39 /G43/G2D /G2F /G33/G34/G2B/G24 /GEE/GF2/GF3/GF6/G26/GEC/GF7/G5E/G2B/G21 /GF8/GED/GEE /G22/G24 /GEE/GD4 /G83/G"
+  },
+  {
+    "page": 17,
+    "chars": 2753,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G5C/GB2/G26/G86/G32/GB1 /G34/G50/G51/GC4/GC5/GA4/G71 /GD4/GD6/G3B/G3C /G21/G25/GB1 /G34/G4D/G51/G4E/G4F/GF7/G66 /G2D/G29/G6E/GF5/"
+  },
+  {
+    "page": 18,
+    "chars": 2707,
+    "preview": "/G21\n/G21\n/G27\n/G23\n/G21\n/G26\n/G25\n/G28\n/G29\n/GCC/GCD /G23 /G24 /G2F /G24 /G3C/G3E /GFA/G8A/G83 /G23/G28/GC5/GD3/GD4/G2B/GF3/G73/GA4/G79/GA9 /G62/GAC/GF3/G73/GA4/G79/GA9/GEE/GEF/GF0/GC1\n/G4F/G4D/G89/G"
+  },
+  {
+    "page": 19,
+    "chars": 2926,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21/G2A/G23 /G26/G25/G2B/G2C/G28/G2D\n/G8F/G5C/GB2/G26/G86/G97/G87/G21/G9B/G50/G51/GEC/GA3 /G72/GA5/G39 /G2F/G21/G96/G4C/G5C/GB2/G"
+  },
+  {
+    "page": 20,
+    "chars": 2221,
+    "preview": "/G21\n/G21\n/G2A\n/G23\n/G21\n/G26\n/G25\n/G2B\n/G2C\n/G28\n/G2D\n/G2F/G76/G6E/GB6/GAD/GE6/GE7/G39 /G2F/G21/GFE /G4A/G2B /G4F/G5C/GB2/G76 /G4B/GE6/GE7/G2B/G5C/GB2/GC2/GB2 /GFC/G50/G98/G22/GBB/GD1/G71/G21/GAD/GAE"
+  },
+  {
+    "page": 21,
+    "chars": 2951,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G24/G3D/G25/G44/G80/G42/G25/G26/G24/G25/G3B/G27/G27/G22/GC1/GC2/G2C/G2D/GBA/G2E/G21/G49/G79/G7A/G3C/G25/G3D/G3B/G33/G3A/G25/G4D/G"
+  },
+  {
+    "page": 22,
+    "chars": 2306,
+    "preview": "/G21\n/G21\n/G2A\n/G23\n/G21\n/G26\n/G25\n/G2B\n/G2C\n/G28\n/G2D\n/GA3 /G3A/G3E/G44/GBE/G45/G4B/G6D/GB2/G96/G46/G99/GA4/G79 /G6D/GB2/G2A/G47/GBE/G29\n/G39/GD3/GD4/GA4/G79 /G6D/GB2/G25/G26/GAC/GAD /G71/G72/G95/G67"
+  },
+  {
+    "page": 23,
+    "chars": 2706,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G2F/G29/G21 /GC5/G7B /G57/G74/G2B /G6F/G70/GBD/G29/G2A/G6E /G74/GDB/G62/GD1/G5E /G29/G6F/G70 /GBD/G2B /G4F/GBD/GB2/G39 /G31/G21/G"
+  },
+  {
+    "page": 24,
+    "chars": 2712,
+    "preview": "/G21\n/G21\n/G2E\n/G23\n/G21\n/G26\n/G25\n/G2B\n/G2C\n/G28\n/G2D\n/G2F\n/G30\n/G31\n/G21/G2E/G23 /G26/G25/G2B/G2C/G28/G2D/G2F/G30/G31\n/G5C/GB2 /G50/G98/G26/GFA/GA2/G50/G86/GE0/G70 /G2D/G80/G71/G2B /G90/G9F/G26/GFA/"
+  },
+  {
+    "page": 25,
+    "chars": 2286,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G77/G78 /G95/G8D /G79/G7A /G3B/G92/G7B/G78 /G8E/G8F/G7C /GE7/G8D/G69/GE7/GE8/GA2/GCD /G21/G89/G38/G8A/G8B/G8E/G8F/G7D/G7C /GE7/G8"
+  },
+  {
+    "page": 26,
+    "chars": 4104,
+    "preview": "/G21\n/G21\n/G2E\n/G23\n/G21\n/G26\n/G25\n/G2B\n/G2C\n/G28\n/G2D\n/G2F\n/G30\n/G31\n/G8C/G6E/GD8/GB5/G23 /G24 /G3D /G24 /G38/G70/G2B /GD9/GE3/G40 /GBD/G73/GFB/GAD/GAE/G39/G90/G21/GC4/G49/G48/G49 /GA7/G71/G5C/GB2 /G"
+  },
+  {
+    "page": 27,
+    "chars": 3436,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G25/G23/G24/G25/G2F/G2C/G37/G21\n/GBB/G42/GD8/G5E/G9C/G2C /G51/GD7/GD8 /GDF/GA5 /G21/GD9/GB8\n/G25/G23/G2C /G36/G2D /G38 /G55 /G23/"
+  },
+  {
+    "page": 28,
+    "chars": 3832,
+    "preview": "/G21\n/G21\n/G2E\n/G23\n/G21\n/G26\n/G25\n/G2B\n/G2C\n/G28\n/G2D\n/G2F\n/G30\n/G31\n/GE5/G98/G84 /G86/G80 /G65/G72/G28/G80 /GF1/GF2/G2A/G21/G22 /G3B/G3C/GE6/G46/G21/G83/GE3/GE4/G39/G3A/GEA/G3C/G2A/G82 /G73/G6F/G70 "
+  },
+  {
+    "page": 29,
+    "chars": 2809,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21/G32/G23 /G33/G34/G35/G36/G37/G38/G33/G34/G35/G36\n/GFE/G4A /G6E /G72/GA0/GA5/G39 /G2F/GCA/GFC/G7C/G2B/G4D/G38 /G55/G56 /G5C/GB"
+  },
+  {
+    "page": 30,
+    "chars": 3230,
+    "preview": "/G21\n/G21\n/G32\n/G23\n/G21\n/G33\n/G34\n/G35\n/G36\n/G37\n/G38\n/G33\n/G34\n/G35\n/G36\n/GC4/GA7 /GE6/G70 /G21/G61/GDF/G2B/G4D/G38/GAE/G93/G4B/GE7/GDE/GE0/GF9/G43/G4D/G38/G29/GE8/GC6/G2B/GF9/G43/G4D/G38/G21/G32/G5"
+  },
+  {
+    "page": 31,
+    "chars": 3382,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/GD9/GB8/G50/G51 /G32/G21/G33/G2B/G2D/G2E /G36/G90/GC2/GC3/G39\n/G25/G23/G2C/G2C/G24/G23/G24/G24/G2F\n/G24/G23/G56/G24/G2F\n/G25/G23/"
+  },
+  {
+    "page": 32,
+    "chars": 2100,
+    "preview": "/G21\n/G21\n/G32\n/G23\n/G21\n/G33\n/G34\n/G35\n/G36\n/G37\n/G38\n/G33\n/G34\n/G35\n/G36\n/GB5 /G23 /G24 /G3C /G24 /G38\n/G23/G29/G48/GB5 /G23 /G24 /G3C /G24 /G38/GEC/GD6/G21/G9C/GAD/GBD/GB2 /G4B /G39 /G38 /G33/G34/G"
+  },
+  {
+    "page": 33,
+    "chars": 2583,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21/G39/G23 /G3A/G3B/G3C/G3D/G2F/G2B/G2C/G28/G2D\n/GC4 /GA7 /G8C/G8D/GFD/GFE /G61/GFF /G21/G50/GBD/G5B/G5C /G37/GA0 /G21/GA1 /G21/"
+  },
+  {
+    "page": 34,
+    "chars": 2930,
+    "preview": "/G21\n/G21\n/G39\n/G23\n/G21\n/G3A\n/G3B\n/G3C\n/G3D\n/G2F\n/G2B\n/G2C\n/G28\n/G2D\n/G5C/GB2 /G50/G98/G26/GFA/G6E/G3F/GAB /G28/G2E/GAB/GF7 /G3D/GAB /G4B/GA2/G9F/G71/G2B/G21/GA2/GC4/GA7 /GE6/G90/G9F/G2B/GC0/G50/G26/"
+  },
+  {
+    "page": 35,
+    "chars": 3307,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/GAC/G21/G3B/G92/G65/G66/G49/G2C/G2D/G2F/G94/G95/G8D/G33/G9A/G9B/GFB/GBB/GAC/GFE/G21/GB7/G83/G84/GA8/GC4/G23/G7A/GC5/GC6/GED/GA8/G"
+  },
+  {
+    "page": 36,
+    "chars": 1529,
+    "preview": "/G21\n/G21\n/G39\n/G23\n/G21\n/G3A\n/G3B\n/G3C\n/G3D\n/G2F\n/G2B\n/G2C\n/G28\n/G2D\n/G23/G29/G71/G72/GF5/GBD/G21/GA3/GA5/G2C /G24/G25/G33/G2C/G26/G45/G61/G2D/G36/G2C/GD0 /G27/G61/G2D /G21/G65/GE9/G93/G63/G95/G8D/G8"
+  },
+  {
+    "page": 37,
+    "chars": 920,
+    "preview": "/GA9/GB1/GBB/GD1/G2B/G87/G81/GBF /GB8/G21/G77 /G78/G21 /G4F/G50/G86/G50 /G51/G2B/G87/G81 /G29\n/G23/G29/G50/G51/GA3/G92/G2B/GE3/GB2/G56/G50/G51/G2B/G5C/GB2/G59/G3A/G3B/G5A/GFE /G22\n/G2F/G29/G52/G46/G7C"
+  },
+  {
+    "page": 38,
+    "chars": 2701,
+    "preview": "/G21\n/G3E\n/G3F\n/G22\n/G23/G29/GBB /G52/G5A/GDE/GA5/G2B/GE3/GB2/G2B/GDD /G4E/G70 /G21/GC6/G4A/G2B/GA2 /G24/G21/G21/G25/G29\n/G4F /G22/GA4/G71/G6E/G50/G51/G5E/G2B/GA5 /GB6 /G46/G21/GA5/G2B/GE3/GB2 /GFC/GB"
+  },
+  {
+    "page": 39,
+    "chars": 3022,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G4F /G22/G5C/GB2 /G50 /G98\n/G5A /G22/G74/GDB/GE6/GE7/G5C/GB2 /G50 /G98\n/G44 /G22/G2D/G2E /G3A/GF7/G3B/GD8/G21/G26/G2B/G36/G90 /G8"
+  },
+  {
+    "page": 40,
+    "chars": 3307,
+    "preview": "/G21\n/G3E\n/G3F\n/G22\n/GB5 /G23 /G24 /G37\n/G24/G38/G25/GB6/G9D/GAE/G8C/G70/GB8/GFB/G2B/G61/G63 /GA3/GA4 /G48/GB5 /G23 /G24 /G37/GEC/GD6/G21/G22\n/GFF/G4D/G38/G4E/G4F/G70/G5C/GB2 /G50 /G98/G21/G96/GD8/G74"
+  },
+  {
+    "page": 41,
+    "chars": 2012,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G23/G38/G29/G52/GBD/G78 /GD8/G7A/G4D/G7B/G9F/G64/GC2/GD9/G23/G4D/G21/G93/GFB/G8C/G52/GBD/G5E/GD4 /G78/GC3/G21/G61 /G61/G2D/GBD/G7"
+  },
+  {
+    "page": 42,
+    "chars": 306,
+    "preview": "第二章 机械振动\n与前面所学的直线运动和曲线运动不同，机械振动是物体在某个固定位\n置附近做重复的往返运动，如琴弦的抖动、心脏的跳动、树枝的摇曳和秋千\n的摇荡等. 机械振动是自然界非常普遍的运动形式. 不仅力学中有振动现象，\n电学、光学、原子物理学等都有振动现象. 本章探究机械振动的一些基本知\n识，这对我们后续学习也是很重要的.\n简谐运动是振动的基础. 本章我们通过实验探究简谐运动的力、运动和\n能量"
+  },
+  {
+    "page": 43,
+    "chars": 2381,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21/G22/G23 /G3E/G3F/G40/G26\n/G8F/G90/G2B/G91/G5C/G28/G7A /G92/G2B/G5F/G5C/G79/G5B/G5C/G3C/G3D /G30/GEE /G21/GAE /G93/GEC/GA3/G2B/GA5/GF7/GF5/GF6/G2B/G5B/"
+  },
+  {
+    "page": 44,
+    "chars": 3222,
+    "preview": "/G21\n/G21\n/G22\n/G23\n/G21\n/G40\n/G41\n/G42\n/G26\n/G2D/GF8/G57 /G2F /G24 /G23 /G24 /G23/G21/G21 /G31/GCF/GFC/GE4/G7A /G88/GBA/GFF/G78 /G32/G3B/G29/G77/G22 /G33/GF1 /G34/G35/G33/G2F/G30/G79/G7A /G57\n/G3B/G2"
+  },
+  {
+    "page": 45,
+    "chars": 2320,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G39/G2C/G23\n/G40 /G24/G2F/G2D /G23/G2D /G2F/G25\n/G97/GA5 /G28/G76/GA4 /G56/G88/G89/G4B/GA2/G4A/G4B /G30/G25 /G5B/G5C/G2B /G36/GA3 /G50/G86/GB2 /G29\n/G5E/G"
+  },
+  {
+    "page": 46,
+    "chars": 2815,
+    "preview": "/G21\n/G21\n/G22\n/G23\n/G21\n/G40\n/G41\n/G42\n/G26\n/G71/GBB /G21/G97/GEE/G6E/G97/G5C/G4E/G4F/G70 /GE3/G5C/GDB /G3E/GEF/GB9/G2B /GE2/GE3/G28/G44/G36/G90/G28/G36/G90/G28/G5C/G27 /G28/GF9/G43 /G86/G27/G79/G6E "
+  },
+  {
+    "page": 47,
+    "chars": 3346,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G2B/G46/G89/G8A/GB9/GB4 /G5C/GC7/GB5/GC1/GBE /G9C/G5C /GAC/GB9/GBA /G29/G50/G67/G47/GBE/GC1/GB9/GB4 /G2A/GA1/GBF /G76/G73/GF3/GB2/GA6/GA9 /GC4\n/GC5/GB5/GC"
+  },
+  {
+    "page": 48,
+    "chars": 1345,
+    "preview": "/G21\n/G21\n/G22\n/G23\n/G21\n/G40\n/G41\n/G42\n/G26\n/GB5 /G2F /G24 /G23 /G24 /G37\n/G38/G29/G48/GB5 /G2F /G24 /G23 /G24 /G37/GEC/GD6 /G21/GCD/GF9/G7A/G5E/GD1 /G71/G26/G21/GBD/GB2/G39 /G24/G2B/G40/GBA /G21\n/G4"
+  },
+  {
+    "page": 49,
+    "chars": 1988,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21/G27/G23 /G3E/G3F/G40/G26/G2F/G41/G42\n/G88/G89/G6E/G5E/G21 /G2D/GD8/GF9 /G7A/G97 /GEE /G39/G90 /G21/GC2 /G2F/G84 /G97 /GEE/G53 /G30/G25 /G5B/G5C/GCA/GE"
+  },
+  {
+    "page": 50,
+    "chars": 2571,
+    "preview": "/G21\n/G21\n/G27\n/G23\n/G21\n/G40\n/G41\n/G42\n/G26\n/G2F\n/G43\n/G44\n/G5E/G5F/G47/G23/G28/G77/G78/G75/G76\n/G22/GFF/G9C/GAD/G97 /GEE /G3A/G21/G3B/G53/G30/G25/G5B/G5C/G2B/GEF /G26 /G26/GCA/GCB /GA1 /GDF/GC0/G31/"
+  },
+  {
+    "page": 51,
+    "chars": 2416,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/GC4/GEF/GF7/G99 /GC4/G56/G97/GA5 /G28/G88/G89 /G24/G76 /GA4 /G25/G21/G8A/G21/GA2/G4A/G4B/G30/G25 /G5B/G5C/G2B/G23/G64/G50/G86/GB2 /G29\n/G39/G3A/G23/G48/GB"
+  },
+  {
+    "page": 52,
+    "chars": 2575,
+    "preview": "/G21\n/G21\n/G27\n/G23\n/G21\n/G40\n/G41\n/G42\n/G26\n/G2F\n/G43\n/G44\n/G4F/G50/G51/G52/G53/G26/G27/G54/G55/G56/G57/G26/G27/G2C/G58/G59/G5A/G5B\n/GB5 /G2F /G24 /G2F /G24 /G38/G21/G24 /G36/G75/G76\n/G5B/G5C/G2B /GA"
+  },
+  {
+    "page": 53,
+    "chars": 2194,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G23/G29/G48/GB5 /G2F /G24 /G2F /G24 /G37/GEC/GD6/GA2/GB6 /G97 /GEE/G53/G30/G25 /G5B/G5C/G2B/GB5/GED /G21/GDD/GAC/GD8/GBB/GDD /G4E /GA2 /G6D/GC6/G4A /G21/G"
+  },
+  {
+    "page": 54,
+    "chars": 2492,
+    "preview": "/G21\n/G21\n/G2A\n/G23\n/G21\n/G45\n/G46\n/G21/G2A/G23 /G43/G44\n/G6E /G8B/G80/G7C/G7D/G70 /G21/G88/G89/G8B/G80/G3C/G92 /G5D/G5E/GFA/GEB/G2B/G50/G51/G6E /GF6/G26/GDB/GD1/GDA /G53/G64 /G5C /G21/G48 /G5E/GB8/G6"
+  },
+  {
+    "page": 55,
+    "chars": 1806,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/GAE/G8C/GC0/GC1 /G21/G6E/G64 /G63/GD3/G40/G2B /GA3/GA4/GBB /G21/GEE /G64 /G2B /G76/GA4 /G56/G40/GBA/GBD/GB2/GF7 /G64 /G63/G9A/G5A /G21/G56/GEE /G64/G64 /G"
+  },
+  {
+    "page": 56,
+    "chars": 2174,
+    "preview": "/G21\n/G21\n/G2A\n/G23\n/G21\n/G45\n/G46\n/G3C/G5C/G5D/G5E/G5F/G4A/G4B/G4D/G60/G2C/G53/G61\n/GBB /GF4/G2A/G6B /G24/G3C/G3D/GCC/GCD/G2F /G24 /G38 /G24 /G38/G3E /GFA/G21/G49/GF4/G98/G32/G6F /G5B/G93 /G30/G2B/G2"
+  },
+  {
+    "page": 57,
+    "chars": 1400,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G23/G29/G21/GB3 /G6E/G64 /G63/G40/GDE /G21/G21/G21/G21/G21/G21/GCA /G21/GEE /G64 /G97 /G5C/G97/G3C /G2A /GA2 /G30/G25 /G5B/G5C /G29/GEE /G64 /G2B /G76/GA4"
+  },
+  {
+    "page": 58,
+    "chars": 2094,
+    "preview": "/G21\n/G21\n/G2E\n/G23\n/G21\n/G31\n/G45\n/G46\n/G47\n/G25\n/G48\n/G49\n/G4A\n/G4B\n/G4C\n/G21/G2E/G23 /G31/G43/G44/G45/G25/G46/G47/G48/G49/G4A\n/GE8/GEE /G64 /G2B /G97/G5C /G76/GA4/G2B/G2C /G40/G2C /G2F/G28/G43\n槡/G2"
+  },
+  {
+    "page": 59,
+    "chars": 2769,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21 /G68/G25/G26/G78 /G3B /GC1/GC2 /GD0/GB8/G22/G23 /GA5/G48/G33 /GD2/G29 /G24/G48/GD4 /G3C/G42/G25 /G21/G24 /GF5/G2D /G2B/G2C /G81/G79 /G68/G25 /G21\n/GB4"
+  },
+  {
+    "page": 60,
+    "chars": 3291,
+    "preview": "/G21\n/G21\n/G2E\n/G23\n/G21\n/G31\n/G45\n/G46\n/G47\n/G25\n/G48\n/G49\n/G4A\n/G4B\n/G4C\n/GAE/G8C/GEC/G71/G2B/GEE /G64/GA7/G63 /GB2/GF2 /G72/G86/GDA/G57/G56 /G2B/G64 /G6F/G21/GE2 /G64/GCE/G66/GA1/GF9/G43/G40 /G21/G"
+  },
+  {
+    "page": 61,
+    "chars": 1736,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G24/G23/G25/G2B /GCE /G64 /G2B /G97 /G5C /G76/GA4 /G40/G2C /G21/G21/G21/G21/G21/G21/G2B /GCE /G64 /G2B/G79/G52 /G64 /G47 /G43/G2C /G21/G21/G21/G21/G21/G29"
+  },
+  {
+    "page": 62,
+    "chars": 2515,
+    "preview": "/G21\n/G21\n/G32\n/G23\n/G21\n/G4D\n/G4E\n/G4F\n/G26\n/G21\n/G50\n/G4F\n/G21/G32/G23 /G4B/G4C/G4D/G26 /G21/G4E/G4D\n/G30/G25 /G5B/G5C/GA2/GAE/G93/G97 /G5C/G2B/G86/GDA /GA1/G57/G56 /G21/GA2/G21/GA2 /G2D/G3F/G27/G50"
+  },
+  {
+    "page": 63,
+    "chars": 2695,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G88/G65\n/GEE /GA7/GA3 /GE0/G97/G5C/G2B /G88/G89 /G56/G97/G5C/GFE/G4A /G2B /G71 /G59/G88/G89 /G9A/G5A/G21/G95/G9C/G4C/G97/GCB/G2B /G5F /GC3/G93/GD0 /G48/GA"
+  },
+  {
+    "page": 64,
+    "chars": 3606,
+    "preview": "/G21\n/G21\n/G32\n/G23\n/G21\n/G4D\n/G4E\n/G4F\n/G26\n/G21\n/G50\n/G4F\n/GFD/GEE /G28/GC2/GEE /G8E/G97 /G97/GD8 /GD1/G29/G8C/GA2/G69 /G87 /G24/G48/G8B/G69 /GE6 /G28/GE7 /G69 /G79 /G25/GD8/GF6/G7F/GEE /GC0/G28/GFD"
+  },
+  {
+    "page": 65,
+    "chars": 3318,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/GB5/G2F /G24 /G3C /G24 /G37/G21/G2A/GC7 /GDB/G26/G9D/G2B /G24/G2D/G8D /G25\n/G50/G37/G2F/G58/GAC/GB3/GB0/G81/G2E/GCF/G53/G2A/G3E/GA6 /G5E\n/G5F/G21/G8E/GA5/"
+  },
+  {
+    "page": 66,
+    "chars": 1714,
+    "preview": "/G21\n/G21\n/G32\n/G23\n/G21\n/G4D\n/G4E\n/G4F\n/G26\n/G21\n/G50\n/G4F\n/G23/G29/G6E/G7C/G7D/G70/G21/G85/G7F/G62/GE6/G33/G64/GE8/G71/G8E /G97 /G22/G85/G7F/G62/GE6/G33/G64/G70 /G2A /G8E /G97 /G22\n/G2F/G29/G59/GC1/"
+  },
+  {
+    "page": 67,
+    "chars": 586,
+    "preview": "/GA9/GB1/GBB/GD1/G2B/G87/G81/GBF /GB8/G21/G77 /G78/G21 /G4F/G50 /G86 /G50 /G51 /G2B/G87/G81 /G29\n/G23/G29/G7C/G7D/G70/G59/G85/G7F /G53 /G30/G25 /G5B/G5C/G2B/G50/G86 /G8C/G8D /G22/GE5/G89 /G4B /G59/G85"
+  },
+  {
+    "page": 68,
+    "chars": 1852,
+    "preview": "/G21\n/G3E\n/G3F\n/G27\n/G23/G29/GB6/GC1/G6E/GF3 /G35/G53/G84/G21/G9D /G7A/G7F /GB5/G21/GBF/G53/G48/GB5 /G2F /G24 /G23/GEC/GD6 /G29/G48/G53 /G7A/G7F /GB5/GE3/GC2 /G5C/G86/G32 /G2B/G36/G90\n/G39 /G23/G2D /G"
+  },
+  {
+    "page": 69,
+    "chars": 3577,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G4F /G22/GEF/GDE /G33/G21/GCA/G5C/G27/G2D/G46\n/G5A /G22/GEF/GDE /G32/G21/GCA/G86/G27/G2D/G46\n/G44 /G22/G6E /G32/G21/G2B /G86/G27/G46/GDE/G6E /G33/G21/G2B/"
+  },
+  {
+    "page": 70,
+    "chars": 2562,
+    "preview": "/G21\n/G3E\n/G3F\n/G27\n/G23/G43/G29/G28/G21/GEE/G64/G7B /GB9/GF6/G26/G5D/G5E/GDE/GB6/G21/G4C /G90/G39 /G2D/G24/G99/G87 /G25/GA1/G5C/GE0/GE7/GBB/G2B/G40 /G43/G70 /G24/GEE /G64/G2B/GBB\n/GFB/GC2/G6F /GDE /G"
+  },
+  {
+    "page": 71,
+    "chars": 2257,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G23/G38/G29/G28/G21 /G5B /GA5/G4E/G3B /GF4/G84 /GD4/G92/G7E/G28 /G2D/G5E/GFC/G97/GD8/G5B /GB2 /GF1/G36/GA0/GA1/G2B/GA5 /G21/G48/GB5 /G2F /G24 /G39/G24/G3B"
+  },
+  {
+    "page": 72,
+    "chars": 430,
+    "preview": "第三章 机械波\n波是我们常见的物理现象，飞鸟在平静的水面轻轻一啄，唤起涟涟波\n纹，向四周传去；手机铃声响起，远方亲朋的声音或图像随着电磁波到达我\n们面前……波的内容涉及物理学的许多领域，声波、水波和电磁波等，甚至\n原子和电子等微观粒子中也存在波. 各种类型的波都有各自的特殊性，但也\n有普遍的共性.\n本章我们学习的机械波，是物体振动时与周围介质相互作用，将振动形\n式在该介质中传播开去，这种机械振动的"
+  },
+  {
+    "page": 73,
+    "chars": 2569,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21/G22/G23 /G4F/G50/G51/G2F/G52/G53/G54/G55/G56\n/G48 /GD1/G5E/G2B /G49/G4A /G28/G91/G5C /G44/GEE/G2B/GFA/G2D /G5B/G5C /G28/G4B /GF3/G4C/G4D /G2B/GE5/GE8/G30/G"
+  },
+  {
+    "page": 74,
+    "chars": 2225,
+    "preview": "/G21\n/G21\n/G22\n/G23\n/G21\n/G51\n/G52\n/G53\n/G2F\n/G54\n/G55\n/G56\n/G57\n/G58\n/G63/G64/G97/G28/G9B/G9C\n/GB5 /G38 /G24 /G23 /G24 /G38/G5C /G3C /G62/G87 /GD6/G84/G2D /G3F /GF2 /G4E /G50/G4E/G4F/G70/G25/GA8/GCA "
+  },
+  {
+    "page": 75,
+    "chars": 2033,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G48/GB5 /G38 /G24 /G23 /G24 /G3C/GEC/GD6/G2B /GA3/GB7/GFC /GA2 /GD3/GF2/G2B /G90/GEE /G29/GB4/G88/G89 /G54/GA9 /G21/GBB /GF9 /G7A/G9F /G21/G68/GF9 /G7A/G9C /G6"
+  },
+  {
+    "page": 76,
+    "chars": 3711,
+    "preview": "/G21\n/G21\n/G22\n/G23\n/G21\n/G51\n/G52\n/G53\n/G2F\n/G54\n/G55\n/G56\n/G57\n/G58\n/GDF/GE0/G77/GAA /GBF/G2A/G6E/GC6/G95 /G35/G99 /G21/G86 /G86/G46 /G3B/G91 /G36/G23/G23/GF2/GAF /G89 /GA5/G45 /G54 /GAA /G9A /GFE/G"
+  },
+  {
+    "page": 77,
+    "chars": 2038,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21/G27/G23 /G4F/G50/G51/G2F/G41/G42\n/GF2 /G87 /G53 /G30/G25 /G5B/G5C/GCA /G21/G52/GBD/G2B/G8C /GAD/GBD/G63/GEA /G97/G53 /G30/G25 /G5B/G5C /G21/GEC /GB7 /G2A /"
+  },
+  {
+    "page": 78,
+    "chars": 2215,
+    "preview": "/G21\n/G21\n/G27\n/G23\n/G21\n/G51\n/G52\n/G53\n/G2F\n/G43\n/G44\n/G31/G8D/G57 /G41/G49 /GDF/GE0/G97/G33/G57/G41/G38/GC5/GC6/G61/G27 /G22\n/G97 /G5C/GB5/GED/GF7/G2D /G3F/GF2 /GB5/GED/G3C /GFA/GEB/GD3/GC4/G3D /G21"
+  },
+  {
+    "page": 79,
+    "chars": 2076,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G22/GEC /G97 /G7A/G61/G27 /GAD /G63/G81/G3E /GAE /G45 /G21/G70 /G56 /GF9 /G24/GF2 /G52/G53 /G25 /G28/G97 /G73/G59/G97 /G9C/G8A/G23 /G76 /G2E /G54 /G22\n/G8A/G23"
+  },
+  {
+    "page": 80,
+    "chars": 2945,
+    "preview": "/G21\n/G21\n/G27\n/G23\n/G21\n/G51\n/G52\n/G53\n/G2F\n/G43\n/G44\n/G26/G2C/G40 /G25/G2C /G39/G2D /G3C /G26/G29\n/G6E/G22/G2C /G43/GCA /GD2 /G2B /GF2 /G87 /G2B/GDB /G3E/GEF/GB9/G39/GB1 /G52/GFD/G63/G21\n/G96/G4C/GF"
+  },
+  {
+    "page": 81,
+    "chars": 3998,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/GE9/G3F /G4D /G2A/GF3 /G2C/G35/GCB/G21/G9B/G4D/G6D/G35/G6D /G21/G89 /GA5/G76/G77/GD1/G35/GC7/G29/G54/GCC/G21/GF3 /G2C/GCB/G9D /G23 /G45 /G4B\n/G2A/GE9/G3F /G4D "
+  },
+  {
+    "page": 82,
+    "chars": 801,
+    "preview": "/G21\n/G21\n/G27\n/G23\n/G21\n/G51\n/G52\n/G53\n/G2F\n/G43\n/G44\n/GB5 /G38 /G24 /G2F /G24 /G37\n/G3D/G29/G48/GB5 /G38 /G24 /G2F /G24 /G36/GEC/GD6/GA2/G62 /GE4/G64/GB6/G9D/G65/G92/G2B/G62 /GE4/GF2/GD9/GF2/G9F/G2B"
+  },
+  {
+    "page": 83,
+    "chars": 2604,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21/G2A/G23 /G4F/G50/G51/G2F/G55/G56/G57/G58\n/G2D/G3F/GF2/G6E/G4E/G50 /G4E/G4F/G70/G8B/G80/G93/GDF /G92/G66/G67 /G50/G76 /G4C/G9C/GA2/G52 /GBD/G2B/GE6/GD1/G21/"
+  },
+  {
+    "page": 84,
+    "chars": 2199,
+    "preview": "/G21\n/G21\n/G2A\n/G23\n/G21\n/G51\n/G52\n/G53\n/G2F\n/G57\n/G58\n/G59\n/G5A\n/G21/G24/G3B/G25/GF2/G47/GA2 /G69/G6A/G88/G90/G2B /G38\n/G23/G43/G21/G21/G21/G24/G4A/G25/GF2/G47/GA2 /G69/G6A/G88/G90/G2B /G3C\n/G23/G43/"
+  },
+  {
+    "page": 85,
+    "chars": 2374,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/GAE/G8C/GC0/GC1/G21/GB4/G2D/G3F/GF2/G8F/G52/GBD/G23/G4E/G50/G92/G52/GBD/G2F/GCA/G24/G48/GB5 /G38 /G24 /G38 /G24 /G3D/GEC/GD6/G25 /G21/G59/G21/GAD/G44/G99/GD4/G"
+  },
+  {
+    "page": 86,
+    "chars": 2595,
+    "preview": "/G21\n/G21\n/G2A\n/G23\n/G21\n/G51\n/G52\n/G53\n/G2F\n/G57\n/G58\n/G59\n/G5A\n/GB5 /G38 /G24 /G38 /G24 /G36/G21/G9C/G52/GF2 /GC4/GDF/G9E/G28/GC4/GDF/GCA/GF7/GC4/GDF/G9F/G2B/G4E /G50/GA3/GA4\n/G21/G21/G48/GB5 /G38 /"
+  },
+  {
+    "page": 87,
+    "chars": 1968,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G56/G57 /G38 /G24 /G38 /G24 /G42/G58/G59 /G21/G68/GEC /G31/G51/G28/G56/GF9/G28/G4A/GC1 /G53/G4A/G27/G33 /G97/G4A /GCA/G5C/GBB/G29/GAC /GCE/G42 /GA8\n/GA9/G7A /G"
+  },
+  {
+    "page": 88,
+    "chars": 3376,
+    "preview": "/G21\n/G21\n/G2A\n/G23\n/G21\n/G51\n/G52\n/G53\n/G2F\n/G57\n/G58\n/G59\n/G5A\n/G8A /G36/GA4 /G97/G28/GAB/GAC/G77/GAF /G22/G73/GF5/GA2 /GF2/G36/G59/G2B /G8C/G8D/G22\n/G74/G5E/GEC/G4B /G21/G9C /G52/GF2/GA6/G7C /G73/G"
+  },
+  {
+    "page": 89,
+    "chars": 2764,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G6F/GDE/G21/G4D /GAF/G43/GDA /G8B/G44/G73/G9D /G3B/GD4 /G21/G58/G73 /G4D /GAF/GBE/G3A/G46 /G5F/GCD/GCE /GB0/GB1/G21/GEC/G68/GBE/G3A /GB5\n/GC1 /G84/G4F/GA1/G50/"
+  },
+  {
+    "page": 90,
+    "chars": 2052,
+    "preview": "/G21\n/G21\n/G2E\n/G23\n/G21\n/G5B\n/G5C\n/G5D\n/G5E\n/G30\n/G21/G2E/G23 /G59/G5A/G5B/G5C/G30\n/G88/G89 /G4B /G59/G4E/G7E/G8A/G2B/G8B/G8C /G23/GB4/G21 /GC5 /G6F/G70 /GBD/G81 /GD1/GBB /GEB/GCA /G21/G88/G89 /GEC/G"
+  },
+  {
+    "page": 91,
+    "chars": 2609,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G56/G57 /G38 /G24 /G3D /G24 /G23/G58/G59 /G21/G97/G2C /G2F/G36/G7A /G32/G28 /G33/G7D/G7E/GCB/G53 /G61/G8D /G21/GD8 /G97/G2C/G56 /GF9 /GD9 /G2F/G43 /G45 /G4B/G2"
+  },
+  {
+    "page": 92,
+    "chars": 2851,
+    "preview": "/G21\n/G21\n/G2E\n/G23\n/G21\n/G5B\n/G5C\n/G5D\n/G5E\n/G30\n/GE8/G62/GBA/G5E/GD4 /G65/G92/G87/G60/G4A /G51/GFC/GFB/G2B/G69 /GF2 /G2B /G88/G89 /G21/G97/GD8/GDD/GAC /G87/G60/G4A /G51/GC4/GC6/G62/GBA/G2B/G5B/G5C/G"
+  },
+  {
+    "page": 93,
+    "chars": 2866,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G3F /G4D /G2A/G99/GF1 /G7E /G60/G91/G73/G9D /G82 /G25 /G4D /G94 /G21/G51/G23/G90/G3F /G43 /GDC/GEE/G2A /G83 /G91 /G22/G83 /G91/GD2 /GBB /GB5/GEE\n/G51/G23/GC0 /"
+  },
+  {
+    "page": 94,
+    "chars": 608,
+    "preview": "/G21\n/G5F\n/G60\n/G61\n/G62\n/GA9/GB1/GBB/GD1/G2B/G87/G81/GBF /GB8/G21/G77 /G78/G21 /G4F/G50/G86 /G50 /G51/G2B/G87/G81 /G29\n/G23/G29/G7C/G7D/G70/G59/G85/G7F/G2D /G3F /GF2/G2B /G4D /G51 /G90/GEE /G22/G7E/G"
+  },
+  {
+    "page": 95,
+    "chars": 2884,
+    "preview": "/G23/G29/GB4 /GF2/G8F/G21/GA2/G52 /GBD /G78/GD8/GB2/G21/GA2/G52 /GBD/GCA /G21/GBB /G52/G50/G86/GB2/G25/G93/GFC/G7C /G93/GA0/G2B/GA2 /G24/G21/G21/G25/G29\n/G4F /G22/G76/GA4/G21/G21/G21/G21 /G5A /G22/G88"
+  },
+  {
+    "page": 96,
+    "chars": 2991,
+    "preview": "/G21\n/G3E\n/G3F\n/G2A\n/G36/G22/GBB /G52 /G5A/GDE/G2D/G3F/GF2 /G2B/GDD/G4E /G70 /G21/GC6/G4A/G2B/GA2 /G24/G21/G21/G25/G22\n/G4F /G22/G6E/G30/G25/GF2 /G70 /G21/G8C /GBD/G63/G2B /G97 /G5C/G4F/GB2 /G98/GE7/G"
+  },
+  {
+    "page": 97,
+    "chars": 1713,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G23/G38/G29/G48/GB5 /G38 /G24 /G3C/G24/G3B/G25/GEC/GD6/GA2/GB6/G21 /G52 /G2D /G3F/GF2 /G6E /G22/G2C /G23/G2D /G43 /G2A/GCA/G2B/GB5/GED /G21/G48/GB5 /G38 /G24 /"
+  },
+  {
+    "page": 98,
+    "chars": 327,
+    "preview": "第四章 光及其应用\n对于光的认识，在物理学发展史上主要经历了“光的微粒说”“光的波\n动说”和“光既有波动性，又具有粒子性”三个阶段.“光的微粒说”以英国\n物理学家牛顿为代表，容易解释光的直线传播和反射.“光的波动说”以荷兰\n物理学家惠更斯为代表，容易解释光的折射、干涉、衍射和偏振等. 19世纪\n末，随着爱因斯坦“光电效应”等新的发现，光具有波粒二象性的科学认识\n得以确立，一大批新技术不断涌现，“激"
+  },
+  {
+    "page": 99,
+    "chars": 2889,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21/G22/G23 /G5D/G2F/G5E/G5F/G28/G2D\n/GB5 /G3D /G24 /G23 /G24 /G23/G21/G69/G6E/GDF/G92/GB2/G21/GA2/G5F/GC1/G52/GBD/GCA/GFC/G7C/G6E/G74\n/G69/G6E/GDC/G"
+  },
+  {
+    "page": 100,
+    "chars": 2436,
+    "preview": "/G21\n/G21\n/G22\n/G23\n/G21\n/G63\n/G2F\n/G64\n/G65\n/G28\n/G2D\n/GB5 /G3D /G24 /G23 /G24 /G2F/G21/GAE/G8C/G7B /GB9 /GB5\n/GAE/G8C/G7B /GB9 /GA2/G48/GB5 /G3D /G24 /G23 /G24 /G2F/GEC/GD6/G2B/G21/GBE /G60/G75/GB7 "
+  },
+  {
+    "page": 101,
+    "chars": 2399,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/GAA/GA5/G6E\n/G8F/G6E/G74 /G26/GFA/G97/G87 /G21/G69/G8F/G21/GA2 /G52/GBD/G74 /GD8 /GB2 /G21/GA2 /G52/GBD/GCA/G21/GD8 /G74 /G63/G2B /GC6/G90 /GA5 /G98 "
+  },
+  {
+    "page": 102,
+    "chars": 4007,
+    "preview": "/G21\n/G21\n/G22\n/G23\n/G21\n/G63\n/G2F\n/G64\n/G65\n/G28\n/G2D\n/G79/G2C/G7A/G7B/G67/G68/G22\n/G4A/GAD /G2F/G21/G22/G21/G41/G9B/G85/G2F/G25/G3E/G9C/G7E/G6A/GD1/GD2/GD5/GD6/G34/G35/G2E/G8A/G2A/G9D/G8B/G5E/G5F/G2"
+  },
+  {
+    "page": 103,
+    "chars": 3431,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G9D/G8B /GEA/G3C/G2A/G34/G35 /G21/G46/G31/G32/G23/G81/GE5/G3D/G25/G3E/G3F/GE5/GC1/G2A/GB5/GB4/G21/G8C/G46/G31/G32 /GD1/G23/G9C/G9D\n/G85/G2F/G25/G2A/G"
+  },
+  {
+    "page": 104,
+    "chars": 2593,
+    "preview": "/G21\n/G21\n/G27\n/G23\n/G21\n/G47\n/G28\n/G66\n/G67\n/G2F\n/G64\n/G65\n/G68\n/G21/G27/G23 /G45/G28/G60/G61/G2F/G5E/G5F/G62\n/G52/GBD/G2B /G6E/G74/G89 /GE8 /G52/GBD/GDA/G6E/G2B/G57/G58/GE9/G26 /G21/GA2 /G52/GBD /G5"
+  },
+  {
+    "page": 105,
+    "chars": 1390,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G3E /G23 /G28 /G21 /G28 /G27 /G29/G80/G50/G74/G81/G82/G83/G3E\n/G41/G69/G4C/G4D /G6C/G80/G42/GD2/G4A/GEC/G42/GD2/G27/G2A /G25 /G31/G4A /G2A /G25 /G31/"
+  },
+  {
+    "page": 106,
+    "chars": 2640,
+    "preview": "/G21\n/G21\n/G27\n/G23\n/G21\n/G47\n/G28\n/G66\n/G67\n/G2F\n/G64\n/G65\n/G68\n/G7C/G7D/G7A/G7B/G7E/G7F/G80/G7D/G7A/G7B/G7E\n/G8A /GC4/GC5/G9D/G8B /G28/GC5/G5B/G67/G3B/G55 /G8B/G2A/G84 /G32/G21/G3E/G44/G8A /G2A/G35/"
+  },
+  {
+    "page": 107,
+    "chars": 2929,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/GB5 /G3D /G24 /G2F /G24 /G38\n/G23/G29/G48/GB5 /G3D /G24 /G2F /G24 /G38/GEC/GD6 /G21/G6E/G71 /GAF/GB0/GD3 /G5B/G26/GAF/GB0/G6E /G74/G89/G2B\n/GAE/G8C/G"
+  },
+  {
+    "page": 108,
+    "chars": 1719,
+    "preview": "/G21\n/G21\n/G2A\n/G23\n/G21\n/G63\n/G2F\n/G69\n/G6A\n/G65\n/G37\n/G63\n/G6B\n/G6C\n/G6D\n/G21/G2A/G23 /G5D/G2F/G63/G64/G5F/G37/G5D/G65/G66/G67\n/G69/G8F/G77/G78/G6A/G74/GD8/G74/G28/GAF/GB0/G79/G6E/G74/G89/G9E/G46/G2"
+  },
+  {
+    "page": 109,
+    "chars": 4246,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/GAE/G8C/GC0/GC1/G21/GB4 /G69 /G8F/G6E /G74/G89 /G9E /G46/G2B /G52 /GBD /G24/G69 /G70 /G52 /GBD/G25/G74 /GD8 /G6E /G74/G89 /G9E /G40/G2B /G52 /GBD /G2"
+  },
+  {
+    "page": 110,
+    "chars": 2741,
+    "preview": "/G21\n/G21\n/G2A\n/G23\n/G21\n/G63\n/G2F\n/G69\n/G6A\n/G65\n/G37\n/G63\n/G6B\n/G6C\n/G6D\n/G7A/G22/G23 /GBD/GBE/GBE/G33/G2E/G27 /G8A/G7C/GB8/G22/G23/G48 /GCD/G6C/G21/GB7/G3C/G22 /G25/G89/G8A/G8A/G8B/G22/G7A /G25/G89"
+  },
+  {
+    "page": 111,
+    "chars": 2612,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/GB8/GC7/GCB/GCC/G28/G80/GCD/G37/G38\n/G21/G21/GB5 /G3D /G24 /G38 /G24 /G3C/G21/G71/GDE /GFC/GFD/G6F /GA1 /G3D/GFE/G98/G2B/GDA /GFF/GB3\n/GAE /G93/GA7/G"
+  },
+  {
+    "page": 112,
+    "chars": 3167,
+    "preview": "/G21\n/G21\n/G2A\n/G23\n/G21\n/G63\n/G2F\n/G69\n/G6A\n/G65\n/G37\n/G63\n/G6B\n/G6C\n/G6D\n/GC9/G21/G9C /G23 /GE7/G48/G89 /GCC/GAC/G43 /GD2/GCD/G8D/G96/GA8/G93 /G21/G6E/G6F/G23/GA8/GCE/G2A/G7E /G76/G77 /GE7/G48/G89 /"
+  },
+  {
+    "page": 113,
+    "chars": 1880,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21/G2E/G23 /G5D/G2F/G68/G69\n/G88/G89/G7C/G7D/G6E/G69/G2B/G29/GE6/G60/G22/G95/G69/GA2/G3A/G3B/G47/G22/GC1/G34/GC6/G7E/GAD/G78/GC3/G2B/GE2 /G81/GF7/G4"
+  },
+  {
+    "page": 114,
+    "chars": 3327,
+    "preview": "/G21\n/G21\n/G2E\n/G23\n/G21\n/G63\n/G2F\n/G6E\n/G6F\n/G79/G43 /G21/G79/G61/G7A/G4E/G33 /G21/G65/G23/GD6/GD7/G79/G43 /G21/GD8/GB8/G97/GD9/G79/GAB/GB8/G97 /G21/GDA/GDB/GD4/GD5/G79/GAB/GB8/G97/GDC/GDD/GDE /G24/G"
+  },
+  {
+    "page": 115,
+    "chars": 2437,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/GE9/GEA/GAB/GAC\n/G8C /G6E /G21/G61/G61/G44 /G37/GA6 /G6D /G4B/GA7 /G71/G84 /G73/GF5 /GFD/G86 /G22/G4C/G70/G59/G21 /G34/G36 /G2F/G2B /G73/GF5 /G8C/G8D"
+  },
+  {
+    "page": 116,
+    "chars": 3054,
+    "preview": "/G21\n/G21\n/G2E\n/G23\n/G21\n/G63\n/G2F\n/G6E\n/G6F\n/G23/G29/GDE/GDF/G7A /G35/G81/G7D/G7E /G36/G37/G38/G39/G3A/G33/G32/G33/GF2 /G3B/G29\n/G2F/G29/GAC/GFE/G88/G33/G32/G33/G57 /G5F/G49 /GDF/GE0/G97/G33/G32/G33/"
+  },
+  {
+    "page": 117,
+    "chars": 2508,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/GEA/GEB/G38/G8A/G3C /GD2/GFC/G8B/G2E /G4C/G22/G99/G3F/GE8/GE3/G2A/GA3/GF2/G21/G86/G4D/G47/GA3/G97/GAC/G8B/G43/G40/GE8/G7E/G3F/G46/G3B/GB6\n/GFE /GE3/G"
+  },
+  {
+    "page": 118,
+    "chars": 2081,
+    "preview": "/G21\n/G21\n/G32\n/G23\n/G21\n/G31\n/G70\n/G71\n/G6E\n/G6F\n/G72\n/G73\n/G47\n/G28\n/G63\n/G2F\n/G53\n/G74\n/G21/G32/G23/G31/G6A/G6B/G68/G69/G6C/G6D\n/G45/G28/G5D/G2F/G51/G6E\n/G69/G2B /GF2 /G47/GA2 /G69/G2B/G23/G64 /GA9"
+  },
+  {
+    "page": 119,
+    "chars": 2371,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G3C/G74/G76 /G41/G42 /G2E/GBC /G30/G2F/G33/GBC/GBD/G43/G21/G3C/G41/G69 /G38/G41/G42/G4A /GB8/G33/G68/GF2/G23 /G24/GF2 /G48/G25/G3B/G53/G33\n/GBC/GBD /"
+  },
+  {
+    "page": 120,
+    "chars": 2950,
+    "preview": "/G21\n/G21\n/G32\n/G23\n/G21\n/G31\n/G70\n/G71\n/G6E\n/G6F\n/G72\n/G73\n/G47\n/G28\n/G63\n/G2F\n/G53\n/G74\n/G21/G3E/GD3/G40 /G21/G26/GD4/G5B /GB2/GCA/GC4/GC6 /G5E/G5F /G9E/G46 /G29/G7E/G80 /G5B /GFB /G3D/G59 /GC1 /G59"
+  },
+  {
+    "page": 121,
+    "chars": 1982,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G98/G8E /G21/G8A /GF2/GF1 /GE9/G3B /G30/G25/G26 /G2A/G91/G73 /GD1 /G69/G5B /GCC/G37 /G2A /GF4/G40 /GAA /G23\n/G24/G23/G25/G3C/G52 /G6B /G6D /GB2/G4D /"
+  },
+  {
+    "page": 122,
+    "chars": 2184,
+    "preview": "/G21\n/G21\n/G32\n/G23\n/G21\n/G31\n/G70\n/G71\n/G6E\n/G6F\n/G72\n/G73\n/G47\n/G28\n/G63\n/G2F\n/G53\n/G74\n/G24/G23/G25/G28 /G48 /G69/G69/G87 /G34/G69 /G6E/G69/G4D/G49 /G2D/GEA /G6C/G21/GD2 /G9D/G69 /GB9/G4C /G3A /G69"
+  },
+  {
+    "page": 123,
+    "chars": 1473,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21/G39/G23 /G5D/G2F/G6F/G5F/G54/G70/G4D\n/G56/G2D /G3F/GF2/G2B /G68/G74/G34/G3D /G21/G69 /G6E /G4E /G50/G4E/G4F/G70 /G21/GDF/G92 /G66/G67/G50/G76/G40"
+  },
+  {
+    "page": 124,
+    "chars": 2891,
+    "preview": "/G21\n/G21\n/G39\n/G23\n/G21\n/G63\n/G2F\n/G75\n/G65\n/G56\n/G76\n/G4F\n/G21/G21/G8F/G2D /G6A/GAE/G8C/G88/G89/G97/GD8/G3C/G92/G21/GB4/G2D /G6A/G9E/G88 /GCA/G21/GAB/GAC/G9F /G5E/GA2/G21/G59 /GEB /G2B/G69/G32/G21/G"
+  },
+  {
+    "page": 125,
+    "chars": 3759,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/GB5 /G3D /G24 /G37 /G24 /G3D/G21/G99/G97/G69/G2B/GFC /G5B\n/G56/G57 /G3D /G24 /G37 /G24 /G3D/G58/G59 /G21/GEE/G31/GCB/G5A/G22/G99/G2D\n/G4B/G59/G33/G62"
+  },
+  {
+    "page": 126,
+    "chars": 2608,
+    "preview": "/G21\n/G21\n/G39\n/G23\n/G21\n/G63\n/G2F\n/G75\n/G65\n/G56\n/G76\n/G4F\n/G38/G3F/G90/G91\n/GAC/GAD /GBF/G23 /G2A/G38/G3F/G2C /GC8/G25/G26 /G21/G51/G23/G58/G73/G8A /G2A/G35/GA6 /G84/G4B/GD5/G5E/G2A/G22/G5B/G22/GD7 "
+  },
+  {
+    "page": 127,
+    "chars": 1122,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G23/G22/GC6/GDE /G2C/G5D /G4C /GE5/G21/G25 /G4C/G4C /GC1 /G2D /G21/G4C/G70/G2B/G50/G86 /GFD /G86/GA2/G3A/G3B /G22\n/G2F/G22/G7E /G4E/G5E /GD6/GFD /G5E"
+  },
+  {
+    "page": 128,
+    "chars": 1705,
+    "preview": "/G21\n/G21\n/G77\n/G23\n/G21\n/G78\n/G63\n/G21/G71/G23 /G72/G5D\n/G21/GB5 /G3D /G24 /G36 /G24 /G23/G21/GE7/G69\n/GE7/G69 /G24/G48/GB5 /G3D /G24 /G36 /G24 /G23/GEC/GD6/G25/GA2 /G2F/G43/G29/G60 /GD8/GEB /G21/G82"
+  },
+  {
+    "page": 129,
+    "chars": 3815,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/GE7/G69/G4D/G59/G48/GBB/G2B/G36/G43 /G23\n/G24/G23/G25/GEE/G76/G43/G99/G23/G90 /G7E/G69/G87/GFC/G74/G2B/G69/G21/G7E/G80/G7A/G83 /G8C /GA2/G25/GA8/G88/"
+  },
+  {
+    "page": 130,
+    "chars": 2702,
+    "preview": "/G21\n/G21\n/G77\n/G23\n/G21\n/G78\n/G63\n/G98/G78 /G22/G7E/G21/GF2 /G47/G2B/GE7 /G69/GF5/G6B/GAB/G74/GC7/G65/G21/G31/G78/G7A /GDA/GFB/G2B/G98/GA0/G89 /G8B/G4D /GB6/G83/G59/G46/GB2/G2B/G74/G21/G57/G31/GE7\n/G"
+  },
+  {
+    "page": 131,
+    "chars": 3729,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G92 /G79 /G2C /G93 /G94\n/GB5 /G3D /G24 /G36 /G24 /G37/G21/GE7 /G69/GF4/G2B /G4D/G2A\n/GEF/G8A/GA9/G23/G2F/G43/G21/G22/G37/G43/G55/G26 /G31/G81/G5E\n/G2"
+  },
+  {
+    "page": 132,
+    "chars": 781,
+    "preview": "/GA9/GB1/GBB/GD1/G2B/G87/G81/GBF /GB8/G21/G77/G78/G21 /G4F/G50 /G86 /G50/G51 /G2B/G87/G81 /G22\n/G23/G22/G7C/G7D/G70/G59/GD3 /G61/GE8 /G71 /G69/GEB /G59/GAC/G2B/G5D/GD1 /G21/G8E/G21/GAD/G56/GA8/GE0/G89"
+  },
+  {
+    "page": 133,
+    "chars": 2534,
+    "preview": "/G23/G22/G74/G28/G74/GE7/G28/GAF/GB0/GF7/G2A/G91/GA1 /G92/G2B /G6E/G74/G89 /GC2/GC3/G39 /G23/G2D /G38/G38/G21/G23/G2D /G3C/G3C/G21/G23/G2D /G37/G43/GF7 /G23/G2D /G37/G38/G22/G48/G53 /G69/GAE\n/GBB/GD1/"
+  },
+  {
+    "page": 134,
+    "chars": 2214,
+    "preview": "/G21\n/G3E\n/G3F\n/G2E\n/GB5 /G3D /G24 /G2F\n/G37/G22/GB6/GA8/GE0/G71 /G9D/GD1/G4E/G53 /G5B/G26/GAF/GB0/G6E/G74/G89/GAE/G8C/GCA /G21/G3A/G2B/GE6 /G4E/GF7\n/G4C/GA4 /G4F/G4B/G4B/GC6/G4A /G9A/G5E/G21/G95/G21/"
+  },
+  {
+    "page": 135,
+    "chars": 2889,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G4F /G22/G92/G31 /G30/G21/G2B/G69 /G67 /G90/G93/GC1/GA6/G25 /G3F\n/G5A /G22/G92/G31 /G30/G21/G2B/G69 /G67 /G90/G25/G93/GC1/GA6/G25 /G3F\n/G44 /G22"
+  },
+  {
+    "page": 136,
+    "chars": 2363,
+    "preview": "/G21\n/G3E\n/G3F\n/G2E\n/G23/G3C/G22/G6E /G2A/GA0 /G73 /GF5/GAE/G8C/G70 /G21/G9B/GEE /G76 /G69/G2B /GF2 /G47/G26/G2C /G3C/G2D /G39/G42 /G55 /G23/G43\n/G24 /G36\n/G26/G21/G2B /G6A /GCB/G2B /GE2/GE3/G44/G2C /"
+  },
+  {
+    "page": 137,
+    "chars": 1343,
+    "preview": "/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G21\n/G24/G2F/G25/G39/G84 /G25/G7B/G69/G6E/G5F /GB3/GC0/GD1/GE8/GDE /GD9/G74/G32 /GEB/G2B/G9B /GD5 /G21/G97/G6E/G5F /GB3/GC0/GD1 /GC6/G5E/G21 /G23/G92"
+  },
+  {
+    "page": 138,
+    "chars": 154,
+    "preview": "普通高中教科书\n物 理物 理\n普 通 高 中 教 科 书\n广东教育出版社 选择性必修 \n第一册\n广东教育出版社\n W U L I\n选择性必修\n第一册\n批准文号：粤发改价格［2017］434号 举报电话:12315\n 定价：10.05元\nč\u0012\u0013\u0014\u0012\u0016Ď\u000fJOEE\u0001\u0001\u0001\u0012 \u0013\u0011\u0013\u0011\u0010\u0012\u0013\u0010\u0012\u0011\u0001\u0001\u0001༯໶\u0016\u001b\u0011\u001a"
+  }
+]

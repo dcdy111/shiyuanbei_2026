@@ -1,0 +1,35 @@
+{
+  "version": "粤教版",
+  "volume": "选择性必修三",
+  "chapterDirs": [
+    "textbooks/粤教版/选择性必修三/第一章-分子动理论",
+    "textbooks/粤教版/选择性必修三/第二章-气体、液体和固体",
+    "textbooks/粤教版/选择性必修三/第三章-热力学定律",
+    "textbooks/粤教版/选择性必修三/第四章-波粒二象性",
+    "textbooks/粤教版/选择性必修三/第五章-原子与原子核"
+  ],
+  "sectionFiles": [
+    "textbooks/粤教版/选择性必修三/第一章-分子动理论/第一节-物质是由大量分子组成的/section.md",
+    "textbooks/粤教版/选择性必修三/第一章-分子动理论/第二节-分子热运动与分子力/section.md",
+    "textbooks/粤教版/选择性必修三/第一章-分子动理论/第三节-气体分子运动的统计规律/section.md",
+    "textbooks/粤教版/选择性必修三/第二章-气体、液体和固体/第一节-气体实验定律（）/section.md",
+    "textbooks/粤教版/选择性必修三/第二章-气体、液体和固体/第二节-气体实验定律（）/section.md",
+    "textbooks/粤教版/选择性必修三/第二章-气体、液体和固体/第三节-气体实验定律的微观解释/section.md",
+    "textbooks/粤教版/选择性必修三/第二章-气体、液体和固体/第四节-液体的表面张力/section.md",
+    "textbooks/粤教版/选择性必修三/第二章-气体、液体和固体/第五节-晶体/section.md",
+    "textbooks/粤教版/选择性必修三/第二章-气体、液体和固体/第六节-新材料/section.md",
+    "textbooks/粤教版/选择性必修三/第三章-热力学定律/第一节-热力学第一定律/section.md",
+    "textbooks/粤教版/选择性必修三/第三章-热力学定律/第二节-能量守恒定律及其应用/section.md",
+    "textbooks/粤教版/选择性必修三/第三章-热力学定律/第三节-热力学第二定律/section.md",
+    "textbooks/粤教版/选择性必修三/第四章-波粒二象性/第一节-光电效应/section.md",
+    "textbooks/粤教版/选择性必修三/第四章-波粒二象性/第二节-光电效应方程及其意义/section.md",
+    "textbooks/粤教版/选择性必修三/第四章-波粒二象性/第三节-光的波粒二象性/section.md",
+    "textbooks/粤教版/选择性必修三/第四章-波粒二象性/第四节-德布罗意波/section.md",
+    "textbooks/粤教版/选择性必修三/第四章-波粒二象性/第五节-不确定性关系/section.md",
+    "textbooks/粤教版/选择性必修三/第五章-原子与原子核/第一节-原子的结构/section.md",
+    "textbooks/粤教版/选择性必修三/第五章-原子与原子核/第二节-放射性元素的衰变/section.md",
+    "textbooks/粤教版/选择性必修三/第五章-原子与原子核/第三节-核力与核反应方程/section.md",
+    "textbooks/粤教版/选择性必修三/第五章-原子与原子核/第四节-放射性同位素/section.md",
+    "textbooks/粤教版/选择性必修三/第五章-原子与原子核/第五节-裂变和聚变/section.md"
+  ]
+}

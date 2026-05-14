@@ -1,0 +1,29 @@
+{
+  "chapter": "第4章-原子结构",
+  "sections": [
+    {
+      "sectionDir": "第1节-电子的发现与汤姆孙原子模型",
+      "sectionTitle": "电子的发现与汤姆孙原子模型",
+      "sectionPath": "textbooks/鲁科版/选择性必修三/第4章-原子结构/第1节-电子的发现与汤姆孙原子模型",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第2节-原子的核式结构模型",
+      "sectionTitle": "原子的核式结构模型",
+      "sectionPath": "textbooks/鲁科版/选择性必修三/第4章-原子结构/第2节-原子的核式结构模型",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第3节-光谱与氢原子光谱",
+      "sectionTitle": "光谱与氢原子光谱",
+      "sectionPath": "textbooks/鲁科版/选择性必修三/第4章-原子结构/第3节-光谱与氢原子光谱",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第4节-玻尔原子模型",
+      "sectionTitle": "玻尔原子模型",
+      "sectionPath": "textbooks/鲁科版/选择性必修三/第4章-原子结构/第4节-玻尔原子模型",
+      "chunkCount": 7
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "chapter": "第5章-电磁场与电磁波",
+  "sections": [
+    {
+      "sectionDir": "5-3-电磁感应",
+      "sectionTitle": "电磁感应",
+      "sectionPath": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-3-电磁感应",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "5-4-电磁波",
+      "sectionTitle": "电磁波",
+      "sectionPath": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-4-电磁波",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "5-1-磁与人类文明",
+      "sectionTitle": "磁与人类文明",
+      "sectionPath": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-1-磁与人类文明",
+      "chunkCount": 2
+    },
+    {
+      "sectionDir": "5-2-磁场的描述",
+      "sectionTitle": "磁场的描述",
+      "sectionPath": "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-2-磁场的描述",
+      "chunkCount": 16
+    }
+  ]
+}

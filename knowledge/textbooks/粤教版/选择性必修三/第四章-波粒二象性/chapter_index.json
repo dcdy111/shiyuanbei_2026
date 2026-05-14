@@ -1,0 +1,35 @@
+{
+  "chapter": "第四章-波粒二象性",
+  "sections": [
+    {
+      "sectionDir": "第一节-光电效应",
+      "sectionTitle": "光电效应",
+      "sectionPath": "textbooks/粤教版/选择性必修三/第四章-波粒二象性/第一节-光电效应",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第二节-光电效应方程及其意义",
+      "sectionTitle": "光电效应方程及其意义",
+      "sectionPath": "textbooks/粤教版/选择性必修三/第四章-波粒二象性/第二节-光电效应方程及其意义",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第三节-光的波粒二象性",
+      "sectionTitle": "光的波粒二象性",
+      "sectionPath": "textbooks/粤教版/选择性必修三/第四章-波粒二象性/第三节-光的波粒二象性",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "第四节-德布罗意波",
+      "sectionTitle": "德布罗意波",
+      "sectionPath": "textbooks/粤教版/选择性必修三/第四章-波粒二象性/第四节-德布罗意波",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第五节-不确定性关系",
+      "sectionTitle": "不确定性关系",
+      "sectionPath": "textbooks/粤教版/选择性必修三/第四章-波粒二象性/第五节-不确定性关系",
+      "chunkCount": 9
+    }
+  ]
+}

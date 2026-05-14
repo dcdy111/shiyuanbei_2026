@@ -1,0 +1,41 @@
+{
+  "version": "沪科技版",
+  "volume": "必修三",
+  "chapterDirs": [
+    "textbooks/沪科技版/必修三/第九章-静电场",
+    "textbooks/沪科技版/必修三/第十章-电路及其应用",
+    "textbooks/沪科技版/必修三/第十一章-电磁场与电磁波初步",
+    "textbooks/沪科技版/必修三/第十二章-能源与可持续发展"
+  ],
+  "sectionFiles": [
+    "textbooks/沪科技版/必修三/第九章-静电场/第一节-静电现象-电荷/section.md",
+    "textbooks/沪科技版/必修三/第九章-静电场/第二节-电荷的相互作用-库仑定律/section.md",
+    "textbooks/沪科技版/必修三/第九章-静电场/第三节-电场力-电场强度/section.md",
+    "textbooks/沪科技版/必修三/第九章-静电场/第四节-电势能-电势/section.md",
+    "textbooks/沪科技版/必修三/第九章-静电场/第五节-带电粒子在电场中的运动/section.md",
+    "textbooks/沪科技版/必修三/第九章-静电场/第六节-电容-电容器/section.md",
+    "textbooks/沪科技版/必修三/第九章-静电场/第七节-静电的利用与防范/section.md",
+    "textbooks/沪科技版/必修三/第十章-电路及其应用/第七节-电功、电功率及焦耳定律/section.md",
+    "textbooks/沪科技版/必修三/第十章-电路及其应用/第八节-家庭电路/section.md",
+    "textbooks/沪科技版/必修三/第十章-电路及其应用/第四节-多用电表/section.md",
+    "textbooks/沪科技版/必修三/第十章-电路及其应用/第一节-简单串联、并联组合电路/section.md",
+    "textbooks/沪科技版/必修三/第十章-电路及其应用/第二节-电阻定律/section.md",
+    "textbooks/沪科技版/必修三/第十章-电路及其应用/第三节-测量金属丝的电阻率/section.md",
+    "textbooks/沪科技版/必修三/第十章-电路及其应用/第五节-闭合电路欧姆定律、电源电动势/section.md",
+    "textbooks/沪科技版/必修三/第十章-电路及其应用/第六节-电源电动势和内阻的测量/section.md",
+    "textbooks/沪科技版/必修三/第十一章-电磁场与电磁波初步/第四节-电磁场与电磁波/section.md",
+    "textbooks/沪科技版/必修三/第十一章-电磁场与电磁波初步/第一节-磁现象-磁感线/section.md",
+    "textbooks/沪科技版/必修三/第十一章-电磁场与电磁波初步/第二节-电流的磁场-磁感应强度/section.md",
+    "textbooks/沪科技版/必修三/第十一章-电磁场与电磁波初步/第三节-磁通量-电磁感应现象/section.md",
+    "textbooks/沪科技版/必修三/第十二章-能源与可持续发展/1-了解静电现象，知道两个电荷间相互作用的规律知道电场是一种物质/section.md",
+    "textbooks/沪科技版/必修三/第十二章-能源与可持续发展/2-体会探究库仑定律过程中的科学思想体会运用类比、比值等方法定义物理量/section.md",
+    "textbooks/沪科技版/必修三/第十二章-能源与可持续发展/3-了解生产生活中关于静电的利用与防护，了解电容器的作用/section.md",
+    "textbooks/沪科技版/必修三/第十二章-能源与可持续发展/第一节-静电现象-电荷/section.md",
+    "textbooks/沪科技版/必修三/第十二章-能源与可持续发展/第一节-能源及其应用/section.md",
+    "textbooks/沪科技版/必修三/第十二章-能源与可持续发展/第二节-能量的转化/section.md",
+    "textbooks/沪科技版/必修三/第十二章-能源与可持续发展/第三节-能源与环境/section.md",
+    "textbooks/沪科技版/必修三/第十二章-能源与可持续发展/1-摩擦起电/section.md",
+    "textbooks/沪科技版/必修三/第十二章-能源与可持续发展/2-接触起电/section.md",
+    "textbooks/沪科技版/必修三/第十二章-能源与可持续发展/3-感应起电/section.md"
+  ]
+}

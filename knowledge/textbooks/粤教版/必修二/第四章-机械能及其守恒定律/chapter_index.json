@@ -1,0 +1,41 @@
+{
+  "chapter": "第四章-机械能及其守恒定律",
+  "sections": [
+    {
+      "sectionDir": "第二节-功率",
+      "sectionTitle": "功率",
+      "sectionPath": "textbooks/粤教版/必修二/第四章-机械能及其守恒定律/第二节-功率",
+      "chunkCount": 8
+    },
+    {
+      "sectionDir": "第三节-动能-动能定理",
+      "sectionTitle": "动能 动能定理",
+      "sectionPath": "textbooks/粤教版/必修二/第四章-机械能及其守恒定律/第三节-动能-动能定理",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第四节-势能",
+      "sectionTitle": "势能",
+      "sectionPath": "textbooks/粤教版/必修二/第四章-机械能及其守恒定律/第四节-势能",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第五节-机械能守恒定律",
+      "sectionTitle": "机械能守恒定律",
+      "sectionPath": "textbooks/粤教版/必修二/第四章-机械能及其守恒定律/第五节-机械能守恒定律",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第六节-验证机械能守恒定律",
+      "sectionTitle": "验证机械能守恒定律",
+      "sectionPath": "textbooks/粤教版/必修二/第四章-机械能及其守恒定律/第六节-验证机械能守恒定律",
+      "chunkCount": 3
+    },
+    {
+      "sectionDir": "第七节-生产和生活中的机械能守恒",
+      "sectionTitle": "生产和生活中的机械能守恒",
+      "sectionPath": "textbooks/粤教版/必修二/第四章-机械能及其守恒定律/第七节-生产和生活中的机械能守恒",
+      "chunkCount": 10
+    }
+  ]
+}

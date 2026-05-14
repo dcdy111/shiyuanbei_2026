@@ -1,0 +1,65 @@
+{
+  "version": "沪教版",
+  "publisher": "当前目录为本地整理版本，未与已下载公开 PDF 做一一映射",
+  "coverageFocus": "天体运动与万有引力",
+  "retrievalTags": [
+    "高中物理",
+    "天体运动",
+    "开普勒",
+    "万有引力",
+    "宇宙航行"
+  ],
+  "volumes": [
+    {
+      "volume": "必修一",
+      "sourceFileName": "",
+      "sourcePath": "",
+      "chapterDirs": [],
+      "sectionFiles": []
+    },
+    {
+      "volume": "必修二",
+      "sourceFileName": "",
+      "sourcePath": "",
+      "chapterDirs": [
+        "第六章-天体运动与万有引力"
+      ],
+      "sectionFiles": [
+        "第1节-地心说到日心说.md",
+        "第1节-天体发现与观测技术.md",
+        "第2节-开普勒定律与天体规律.md",
+        "第2节-航天应用与科学探究.md",
+        "第3节-万有引力与宇宙航行.md"
+      ]
+    },
+    {
+      "volume": "必修三",
+      "sourceFileName": "",
+      "sourcePath": "",
+      "chapterDirs": [],
+      "sectionFiles": []
+    },
+    {
+      "volume": "选择性必修一",
+      "sourceFileName": "",
+      "sourcePath": "",
+      "chapterDirs": [],
+      "sectionFiles": []
+    },
+    {
+      "volume": "选择性必修二",
+      "sourceFileName": "",
+      "sourcePath": "",
+      "chapterDirs": [],
+      "sectionFiles": []
+    },
+    {
+      "volume": "选择性必修三",
+      "sourceFileName": "",
+      "sourcePath": "",
+      "chapterDirs": [],
+      "sectionFiles": []
+    }
+  ],
+  "sectionCount": 5
+}

@@ -1,0 +1,1098 @@
+[
+  {
+    "chapter": "第1章-分子动理论",
+    "section": "走进分子世界",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第1章-分子动理论/1-1-走进分子世界",
+    "chunkCount": 7,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第1章-分子动理论/1-1-走进分子世界/_chunks/chunk-001.md",
+        "chars": 890
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/选择性必修三/第1章-分子动理论/1-1-走进分子世界/_chunks/chunk-002.md",
+        "chars": 656
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/选择性必修三/第1章-分子动理论/1-1-走进分子世界/_chunks/chunk-003.md",
+        "chars": 1094
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/选择性必修三/第1章-分子动理论/1-1-走进分子世界/_chunks/chunk-004.md",
+        "chars": 818
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/选择性必修三/第1章-分子动理论/1-1-走进分子世界/_chunks/chunk-005.md",
+        "chars": 865
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/选择性必修三/第1章-分子动理论/1-1-走进分子世界/_chunks/chunk-006.md",
+        "chars": 934
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科教版/选择性必修三/第1章-分子动理论/1-1-走进分子世界/_chunks/chunk-007.md",
+        "chars": 859
+      }
+    ],
+    "knowledgePoints": [
+      "1-走进分子世界"
+    ],
+    "conceptAliases": [
+      "走进分子世界",
+      "宏观",
+      "微观描述",
+      "阿伏伽德罗常量",
+      "人们猜测的分子运动的宏观",
+      "分子无规则运动的结果"
+    ]
+  },
+  {
+    "chapter": "第1章-分子动理论",
+    "section": "无序中的有序",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第1章-分子动理论/1-2-无序中的有序",
+    "chunkCount": 6,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第1章-分子动理论/1-2-无序中的有序/_chunks/chunk-001.md",
+        "chars": 744
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/选择性必修三/第1章-分子动理论/1-2-无序中的有序/_chunks/chunk-002.md",
+        "chars": 722
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/选择性必修三/第1章-分子动理论/1-2-无序中的有序/_chunks/chunk-003.md",
+        "chars": 707
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/选择性必修三/第1章-分子动理论/1-2-无序中的有序/_chunks/chunk-004.md",
+        "chars": 557
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/选择性必修三/第1章-分子动理论/1-2-无序中的有序/_chunks/chunk-005.md",
+        "chars": 887
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/选择性必修三/第1章-分子动理论/1-2-无序中的有序/_chunks/chunk-006.md",
+        "chars": 815
+      }
+    ],
+    "knowledgePoints": [
+      "2-无序中的有序"
+    ],
+    "conceptAliases": [
+      "无序中的有序"
+    ]
+  },
+  {
+    "chapter": "第1章-分子动理论",
+    "section": "分子动理论 内能",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第1章-分子动理论/1-3-分子动理论-内能",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第1章-分子动理论/1-3-分子动理论-内能/_chunks/chunk-001.md",
+        "chars": 1158
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/选择性必修三/第1章-分子动理论/1-3-分子动理论-内能/_chunks/chunk-002.md",
+        "chars": 825
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/选择性必修三/第1章-分子动理论/1-3-分子动理论-内能/_chunks/chunk-003.md",
+        "chars": 1099
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/选择性必修三/第1章-分子动理论/1-3-分子动理论-内能/_chunks/chunk-004.md",
+        "chars": 1390
+      }
+    ],
+    "knowledgePoints": [
+      "3-分子动理论-内能",
+      "重力势能"
+    ],
+    "conceptAliases": [
+      "分子动理论-内能",
+      "重力势能",
+      "分子势能",
+      "热力学能",
+      "分子动理论"
+    ]
+  },
+  {
+    "chapter": "第2章-气体定律与人类生活",
+    "section": "气体的状态",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第2章-气体定律与人类生活/2-1-气体的状态",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第2章-气体定律与人类生活/2-1-气体的状态/_chunks/chunk-001.md",
+        "chars": 389
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/选择性必修三/第2章-气体定律与人类生活/2-1-气体的状态/_chunks/chunk-002.md",
+        "chars": 856
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/选择性必修三/第2章-气体定律与人类生活/2-1-气体的状态/_chunks/chunk-003.md",
+        "chars": 1170
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/选择性必修三/第2章-气体定律与人类生活/2-1-气体的状态/_chunks/chunk-004.md",
+        "chars": 83
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/选择性必修三/第2章-气体定律与人类生活/2-1-气体的状态/_chunks/chunk-005.md",
+        "chars": 1396
+      }
+    ],
+    "knowledgePoints": [
+      "1-气体的状态"
+    ],
+    "conceptAliases": [
+      "气体的状态",
+      "热动平衡状态",
+      "状态变化过",
+      "等温过程",
+      "气体的状态参量",
+      "一种等温过程",
+      "一种等容过程"
+    ]
+  },
+  {
+    "chapter": "第2章-气体定律与人类生活",
+    "section": "玻意耳定律",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第2章-气体定律与人类生活/2-2-玻意耳定律",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第2章-气体定律与人类生活/2-2-玻意耳定律/_chunks/chunk-001.md",
+        "chars": 1066
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/选择性必修三/第2章-气体定律与人类生活/2-2-玻意耳定律/_chunks/chunk-002.md",
+        "chars": 1180
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/选择性必修三/第2章-气体定律与人类生活/2-2-玻意耳定律/_chunks/chunk-003.md",
+        "chars": 910
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/选择性必修三/第2章-气体定律与人类生活/2-2-玻意耳定律/_chunks/chunk-004.md",
+        "chars": 710
+      }
+    ],
+    "knowledgePoints": [
+      "2-玻意耳定律"
+    ],
+    "conceptAliases": [
+      "玻意耳定律",
+      "等温线",
+      "如图"
+    ]
+  },
+  {
+    "chapter": "第2章-气体定律与人类生活",
+    "section": "查理定律和盖-吕萨克定律",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第2章-气体定律与人类生活/2-3-查理定律和盖-吕萨克定律",
+    "chunkCount": 6,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第2章-气体定律与人类生活/2-3-查理定律和盖-吕萨克定律/_chunks/chunk-001.md",
+        "chars": 1176
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/选择性必修三/第2章-气体定律与人类生活/2-3-查理定律和盖-吕萨克定律/_chunks/chunk-002.md",
+        "chars": 384
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/选择性必修三/第2章-气体定律与人类生活/2-3-查理定律和盖-吕萨克定律/_chunks/chunk-003.md",
+        "chars": 841
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/选择性必修三/第2章-气体定律与人类生活/2-3-查理定律和盖-吕萨克定律/_chunks/chunk-004.md",
+        "chars": 860
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/选择性必修三/第2章-气体定律与人类生活/2-3-查理定律和盖-吕萨克定律/_chunks/chunk-005.md",
+        "chars": 714
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/选择性必修三/第2章-气体定律与人类生活/2-3-查理定律和盖-吕萨克定律/_chunks/chunk-006.md",
+        "chars": 969
+      }
+    ],
+    "knowledgePoints": [
+      "3-查理定律和盖-吕萨克定律"
+    ],
+    "conceptAliases": [
+      "查理定律和盖-吕萨克定律",
+      "查理定律",
+      "等容线",
+      "一定",
+      "一支伽利略验温"
+    ]
+  },
+  {
+    "chapter": "第3章-固体、-液体与新材料",
+    "section": "液体的表面性质",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-2-液体的表面性质",
+    "chunkCount": 1,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-2-液体的表面性质/_chunks/chunk-001.md",
+        "chars": 334
+      }
+    ],
+    "knowledgePoints": [
+      "2-液体的表面性质"
+    ],
+    "conceptAliases": [
+      "液体的表面性质",
+      "材料"
+    ]
+  },
+  {
+    "chapter": "第3章-固体、-液体与新材料",
+    "section": "固体的性质",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-1-固体的性质",
+    "chunkCount": 9,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-1-固体的性质/_chunks/chunk-001.md",
+        "chars": 601
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-1-固体的性质/_chunks/chunk-002.md",
+        "chars": 787
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-1-固体的性质/_chunks/chunk-003.md",
+        "chars": 824
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-1-固体的性质/_chunks/chunk-004.md",
+        "chars": 867
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-1-固体的性质/_chunks/chunk-005.md",
+        "chars": 926
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-1-固体的性质/_chunks/chunk-006.md",
+        "chars": 999
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-1-固体的性质/_chunks/chunk-007.md",
+        "chars": 801
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-1-固体的性质/_chunks/chunk-008.md",
+        "chars": 974
+      },
+      {
+        "name": "chunk-009.md",
+        "path": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-1-固体的性质/_chunks/chunk-009.md",
+        "chars": 434
+      }
+    ],
+    "knowledgePoints": [
+      "1-固体的性质"
+    ],
+    "conceptAliases": [
+      "固体的性质",
+      "各向异性",
+      "各向同性",
+      "单晶体",
+      "多晶体"
+    ]
+  },
+  {
+    "chapter": "第3章-固体、-液体与新材料",
+    "section": "液晶与显示器",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-3-液晶与显示器",
+    "chunkCount": 5,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-3-液晶与显示器/_chunks/chunk-001.md",
+        "chars": 677
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-3-液晶与显示器/_chunks/chunk-002.md",
+        "chars": 587
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-3-液晶与显示器/_chunks/chunk-003.md",
+        "chars": 764
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-3-液晶与显示器/_chunks/chunk-004.md",
+        "chars": 1101
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-3-液晶与显示器/_chunks/chunk-005.md",
+        "chars": 471
+      }
+    ],
+    "knowledgePoints": [
+      "3-液晶与显示器"
+    ],
+    "conceptAliases": [
+      "液晶与显示器",
+      "液晶态",
+      "液晶的旋光性",
+      "液体",
+      "液晶反射模式的工作原理"
+    ]
+  },
+  {
+    "chapter": "第3章-固体、-液体与新材料",
+    "section": "半导体材料和纳米材料",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-4-半导体材料和纳米材料",
+    "chunkCount": 8,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-4-半导体材料和纳米材料/_chunks/chunk-001.md",
+        "chars": 464
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-4-半导体材料和纳米材料/_chunks/chunk-002.md",
+        "chars": 841
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-4-半导体材料和纳米材料/_chunks/chunk-003.md",
+        "chars": 701
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-4-半导体材料和纳米材料/_chunks/chunk-004.md",
+        "chars": 958
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-4-半导体材料和纳米材料/_chunks/chunk-005.md",
+        "chars": 1076
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-4-半导体材料和纳米材料/_chunks/chunk-006.md",
+        "chars": 950
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-4-半导体材料和纳米材料/_chunks/chunk-007.md",
+        "chars": 791
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科教版/选择性必修三/第3章-固体、-液体与新材料/3-4-半导体材料和纳米材料/_chunks/chunk-008.md",
+        "chars": 1120
+      }
+    ],
+    "knowledgePoints": [
+      "4-半导体材料和纳米材料"
+    ],
+    "conceptAliases": [
+      "半导体材料和纳米材料",
+      "导电能力介于导体和绝缘体",
+      "晶体二极管具有单向导电性",
+      "集成电路",
+      "一块集成电路",
+      "利用"
+    ]
+  },
+  {
+    "chapter": "第4章-热力学定律",
+    "section": "热力学第一定律",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-1-热力学第一定律",
+    "chunkCount": 3,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-1-热力学第一定律/_chunks/chunk-001.md",
+        "chars": 283
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-1-热力学第一定律/_chunks/chunk-002.md",
+        "chars": 962
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-1-热力学第一定律/_chunks/chunk-003.md",
+        "chars": 525
+      }
+    ],
+    "knowledgePoints": [
+      "1-热力学第一定律",
+      "热力学第一定律",
+      "热力学第二定律"
+    ],
+    "conceptAliases": [
+      "热力学第一定律",
+      "热力学第二定律"
+    ]
+  },
+  {
+    "chapter": "第4章-热力学定律",
+    "section": "能量守恒定律",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-2-能量守恒定律",
+    "chunkCount": 8,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-2-能量守恒定律/_chunks/chunk-001.md",
+        "chars": 1094
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-2-能量守恒定律/_chunks/chunk-002.md",
+        "chars": 800
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-2-能量守恒定律/_chunks/chunk-003.md",
+        "chars": 784
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-2-能量守恒定律/_chunks/chunk-004.md",
+        "chars": 939
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-2-能量守恒定律/_chunks/chunk-005.md",
+        "chars": 1145
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-2-能量守恒定律/_chunks/chunk-006.md",
+        "chars": 773
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-2-能量守恒定律/_chunks/chunk-007.md",
+        "chars": 831
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-2-能量守恒定律/_chunks/chunk-008.md",
+        "chars": 434
+      }
+    ],
+    "knowledgePoints": [
+      "2-能量守恒定律",
+      "热力学第一定律"
+    ],
+    "conceptAliases": [
+      "能量守恒定律",
+      "热力学第一定律",
+      "第一类永动机",
+      "能量守恒定律在一切涉及热",
+      "在两种不"
+    ]
+  },
+  {
+    "chapter": "第4章-热力学定律",
+    "section": "热力学第二定律",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-3-热力学第二定律",
+    "chunkCount": 7,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-3-热力学第二定律/_chunks/chunk-001.md",
+        "chars": 552
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-3-热力学第二定律/_chunks/chunk-002.md",
+        "chars": 714
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-3-热力学第二定律/_chunks/chunk-003.md",
+        "chars": 1072
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-3-热力学第二定律/_chunks/chunk-004.md",
+        "chars": 1167
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-3-热力学第二定律/_chunks/chunk-005.md",
+        "chars": 930
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-3-热力学第二定律/_chunks/chunk-006.md",
+        "chars": 1051
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科教版/选择性必修三/第4章-热力学定律/4-3-热力学第二定律/_chunks/chunk-007.md",
+        "chars": 882
+      }
+    ],
+    "knowledgePoints": [
+      "3-热力学第二定律",
+      "热力学第一定律",
+      "热力学第二定律"
+    ],
+    "conceptAliases": [
+      "热力学第二定律",
+      "热力学第一定律",
+      "孤立系统",
+      "揭示了自然界的一切自发过"
+    ]
+  },
+  {
+    "chapter": "第5章-原子世界探秘",
+    "section": "电子的发现",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第5章-原子世界探秘/5-1-电子的发现",
+    "chunkCount": 3,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第5章-原子世界探秘/5-1-电子的发现/_chunks/chunk-001.md",
+        "chars": 1164
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/选择性必修三/第5章-原子世界探秘/5-1-电子的发现/_chunks/chunk-002.md",
+        "chars": 887
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/选择性必修三/第5章-原子世界探秘/5-1-电子的发现/_chunks/chunk-003.md",
+        "chars": 752
+      }
+    ],
+    "knowledgePoints": [
+      "1-电子的发现",
+      "电场强度"
+    ],
+    "conceptAliases": [
+      "电子的发现",
+      "电场强度",
+      "电子"
+    ]
+  },
+  {
+    "chapter": "第5章-原子世界探秘",
+    "section": "原子模型的提出",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第5章-原子世界探秘/5-2-原子模型的提出",
+    "chunkCount": 3,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第5章-原子世界探秘/5-2-原子模型的提出/_chunks/chunk-001.md",
+        "chars": 984
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/选择性必修三/第5章-原子世界探秘/5-2-原子模型的提出/_chunks/chunk-002.md",
+        "chars": 944
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/选择性必修三/第5章-原子世界探秘/5-2-原子模型的提出/_chunks/chunk-003.md",
+        "chars": 848
+      }
+    ],
+    "knowledgePoints": [
+      "2-原子模型的提出"
+    ],
+    "conceptAliases": [
+      "原子模型的提出"
+    ]
+  },
+  {
+    "chapter": "第5章-原子世界探秘",
+    "section": "量子论视野下的原子模型",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第5章-原子世界探秘/5-3-量子论视野下的原子模型",
+    "chunkCount": 7,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第5章-原子世界探秘/5-3-量子论视野下的原子模型/_chunks/chunk-001.md",
+        "chars": 776
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/选择性必修三/第5章-原子世界探秘/5-3-量子论视野下的原子模型/_chunks/chunk-002.md",
+        "chars": 1037
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/选择性必修三/第5章-原子世界探秘/5-3-量子论视野下的原子模型/_chunks/chunk-003.md",
+        "chars": 1031
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/选择性必修三/第5章-原子世界探秘/5-3-量子论视野下的原子模型/_chunks/chunk-004.md",
+        "chars": 651
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/选择性必修三/第5章-原子世界探秘/5-3-量子论视野下的原子模型/_chunks/chunk-005.md",
+        "chars": 838
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/选择性必修三/第5章-原子世界探秘/5-3-量子论视野下的原子模型/_chunks/chunk-006.md",
+        "chars": 932
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科教版/选择性必修三/第5章-原子世界探秘/5-3-量子论视野下的原子模型/_chunks/chunk-007.md",
+        "chars": 1017
+      }
+    ],
+    "knowledgePoints": [
+      "3-量子论视野下的原子模型"
+    ],
+    "conceptAliases": [
+      "量子论视野下的原子模型",
+      "光谱",
+      "普朗克常量",
+      "能量子",
+      "能量的量子化",
+      "玻尔半径",
+      "原子的能级",
+      "任何用来"
+    ]
+  },
+  {
+    "chapter": "第6章-波粒二象性",
+    "section": "光电效应现象",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第6章-波粒二象性/6-1-光电效应现象",
+    "chunkCount": 6,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第6章-波粒二象性/6-1-光电效应现象/_chunks/chunk-001.md",
+        "chars": 1045
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/选择性必修三/第6章-波粒二象性/6-1-光电效应现象/_chunks/chunk-002.md",
+        "chars": 760
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/选择性必修三/第6章-波粒二象性/6-1-光电效应现象/_chunks/chunk-003.md",
+        "chars": 984
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/选择性必修三/第6章-波粒二象性/6-1-光电效应现象/_chunks/chunk-004.md",
+        "chars": 920
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/选择性必修三/第6章-波粒二象性/6-1-光电效应现象/_chunks/chunk-005.md",
+        "chars": 1087
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/选择性必修三/第6章-波粒二象性/6-1-光电效应现象/_chunks/chunk-006.md",
+        "chars": 787
+      }
+    ],
+    "knowledgePoints": [
+      "1-光电效应现象",
+      "光电效应",
+      "波粒二象性"
+    ],
+    "conceptAliases": [
+      "光电效应现象",
+      "光电效应",
+      "波粒二象性",
+      "遏止电压",
+      "一个光量子",
+      "光子说",
+      "存在截",
+      "爱因斯坦在其著名论文中写"
+    ]
+  },
+  {
+    "chapter": "第6章-波粒二象性",
+    "section": "光的波粒二象性",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第6章-波粒二象性/6-3-光的波粒二象性",
+    "chunkCount": 2,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第6章-波粒二象性/6-3-光的波粒二象性/_chunks/chunk-001.md",
+        "chars": 1062
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/选择性必修三/第6章-波粒二象性/6-3-光的波粒二象性/_chunks/chunk-002.md",
+        "chars": 728
+      }
+    ],
+    "knowledgePoints": [
+      "3-光的波粒二象性",
+      "光电效应",
+      "波粒二象性"
+    ],
+    "conceptAliases": [
+      "光的波粒二象性",
+      "光电效应",
+      "波粒二象性"
+    ]
+  },
+  {
+    "chapter": "第6章-波粒二象性",
+    "section": "实物粒子具有波动性",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第6章-波粒二象性/6-4-实物粒子具有波动性",
+    "chunkCount": 1,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第6章-波粒二象性/6-4-实物粒子具有波动性/_chunks/chunk-001.md",
+        "chars": 793
+      }
+    ],
+    "knowledgePoints": [
+      "4-实物粒子具有波动性",
+      "动能定理",
+      "波粒二象性"
+    ],
+    "conceptAliases": [
+      "实物粒子具有波动性",
+      "动能定理",
+      "波粒二象性",
+      "法国物理学家德布罗"
+    ]
+  },
+  {
+    "chapter": "第6章-波粒二象性",
+    "section": "光电效应的理论解释",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第6章-波粒二象性/6-2-光电效应的理论解释",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第6章-波粒二象性/6-2-光电效应的理论解释/_chunks/chunk-001.md",
+        "chars": 1089
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/选择性必修三/第6章-波粒二象性/6-2-光电效应的理论解释/_chunks/chunk-002.md",
+        "chars": 615
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/选择性必修三/第6章-波粒二象性/6-2-光电效应的理论解释/_chunks/chunk-003.md",
+        "chars": 788
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/选择性必修三/第6章-波粒二象性/6-2-光电效应的理论解释/_chunks/chunk-004.md",
+        "chars": 944
+      }
+    ],
+    "knowledgePoints": [
+      "2-光电效应的理论解释",
+      "光电效应",
+      "波粒二象性"
+    ],
+    "conceptAliases": [
+      "光电效应的理论解释",
+      "光电效应",
+      "波粒二象性",
+      "电子云",
+      "电子衍射"
+    ]
+  },
+  {
+    "chapter": "第7章-原子核与核能",
+    "section": "原子核结构探秘",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-1-原子核结构探秘",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-1-原子核结构探秘/_chunks/chunk-001.md",
+        "chars": 1011
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-1-原子核结构探秘/_chunks/chunk-002.md",
+        "chars": 926
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-1-原子核结构探秘/_chunks/chunk-003.md",
+        "chars": 1075
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-1-原子核结构探秘/_chunks/chunk-004.md",
+        "chars": 451
+      }
+    ],
+    "knowledgePoints": [
+      "1-原子核结构探秘"
+    ],
+    "conceptAliases": [
+      "原子核结构探秘",
+      "中子"
+    ]
+  },
+  {
+    "chapter": "第7章-原子核与核能",
+    "section": "原子核的衰变",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-2-原子核的衰变",
+    "chunkCount": 7,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-2-原子核的衰变/_chunks/chunk-001.md",
+        "chars": 898
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-2-原子核的衰变/_chunks/chunk-002.md",
+        "chars": 987
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-2-原子核的衰变/_chunks/chunk-003.md",
+        "chars": 1041
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-2-原子核的衰变/_chunks/chunk-004.md",
+        "chars": 930
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-2-原子核的衰变/_chunks/chunk-005.md",
+        "chars": 883
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-2-原子核的衰变/_chunks/chunk-006.md",
+        "chars": 965
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-2-原子核的衰变/_chunks/chunk-007.md",
+        "chars": 741
+      }
+    ],
+    "knowledgePoints": [
+      "2-原子核的衰变"
+    ],
+    "conceptAliases": [
+      "原子核的衰变",
+      "放射性",
+      "氦原子核",
+      "电子"
+    ]
+  },
+  {
+    "chapter": "第7章-原子核与核能",
+    "section": "原子核的结合能",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-3-原子核的结合能",
+    "chunkCount": 4,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-3-原子核的结合能/_chunks/chunk-001.md",
+        "chars": 797
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-3-原子核的结合能/_chunks/chunk-002.md",
+        "chars": 862
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-3-原子核的结合能/_chunks/chunk-003.md",
+        "chars": 1144
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-3-原子核的结合能/_chunks/chunk-004.md",
+        "chars": 281
+      }
+    ],
+    "knowledgePoints": [
+      "3-原子核的结合能"
+    ],
+    "conceptAliases": [
+      "原子核的结合能",
+      "核力",
+      "平均",
+      "使一个处于基态的氢原子电"
+    ]
+  },
+  {
+    "chapter": "第7章-原子核与核能",
+    "section": "裂变与聚变",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-4-裂变与聚变",
+    "chunkCount": 7,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-4-裂变与聚变/_chunks/chunk-001.md",
+        "chars": 921
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-4-裂变与聚变/_chunks/chunk-002.md",
+        "chars": 1120
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-4-裂变与聚变/_chunks/chunk-003.md",
+        "chars": 1050
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-4-裂变与聚变/_chunks/chunk-004.md",
+        "chars": 566
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-4-裂变与聚变/_chunks/chunk-005.md",
+        "chars": 779
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-4-裂变与聚变/_chunks/chunk-006.md",
+        "chars": 1042
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-4-裂变与聚变/_chunks/chunk-007.md",
+        "chars": 1324
+      }
+    ],
+    "knowledgePoints": [
+      "4-裂变与聚变"
+    ],
+    "conceptAliases": [
+      "裂变与聚变",
+      "链式反应",
+      "裂变",
+      "聚变"
+    ]
+  },
+  {
+    "chapter": "第7章-原子核与核能",
+    "section": "粒子物理与宇宙起源",
+    "sectionPath": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-5-粒子物理与宇宙起源",
+    "chunkCount": 9,
+    "chunks": [
+      {
+        "name": "chunk-001.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-5-粒子物理与宇宙起源/_chunks/chunk-001.md",
+        "chars": 952
+      },
+      {
+        "name": "chunk-002.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-5-粒子物理与宇宙起源/_chunks/chunk-002.md",
+        "chars": 1016
+      },
+      {
+        "name": "chunk-003.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-5-粒子物理与宇宙起源/_chunks/chunk-003.md",
+        "chars": 1094
+      },
+      {
+        "name": "chunk-004.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-5-粒子物理与宇宙起源/_chunks/chunk-004.md",
+        "chars": 1121
+      },
+      {
+        "name": "chunk-005.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-5-粒子物理与宇宙起源/_chunks/chunk-005.md",
+        "chars": 418
+      },
+      {
+        "name": "chunk-006.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-5-粒子物理与宇宙起源/_chunks/chunk-006.md",
+        "chars": 1570
+      },
+      {
+        "name": "chunk-007.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-5-粒子物理与宇宙起源/_chunks/chunk-007.md",
+        "chars": 157
+      },
+      {
+        "name": "chunk-008.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-5-粒子物理与宇宙起源/_chunks/chunk-008.md",
+        "chars": 1274
+      },
+      {
+        "name": "chunk-009.md",
+        "path": "textbooks/沪科教版/选择性必修三/第7章-原子核与核能/7-5-粒子物理与宇宙起源/_chunks/chunk-009.md",
+        "chars": 1082
+      }
+    ],
+    "knowledgePoints": [
+      "5-粒子物理与宇宙起源",
+      "圆周运动"
+    ],
+    "conceptAliases": [
+      "粒子物理与宇宙起源",
+      "圆周运动",
+      "夸克"
+    ]
+  }
+]

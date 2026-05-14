@@ -1,0 +1,23 @@
+{
+  "chapter": "第3章-相互作用",
+  "sections": [
+    {
+      "sectionDir": "第1节-重力与重心",
+      "sectionTitle": "重力与重心",
+      "sectionPath": "textbooks/鲁科版/必修一/第3章-相互作用/第1节-重力与重心",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第2节-科学探究：弹力",
+      "sectionTitle": "科学探究：弹力",
+      "sectionPath": "textbooks/鲁科版/必修一/第3章-相互作用/第2节-科学探究：弹力",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第3节-摩擦力",
+      "sectionTitle": "摩擦力",
+      "sectionPath": "textbooks/鲁科版/必修一/第3章-相互作用/第3节-摩擦力",
+      "chunkCount": 8
+    }
+  ]
+}

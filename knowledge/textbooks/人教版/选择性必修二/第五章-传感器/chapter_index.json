@@ -1,0 +1,23 @@
+{
+  "chapter": "第五章-传感器",
+  "sections": [
+    {
+      "sectionDir": "1-认识传感器",
+      "sectionTitle": "认识传感器",
+      "sectionPath": "textbooks/人教版/选择性必修二/第五章-传感器/1-认识传感器",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "2-常见传感器的工作原理及应用",
+      "sectionTitle": "常见传感器的工作原理及应用",
+      "sectionPath": "textbooks/人教版/选择性必修二/第五章-传感器/2-常见传感器的工作原理及应用",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "3-利用传感器制作简单的自动控制装置",
+      "sectionTitle": "利用传感器制作简单的自动控制装置",
+      "sectionPath": "textbooks/人教版/选择性必修二/第五章-传感器/3-利用传感器制作简单的自动控制装置",
+      "chunkCount": 10
+    }
+  ]
+}

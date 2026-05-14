@@ -1,0 +1,23 @@
+{
+  "chapter": "第2章-固体与液体",
+  "sections": [
+    {
+      "sectionDir": "第1节-固体类型及微观结构",
+      "sectionTitle": "固体类型及微观结构",
+      "sectionPath": "textbooks/鲁科版/选择性必修三/第2章-固体与液体/第1节-固体类型及微观结构",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第2节-表面张力和毛细现象",
+      "sectionTitle": "表面张力和毛细现象",
+      "sectionPath": "textbooks/鲁科版/选择性必修三/第2章-固体与液体/第2节-表面张力和毛细现象",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "第3节-材料及其应用",
+      "sectionTitle": "材料及其应用",
+      "sectionPath": "textbooks/鲁科版/选择性必修三/第2章-固体与液体/第3节-材料及其应用",
+      "chunkCount": 5
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": "沪科技版",
+  "volume": "选择性必修二",
+  "chapterDirs": [
+    "textbooks/沪科技版/选择性必修二/第九章-传感器",
+    "textbooks/沪科技版/选择性必修二/第五章-磁场",
+    "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律",
+    "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用",
+    "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波"
+  ],
+  "sectionFiles": [
+    "textbooks/沪科技版/选择性必修二/第九章-传感器/第一节-传感器及其敏感元件/section.md",
+    "textbooks/沪科技版/选择性必修二/第九章-传感器/第二节-常见传感器的工作原理/section.md",
+    "textbooks/沪科技版/选择性必修二/第九章-传感器/第三节-传感器的应用/section.md",
+    "textbooks/沪科技版/选择性必修二/第五章-磁场/第一节-安培力/section.md",
+    "textbooks/沪科技版/选择性必修二/第五章-磁场/第二节-洛伦兹力/section.md",
+    "textbooks/沪科技版/选择性必修二/第五章-磁场/第三节-带电粒子在匀强磁场中的圆周运动/section.md",
+    "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第一节-楞次定律/section.md",
+    "textbooks/沪科技版/选择性必修二/第六章-电磁感应定律/第二节-法拉第电磁感应定律/section.md",
+    "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第三节-变压器/section.md",
+    "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第二节-交变电流/section.md",
+    "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第一节-自感现象和涡流现象/section.md",
+    "textbooks/沪科技版/选择性必修二/第七章-电磁感应定律的应用/第四节-发电机和电动机/section.md",
+    "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第一节-麦克斯韦电磁场理论/section.md",
+    "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第二节-电磁波的产生与发射/section.md",
+    "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第三节-电磁波的传播和接收/section.md",
+    "textbooks/沪科技版/选择性必修二/第八章-电磁振荡与电磁波/第四节-电磁波的应用/section.md"
+  ]
+}

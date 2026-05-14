@@ -1,0 +1,35 @@
+{
+  "chapter": "第十一章-电路及其应用",
+  "sections": [
+    {
+      "sectionDir": "1-电源和电流",
+      "sectionTitle": "电源和电流",
+      "sectionPath": "textbooks/人教版/必修三/第十一章-电路及其应用/1-电源和电流",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "2-导体的电阻",
+      "sectionTitle": "导体的电阻",
+      "sectionPath": "textbooks/人教版/必修三/第十一章-电路及其应用/2-导体的电阻",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "3-实验：导体电阻率的测量",
+      "sectionTitle": "实验：导体电阻率的测量",
+      "sectionPath": "textbooks/人教版/必修三/第十一章-电路及其应用/3-实验：导体电阻率的测量",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "4-串联电路和并联电路",
+      "sectionTitle": "串联电路和并联电路",
+      "sectionPath": "textbooks/人教版/必修三/第十一章-电路及其应用/4-串联电路和并联电路",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "5-实验：练习使用多用电表",
+      "sectionTitle": "实验：练习使用多用电表",
+      "sectionPath": "textbooks/人教版/必修三/第十一章-电路及其应用/5-实验：练习使用多用电表",
+      "chunkCount": 5
+    }
+  ]
+}

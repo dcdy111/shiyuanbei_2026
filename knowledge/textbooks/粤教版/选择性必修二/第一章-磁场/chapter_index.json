@@ -1,0 +1,29 @@
+{
+  "chapter": "第一章-磁场",
+  "sections": [
+    {
+      "sectionDir": "第一节-安培力",
+      "sectionTitle": "安培力",
+      "sectionPath": "textbooks/粤教版/选择性必修二/第一章-磁场/第一节-安培力",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第二节-安培力的应用",
+      "sectionTitle": "安培力的应用",
+      "sectionPath": "textbooks/粤教版/选择性必修二/第一章-磁场/第二节-安培力的应用",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第三节-洛伦兹力",
+      "sectionTitle": "洛伦兹力",
+      "sectionPath": "textbooks/粤教版/选择性必修二/第一章-磁场/第三节-洛伦兹力",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "第四节-洛伦兹力与现代技术",
+      "sectionTitle": "洛伦兹力与现代技术",
+      "sectionPath": "textbooks/粤教版/选择性必修二/第一章-磁场/第四节-洛伦兹力与现代技术",
+      "chunkCount": 13
+    }
+  ]
+}

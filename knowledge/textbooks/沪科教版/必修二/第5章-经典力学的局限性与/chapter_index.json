@@ -1,0 +1,23 @@
+{
+  "chapter": "第5章-经典力学的局限性与",
+  "sections": [
+    {
+      "sectionDir": "5-1-经典力学的巨大成就和局限性",
+      "sectionTitle": "经典力学的巨大成就和局限性",
+      "sectionPath": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-1-经典力学的巨大成就和局限性",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "5-2-狭义相对论的基本原理",
+      "sectionTitle": "狭义相对论的基本原理",
+      "sectionPath": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-2-狭义相对论的基本原理",
+      "chunkCount": 5
+    },
+    {
+      "sectionDir": "5-3-相对论的时空观与宇宙演化",
+      "sectionTitle": "相对论的时空观与宇宙演化",
+      "sectionPath": "textbooks/沪科教版/必修二/第5章-经典力学的局限性与/5-3-相对论的时空观与宇宙演化",
+      "chunkCount": 8
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "chapter": "第2章-电磁感应及其应用",
+  "sections": [
+    {
+      "sectionDir": "第1节-科学探究：感应电流的方向",
+      "sectionTitle": "科学探究：感应电流的方向",
+      "sectionPath": "textbooks/鲁科版/选择性必修二/第2章-电磁感应及其应用/第1节-科学探究：感应电流的方向",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第2节-法拉第电磁感应定律",
+      "sectionTitle": "法拉第电磁感应定律",
+      "sectionPath": "textbooks/鲁科版/选择性必修二/第2章-电磁感应及其应用/第2节-法拉第电磁感应定律",
+      "chunkCount": 6
+    },
+    {
+      "sectionDir": "第3节-自感现象与涡流",
+      "sectionTitle": "自感现象与涡流",
+      "sectionPath": "textbooks/鲁科版/选择性必修二/第2章-电磁感应及其应用/第3节-自感现象与涡流",
+      "chunkCount": 9
+    }
+  ]
+}

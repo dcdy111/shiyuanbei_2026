@@ -1,0 +1,34 @@
+{
+  "version": "沪科教版",
+  "volume": "必修三",
+  "chapterDirs": [
+    "textbooks/沪科教版/必修三/第1章-电荷的相互作用",
+    "textbooks/沪科教版/必修三/第2章-电场的性质",
+    "textbooks/沪科教版/必修三/第3章-电路",
+    "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律",
+    "textbooks/沪科教版/必修三/第5章-电磁场与电磁波",
+    "textbooks/沪科教版/必修三/第6章-能源与可持续发展"
+  ],
+  "sectionFiles": [
+    "textbooks/沪科教版/必修三/第1章-电荷的相互作用/1-1-静电现象与电荷守恒/section.md",
+    "textbooks/沪科教版/必修三/第1章-电荷的相互作用/1-2-电荷相互作用的规律/section.md",
+    "textbooks/沪科教版/必修三/第1章-电荷的相互作用/1-3-静电的应用和防护/section.md",
+    "textbooks/沪科教版/必修三/第2章-电场的性质/2-1-电场强度/section.md",
+    "textbooks/沪科教版/必修三/第2章-电场的性质/2-2-电场力做功的特点-电势能/section.md",
+    "textbooks/沪科教版/必修三/第2章-电场的性质/2-3-电势-电荷在电场中的运动/section.md",
+    "textbooks/沪科教版/必修三/第2章-电场的性质/2-4-电容器-电容/section.md",
+    "textbooks/沪科教版/必修三/第3章-电路/3-1-多用电表/section.md",
+    "textbooks/沪科教版/必修三/第3章-电路/3-2-电流、-电压和电阻/section.md",
+    "textbooks/沪科教版/必修三/第3章-电路/3-3-影响电阻的因素/section.md",
+    "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-1-闭合电路欧姆定律/section.md",
+    "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-2-闭合电路欧姆定律的应用/section.md",
+    "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-3-电路中的能量转化与守恒/section.md",
+    "textbooks/沪科教版/必修三/第4章-闭合电路欧姆定律/4-4-现代家庭电路/section.md",
+    "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-3-电磁感应/section.md",
+    "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-4-电磁波/section.md",
+    "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-1-磁与人类文明/section.md",
+    "textbooks/沪科教版/必修三/第5章-电磁场与电磁波/5-2-磁场的描述/section.md",
+    "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-2-能源利用与环境污染/section.md",
+    "textbooks/沪科教版/必修三/第6章-能源与可持续发展/6-3-能源开发与环境保护/section.md"
+  ]
+}

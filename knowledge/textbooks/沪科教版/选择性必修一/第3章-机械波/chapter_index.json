@@ -1,0 +1,41 @@
+{
+  "chapter": "第3章-机械波",
+  "sections": [
+    {
+      "sectionDir": "3-5-波的干涉与衍射",
+      "sectionTitle": "波的干涉与衍射",
+      "sectionPath": "textbooks/沪科教版/选择性必修一/第3章-机械波/3-5-波的干涉与衍射",
+      "chunkCount": 16
+    },
+    {
+      "sectionDir": "3-6-多普勒效应",
+      "sectionTitle": "多普勒效应",
+      "sectionPath": "textbooks/沪科教版/选择性必修一/第3章-机械波/3-6-多普勒效应",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "3-1-机械波的产生",
+      "sectionTitle": "机械波的产生",
+      "sectionPath": "textbooks/沪科教版/选择性必修一/第3章-机械波/3-1-机械波的产生",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "3-2-机械波的描述",
+      "sectionTitle": "机械波的描述",
+      "sectionPath": "textbooks/沪科教版/选择性必修一/第3章-机械波/3-2-机械波的描述",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "3-3-机械波案例分析",
+      "sectionTitle": "机械波案例分析",
+      "sectionPath": "textbooks/沪科教版/选择性必修一/第3章-机械波/3-3-机械波案例分析",
+      "chunkCount": 1
+    },
+    {
+      "sectionDir": "3-4-惠更斯原理-波的反射与折射",
+      "sectionTitle": "惠更斯原理 波的反射与折射",
+      "sectionPath": "textbooks/沪科教版/选择性必修一/第3章-机械波/3-4-惠更斯原理-波的反射与折射",
+      "chunkCount": 2
+    }
+  ]
+}

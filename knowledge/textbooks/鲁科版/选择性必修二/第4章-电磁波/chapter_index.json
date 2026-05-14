@@ -1,0 +1,23 @@
+{
+  "chapter": "第4章-电磁波",
+  "sections": [
+    {
+      "sectionDir": "第1节-电磁波的产生",
+      "sectionTitle": "电磁波的产生",
+      "sectionPath": "textbooks/鲁科版/选择性必修二/第4章-电磁波/第1节-电磁波的产生",
+      "chunkCount": 7
+    },
+    {
+      "sectionDir": "第2节-电磁波的发射、传播和接收",
+      "sectionTitle": "电磁波的发射、传播和接收",
+      "sectionPath": "textbooks/鲁科版/选择性必修二/第4章-电磁波/第2节-电磁波的发射、传播和接收",
+      "chunkCount": 4
+    },
+    {
+      "sectionDir": "第3节-电磁波谱",
+      "sectionTitle": "电磁波谱",
+      "sectionPath": "textbooks/鲁科版/选择性必修二/第4章-电磁波/第3节-电磁波谱",
+      "chunkCount": 5
+    }
+  ]
+}
